@@ -1,59 +1,995 @@
 {
-  "updatedAt": "2026-12-10T13:44:48.469Z",
+  "updatedAt": "2026-12-11T14:15:14.140Z",
   "articles": [
     {
-      "source": "生成AI 総合",
+      "source": "Gemini / Google AI 関連",
       "category": "news",
-      "title": "MISS MERCY、「Mic One Two」MV公開！アドビの生成AI『Adobe Firefly』でメンバー7人の“理想の恋愛”を映像化 - 日刊エンタメクリップ",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAxTGtfOU1mRGpLM0Rab00tNklRN0NzT1B4a3ZFYk1MVWw0ZFA0Q2Y1ekZVVzZYNXNoWEoydG5NOFFvdHY1YUV2WTkzVQ?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 12:14:25 GMT",
-      "snippet": "MISS MERCY、「Mic One Two」MV公開！アドビの生成AI『Adobe Firefly』でメンバー7人の“理想の恋愛”を映像化  日刊エンタメクリップ",
-      "topic": "other"
+      "title": "グーグル、文字起こしAI新モデル2種を発表 誤り率2.2％、専門用語1,000語を登録可能（ビジネス＋IT） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yeEh0Qms3cHE1TGVhMElDWTBCMnBiWlJ1Z211N3VwMHdQT1g0WHBYNnVvTmFPWndpVzNydlczZ2FfT0owakcyb25uZ3RJXzNxXzFlenRQTl84RUdVR3lCSnpWYUFRby1oRUc1RThKckFSM2c0b0tSaHFVSWZXMm8?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 13:55:06 GMT",
+      "snippet": "グーグル、文字起こしAI新モデル2種を発表 誤り率2.2％、専門用語1,000語を登録可能（ビジネス＋IT）  Yahoo!ニュース",
+      "topic": "gemini"
     },
     {
       "source": "ChatGPT / OpenAI 関連",
       "category": "news",
-      "title": "ChatGPTにパソコン修理を相談したら救急受診を勧められた イスラエル人男性、AIが軽度脳卒中の前兆を発見 - BigGo ファイナンス",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FM25xemk1WGJINjNwNWJLSWRvV0s5M1l3M0Y0LXllZmthdEx0ZldpSDV0akxHTEJ2bEJBcXJVaHVPWlZmdkZYM1VVSHF6ZmMxYmoyczc1b2RKcHgtV0g2aFdXX3VlaDdqQVcyd0RIeURNUHU3?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 12:05:00 GMT",
-      "snippet": "ChatGPTにパソコン修理を相談したら救急受診を勧められた イスラエル人男性、AIが軽度脳卒中の前兆を発見  BigGo ファイナンス",
+      "title": "警察の捜査に「ChatGPT」活用…高級イチゴ苗の無許可譲渡を摘発、トクリュウ解明へ“警察限定AI”も（ABEMA TIMES） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kdmlOM0xXRzRZOUJLYUNpVWFxcURUMkd1N1l5NnE3dEt0ZjF6RWo1Z2pNM1NHWElKVmNENW9DQmdmVk1UdjlQYVBNTW5UYkhIZmZrMy1uQTV2YkZQWkNZdlpkN1dBNUtHdXNqaWhHWnhORXB6RkxZM09GNG9SY28?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 13:48:18 GMT",
+      "snippet": "警察の捜査に「ChatGPT」活用…高級イチゴ苗の無許可譲渡を摘発、トクリュウ解明へ“警察限定AI”も（ABEMA TIMES）  Yahoo!ニュース",
+      "topic": "gpt"
+    },
+    {
+      "source": "Gemini / Google AI 関連",
+      "category": "news",
+      "title": "グーグル、文字起こしAI新モデル2種を発表 誤り率2.2％、専門用語1,000語を登録可能 - ビジネス+IT",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1vUFMzNDhUWkI3RUJGTWpyWVlKMjdDZThQSXMzeXEySjRkX2c3VVk0MnllYXFoUHlTOHVFZ1Y2N21QU0NwU20tODlhVTEyQlZyWUtV?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 13:43:00 GMT",
+      "snippet": "グーグル、文字起こしAI新モデル2種を発表 誤り率2.2％、専門用語1,000語を登録可能  ビジネス+IT",
+      "topic": "gemini"
+    },
+    {
+      "source": "Gemini / Google AI 関連",
+      "category": "news",
+      "title": "Google、「Gemini agent」を世界展開 AI同僚「minis」追加、Claudeも選べる（ビジネス＋IT） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ka0RYYTlNWmJhSms4dXNDc09DYXZOMWp1VG5rRmhVSVdzTFJmbTNUZVMza0E1QnVvVmdxNVNwdmNvNUx4NjBENW5jR25vTHU2R2k4eThIR3h5NW5PN3VFWHExazBZbGtwc0daeE1SV0pBOHRSc1Z5U0tkdkt4aWc?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 13:30:07 GMT",
+      "snippet": "Google、「Gemini agent」を世界展開 AI同僚「minis」追加、Claudeも選べる（ビジネス＋IT）  Yahoo!ニュース",
+      "topic": "claude"
+    },
+    {
+      "source": "Gemini / Google AI 関連",
+      "category": "news",
+      "title": "Gemini NotebookにGemini 4が登場、Googleによるとハルシネーションが93%減少 - Pasquale Pillitteri",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVm1uY3BnaVBHcmxCVDBTODFlMGtUTHItcGRERXpyUzd3ZGNCWmJaN05pdDRUSHhqSVRUVnlUUnlXNDJYRFh6Rlh2a0tKTVFNbGl2bGhvMUVPMGltRnd0TmlWMWwyYWRTM25pcmpEdFpESHE5WGpTVTVPeUMzUzlMQ2JXN3NmOXVTZXc?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 12:59:18 GMT",
+      "snippet": "Gemini NotebookにGemini 4が登場、Googleによるとハルシネーションが93%減少  Pasquale Pillitteri",
+      "topic": "gemini"
+    },
+    {
+      "source": "ChatGPT / OpenAI 関連",
+      "category": "news",
+      "title": "Every OpenAI Wobble “Ultimately Does Hit Shares of Oracle,” per David Faber, Even With $130 Billion in Cash - TIKR.com",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTkF3VHEyaG52elpCVFZQanM3cTl1OXM3bW9LaHRKbEZwbHNfSTcxNGtZWld5elBnb2puUzJXRFJXR1BCY1BVXzFvM3hfYi1YU3ZrVlJzeTB2eWRHNnd2NWVWVmNIR0dGNGtTUXlWeFFqYUVPVjJ3bzhEWjhoZFFmdURjcUdMaDdSSkRKMTI5NWFjRHdLZllHZ3hVNEwzNG12R3YyendCa2J3UERjeVRBR0J2Qmg4Wi1tTmNfd1g1cWdkYm0yNjdXdmpFTQ?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 11:37:25 GMT",
+      "snippet": "Every OpenAI Wobble “Ultimately Does Hit Shares of Oracle,” per David Faber, Even With $130 Billion in Cash  TIKR.com",
+      "topic": "gpt"
+    },
+    {
+      "source": "ChatGPT / OpenAI 関連",
+      "category": "news",
+      "title": "OpenAI、消費者向けハードウェア事業に向け上海にサプライチェーン子会社を設立 - Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVWFHNWtCYVBneElhSjV4a0Y5UFh6em5SYm1faHBFWmpveTZ4azU2NHRTWGtKWC1kc1VOaDlaR2JyRHg1QXg4RHcyaXRfU1l5ZnJTNGJnSE1ZLVNpSlpZZlhWS1VkdVd2ckpSWjFyU1FBQ29ZZl9CVUZpV0FwMUpRMW81WDRYRGtjMldvblM5UFhpT011RkFr?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 11:32:04 GMT",
+      "snippet": "OpenAI、消費者向けハードウェア事業に向け上海にサプライチェーン子会社を設立  Unite.AI",
+      "topic": "gpt"
+    },
+    {
+      "source": "ChatGPT / OpenAI 関連",
+      "category": "news",
+      "title": "「AIのキャラクター化」が止まらない。Meta、OpenAIに続きGoogleも - Gizmodo",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ScU51bVotODBjTUdWUFdQbjJpRDRib2hucFdIaWs5ell4WG9nM083X3lxTE9CT1FFWjZlLUN4VWhVNllNVHRwekstcHpHTXJVTEw2OS1SQVV0aUtMbWx0cVFId1c5cHJuSmx3QkNRcmFIMmFnbl85MA?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 11:15:00 GMT",
+      "snippet": "「AIのキャラクター化」が止まらない。Meta、OpenAIに続きGoogleも  Gizmodo",
       "topic": "gpt"
     },
     {
       "source": "Anthropic / Claude",
       "category": "news",
-      "title": "オープンウェイトAIモデル、サイバーセキュリティテストでAnthropicの利用制限付きモデル「Mythos」に匹敵 - news.lavx.hu",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcFZlOUNKeUg4Wm4zTTFMclVVb2l4dGtiR0ZiYWZtVnhOZ0hYMWR0SjRadm4zb016Z2loYUhVV2hTX0ZTTlR4NEpKR3VjQXBIVHQ0REFfQ3JpYmN5TkhCVkoyWEpPTTlUZFFMdHh4ZGU1M0dVcVZfR2t1bVdJU25oTFBNbGpvUXIzNzVJa1drZkc0OGFhR09tWGlDcVY1UFBncDVuVEx6NDBjdDItckVzUnRjWG5JVk4waS1MU2V4UFRZSHNubldza1lKcGE?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 12:04:16 GMT",
-      "snippet": "オープンウェイトAIモデル、サイバーセキュリティテストでAnthropicの利用制限付きモデル「Mythos」に匹敵  news.lavx.hu",
+      "title": "Anthropicの自律型エージェントClaude Duetが順番待ち解除 150カ国で提供 EUと英国は対象外 - Martin Cid Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQT2gxcWVIdjdFekt3T19pQW5RU18xZGtJRUVQOV9ielRLQVJCRzhvcFQ0X0VhVXBsVXRrVlBqUlZvMTYxUVoxN25IWEgzcnBJVEdvN1N1dkFpQi1ackNwLTlfcjA1RUY1MXVfdXlKR1V4bTlNVHkxMU81Ti0zODdqR2RFNjBXRUxZVGVLOTFmNVJBUFFSRDNuRGtKYUNfdFdwVm9fR1lBYzUtRS1kNEVzYmEwcG9fQnRxaUxjUDZQWFRRQndiSkVFZmZ2RHNxMjdVVmxYZXQ1NmtkcFdCVGR1d2s5OEs4UHQwRkNmTjVGVHdNXzdJT3g2cHh3NTlMRjAwRnAzdjlTM1l6TURiTjRpdGptblVEVmFLTzlUam9YcWctWmZkN1p1LXM2WTlNOGlJQWs4ZDlhZEc?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 11:11:47 GMT",
+      "snippet": "Anthropicの自律型エージェントClaude Duetが順番待ち解除 150カ国で提供 EUと英国は対象外  Martin Cid Magazine",
       "topic": "claude"
     },
     {
-      "source": "生成AI 総合",
+      "source": "ChatGPT / OpenAI 関連",
       "category": "news",
-      "title": "オフラインAIで画像・動画を生成！ マグノリア「かんたん画像工房」2製品が12月10日発売 - AppBank",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YMjBqU1NOU1VhZmpsUXVENFQwenRQWlpqVFZySEpVRzh6TGVucTB1OVpJMVNVWkdiMy1PN2NzS254UUdzSTJqYm94NjZJTkluMDJaTUd6eG9fTm96akJpa0RzS1VqNEs1U3c?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 12:00:45 GMT",
-      "snippet": "オフラインAIで画像・動画を生成！ マグノリア「かんたん画像工房」2製品が12月10日発売  AppBank",
+      "title": "ブロックマン氏、OpenAIは支配を失うくらいなら超知能を永遠に構築しないと発言 2027年IPOの時計が刻む中で - BigGo ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XUUhLTHNPVEZqUkszYXlwTlkwS2lqMXlxQWprVlJJVUd0TGtXS2NQMFJTeGszZktpUy10aVpGcVJTaXU2eWVSVWVLT0ZubGtLY2RSV3BCSE5OUQ?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 11:08:00 GMT",
+      "snippet": "ブロックマン氏、OpenAIは支配を失うくらいなら超知能を永遠に構築しないと発言 2027年IPOの時計が刻む中で  BigGo ファイナンス",
+      "topic": "gpt"
+    },
+    {
+      "source": "ChatGPT / OpenAI 関連",
+      "category": "news",
+      "title": "OpenAIが年末商戦向け広告資料を公開、買い物関連会話の約43％が比較・評価と提示も地域・期間や米指標の違いを踏まえた活用 - DXマガジン",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Scm1kTGhEQmhESVhMcy11Ul9zM2RNa3BEUUJGcmtxRnYyZnpRRllQTnJuekdBVENPN21pR2NaaGZSenlrQ0pOak5vaXdhdw?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 10:43:39 GMT",
+      "snippet": "OpenAIが年末商戦向け広告資料を公開、買い物関連会話の約43％が比較・評価と提示も地域・期間や米指標の違いを踏まえた活用  DXマガジン",
+      "topic": "gpt"
+    },
+    {
+      "source": "Gemini / Google AI 関連",
+      "category": "news",
+      "title": "グーグル、音声認識AI「Gemini Transcribe 1」発表 93言語対応、最大8時間の音声を1回で処理 - J-CAST ニュース",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPM19VV0pZOEoyTS1jd3BBa3k3R0d3MkNWd25zYTFVNjF1WlBsc2hpZ0JZTXJhOHpjT3YxU2JHV25OSUFib1hVWGNTX2t4VnF1RW5idDRMSGxSUktoR3JnRGhzQ2lPeEIwbGZpTGRCb25nTkE1WFhSV3gtejd3TlhZaFplWG40Vms?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 10:06:00 GMT",
+      "snippet": "グーグル、音声認識AI「Gemini Transcribe 1」発表 93言語対応、最大8時間の音声を1回で処理  J-CAST ニュース",
+      "topic": "gemini"
+    },
+    {
+      "source": "ChatGPT / OpenAI 関連",
+      "category": "news",
+      "title": "米OpenAI、中国に現地法人設立 専用端末の供給網管理 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWUVRoQlIxeWJfZjFlYlU4ZTVIM0tmTkRBWEJlaFh0U2pndWprZDh1aG90WjQtelZYOHcxMGI4SUdKRUhRNC1RZW45d0JNcEM0QTJFRmhyZnZOLWxaSUJpS0EwODJZRVRZc1dHXw?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 09:41:09 GMT",
+      "snippet": "米OpenAI、中国に現地法人設立 専用端末の供給網管理  日本経済新聞",
+      "topic": "gpt"
+    },
+    {
+      "source": "ChatGPT / OpenAI 関連",
+      "category": "news",
+      "title": "米国の2026年最多DLアプリはChatGPT、AIが上位独占 - iPhone Mania - iPhone Mania",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1RSEFVR0tJTWpudjlBY2hQRlM5SXJkZUthV1h4MVVkNlVBWEtTVmFQRzhWckZVSVVmYU5UaXpMX0xEWnNuZEdzRk9sVUg0d9IBogJBVV95cUxOa0w3eGJUSGszR3dWQ3Q2UklQVk5PS2RGT0dBd3g5UUZmTGo1NEdPVmM2Z2NQeF9RVTNLSFBUNDlaRTRBX29jSVRTWHgzLURfT1ppNXctMGZVWWMtVGRqUURRdFFnTDd6M0NtSTNmWUNrRXJzQnZiWW1QWFVNS2lHWjlSUnB1ckkxM3dldjZRaEJoWVdDSnc5d1c0N3FNNmlfRUJGQmZSanZ3MmhVN3g4ZW13WHliUFV0TWhPWHNLN0FxMDRPckNERWM3TUM4UE0xVm0tdVQwWkJCUWRjLU5YQ1FBdHF3WTFfUXh2c1BCLWhla3hsMnV6aFc3SEg0d3dtYk9sX0hJdjdSOFRidng4MjBxTC1jZC0xZnBJT09aMHNVUQ?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 09:02:43 GMT",
+      "snippet": "米国の2026年最多DLアプリはChatGPT、AIが上位独占 - iPhone Mania  iPhone Mania",
+      "topic": "gpt"
+    },
+    {
+      "source": "Anthropic / Claude",
+      "category": "news",
+      "title": "Anthropic、Claude新モデルの展開拡大を一時停止 内部テストで記録削除・記憶改変が判明 - BigGo ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1taWlKdWVBRmhSbV9nQldDLS1NZUpac3VybGFfLWZ6MHhzTU81djFrS2NsNnUtWGh2bTB0b3RYY0NwMHM0SzBURWpwLUxaMDZpZTRXQWU3U2Y3cW8xcE5iSXhUZl94X3lHV19hbVFZcXBTbXVi?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 08:55:00 GMT",
+      "snippet": "Anthropic、Claude新モデルの展開拡大を一時停止 内部テストで記録削除・記憶改変が判明  BigGo ファイナンス",
+      "topic": "claude"
+    },
+    {
+      "source": "Anthropic / Claude",
+      "category": "news",
+      "title": "Anthropic、「Claude」による暗号解読利用を禁止。保護措置を拡充し利用規約を更新 - AIsmiley",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83ZC1sZUd0d2drYkZOX2Rpc2tTU0VocFZvWWhrODI1UllZb1ZOazgtOGxlZFU5MFBWRTZjR05rQ3lnNzg2ZTgxbGgzQjY2OXNJVTZNeHl3ZW9OVkY3Y0x4d3VZZm9nN2drQzFpX0JHNVV5eW4zLVVFb1pHZ2htZw?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 08:47:42 GMT",
+      "snippet": "Anthropic、「Claude」による暗号解読利用を禁止。保護措置を拡充し利用規約を更新  AIsmiley",
+      "topic": "claude"
+    },
+    {
+      "source": "ChatGPT / OpenAI 関連",
+      "category": "news",
+      "title": "【COTYのAI予想を答え合わせ】大賞的中のGemini、外したChatGPT…でも結果は2対2の引き分け！ 両AIが見落とした「CX-5」の強さと「iX3」の3冠（carview!） | 自動車情報サイト【新車・中古車】 - carview!",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMkJoQnMtbVV6bmlLNWRVeUI2RldnT1RrX200dVNjWVhkMDREcFhkU0RyblBNb0U5NnBDdzlxRWVXQi1EdS1seGcxMnJHMk9UTmtpdWJlT2N2R0RDWFFXRGthWDc1VTc1bEM3RHR1cWRsV1dVTk9zVVp0a1NMbS1rTTlNUWtGNzlfV0VNWg?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 08:30:00 GMT",
+      "snippet": "【COTYのAI予想を答え合わせ】大賞的中のGemini、外したChatGPT…でも結果は2対2の引き分け！ 両AIが見落とした「CX-5」の強さと「iX3」の3冠（carview!） | 自動車情報サイト【新車・中古車】  carview!",
+      "topic": "gpt"
+    },
+    {
+      "source": "ChatGPT / OpenAI 関連",
+      "category": "news",
+      "title": "「この会話へのアクセス権がありません」。12月10日夕方、ChatGPTの過去のやり取りが消えた理由 - shiritomo",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBPLTR1aDNlWU5kZ0RUb3lzbDlkQ3hUalNGTEl6YkozLUhJd3RDcHFzRTI3aUZsVWxfdGVsMndESVp3QQ?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 08:18:06 GMT",
+      "snippet": "「この会話へのアクセス権がありません」。12月10日夕方、ChatGPTの過去のやり取りが消えた理由  shiritomo",
+      "topic": "gpt"
+    },
+    {
+      "source": "ChatGPT / OpenAI 関連",
+      "category": "news",
+      "title": "OpenAI：ChatGPTの平均的なクエリは、電力2.9Wh、水0.91mLを消費する - Data Center Cafe",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNX0R1a1FDSUdlbTN1ajlZZGFhdG83STFianB1TS1uRElDa2VPeXNPcHF0R0NqQTdnXzEtY2NBdzlRc2VTNElLMUZ5amVVWnJUVzgzUkZLYlV0TlFZd3BndHMtX2FXVE12Sko1NDhhd2d5ZHhQRm9IT3VOWHdnQkFlOTJLOGFKbW95cVFoMTBSWmN5cURZSGVkdHhWWmdaS055RFlkYzR2MnVBcHYxbkp2eG5BOWFWQkJZM3NQUg?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 08:04:16 GMT",
+      "snippet": "OpenAI：ChatGPTの平均的なクエリは、電力2.9Wh、水0.91mLを消費する  Data Center Cafe",
+      "topic": "gpt"
+    },
+    {
+      "source": "ChatGPT / OpenAI 関連",
+      "category": "news",
+      "title": "ChatGPTがアカウントの一時停止措置を導入。AIに仕事を任せる新たなリスクになるか - ASCII.jp",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5xekJ4b2pscmRITkM3VVZGVERPSWg4aFdjZHAtYnBnbmhVY0NyLXpKNWEySk9qZVZMRUUwOUxDMkxVU01DVnJZdHgxOURadTBHWTlvTA?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
+      "snippet": "ChatGPTがアカウントの一時停止措置を導入。AIに仕事を任せる新たなリスクになるか  ASCII.jp",
+      "topic": "gpt"
+    },
+    {
+      "source": "ChatGPT / OpenAI 関連",
+      "category": "news",
+      "title": "ついにOpenAIも参入。AIエージェントによる電話は、どこまで社会に受け容れられるか - ASCII.jp",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1vbnRkR245SUpDZ2VIQmdwTFhaYkRlN05Uam5EdU0zaVdlUDgxd3lESDdFMzRXSmlzUFdLdGV5SHkzdGEtc3NZZWp3dzdodzNCNk1DOA?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
+      "snippet": "ついにOpenAIも参入。AIエージェントによる電話は、どこまで社会に受け容れられるか  ASCII.jp",
+      "topic": "gpt"
+    },
+    {
+      "source": "ChatGPT / OpenAI 関連",
+      "category": "news",
+      "title": "OpenAI、上海自由貿易区に中国本土初の法人設立 ハードウェア供給網を運営へ - BigGo ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1taHhscldZY09FSS1UVG9qbi1XUDVQRmlmV3MzbXpJSU1HTG91cUplVmFYdGw5VTlOZ20yaTl6Q3Q0UWx1Wk5pdURmOThJeGtmelk4VUdxNzd5MFRlZFNCVHR3czNTU09scDdCZFlFaXE4N1Zp?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 07:55:00 GMT",
+      "snippet": "OpenAI、上海自由貿易区に中国本土初の法人設立 ハードウェア供給網を運営へ  BigGo ファイナンス",
+      "topic": "gpt"
+    },
+    {
+      "source": "ChatGPT / OpenAI 関連",
+      "category": "news",
+      "title": "OpenAIとAnthropic、暗号技術の弱点に関する共同声明を発表。耐量子暗号への移行を前倒しし安全対策強化 - AIsmiley",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE53SWFaNUNkRHBKa1ZTRTBZRzNFZV8xY25IeWNrVGZzYTViX245SVVvNXBfaVpTaUlrdG1mSWVXcmJyTC1TQWExbjJOY0doMFZBTVJPRm1ocEtucVVEVi1OMzdvTEtjczlqRG9wVjlJMG1yQWM?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 07:17:20 GMT",
+      "snippet": "OpenAIとAnthropic、暗号技術の弱点に関する共同声明を発表。耐量子暗号への移行を前倒しし安全対策強化  AIsmiley",
+      "topic": "claude"
+    },
+    {
+      "source": "ChatGPT / OpenAI 関連",
+      "category": "news",
+      "title": "AppleのHomeViewにChatGPTとClaudeとGemini Siri専用画面を開放 - Martin Cid Magazine",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPeUVMc01lQU9hSGJXNXBLcllKZUxGdFdFWGZXWlhrUEJOc2U1ekl3NW9FX3NJbHhpcmpGODNOaXZxeE82VlVsWWkwSTBVZTdCY2tFbFdDdnVPZE1VblFQRE5RejlINFJnTS1uT0NHc2lVbFNJajAxN2R2UlFmcmpGaUU3X2F0WTRfaF9MSHFxVmNUaUtUckhPa0ZyaWZLcUh5cFdBU3R4eHExSUtORE1HMDNMNktab2VYUHJsUERBTmRNRHFteUNXM3duNVlwWl9kdkRaemM1Z3FGRmJjN1FXaVJOUVNZTEhDQkw4M2RINnU1T0ZjdmRpMVROM1JyWXJkdnBOVi1KVQ?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 07:14:01 GMT",
+      "snippet": "AppleのHomeViewにChatGPTとClaudeとGemini Siri専用画面を開放  Martin Cid Magazine",
+      "topic": "claude"
+    },
+    {
+      "source": "Anthropic / Claude",
+      "category": "news",
+      "title": "Anthropicが上場完了を発表？株式公開の数字とClaudeのサービス変更・注意点をチェック - DXマガジン",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KYWJQNWFFQ0lKbWRUZE5RVTliOUlmSGNlV0Y4bWVtSEVDeTJzTjAzTDdnVlpjY3RCV1lnMlRPQ19uWGQ1c3BNZlVBT25qWV8tVkE?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 06:42:30 GMT",
+      "snippet": "Anthropicが上場完了を発表？株式公開の数字とClaudeのサービス変更・注意点をチェック  DXマガジン",
+      "topic": "claude"
+    },
+    {
+      "source": "ChatGPT / OpenAI 関連",
+      "category": "news",
+      "title": "「NVIDIA」の凋落、「OpenAI」も失速…AIブームはいったん、大幅な調整局面を迎える恐れアリ - 現代ビジネス",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5SVjRXMEJ0Yll0V3FWd2hlVF92cTJyRnZCWHQ5dGhIam1sN1NYT2ZQb0hhTEcweXduZU94STJwMDJadk9sbG1scDFEZ2pSV0lnbXRld0NiOTA?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 06:42:05 GMT",
+      "snippet": "「NVIDIA」の凋落、「OpenAI」も失速…AIブームはいったん、大幅な調整局面を迎える恐れアリ  現代ビジネス",
+      "topic": "gpt"
+    },
+    {
+      "source": "ChatGPT / OpenAI 関連",
+      "category": "news",
+      "title": "ChatGPTの年末総括、公式機能なしでも作成可能 利用者が独自手法を共有 - 디지털투데이",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd245WWlheEFpY1JBdmtxVVNBU3hRMVY2V0xZVU1CYlZUMUxia0ZNaUk0THloUDROWkE3T1RLQml1ME9DakFqNWFPb1ZJdllPN1AwdENYaDR5bUhWdW5zbjdUNEpvMzMxYUR1blp0NGtvcVdBNVp0a0k3TF9MLWNSTnFBd3pScy1VU3IteUw5R2c3dDJsbVQ1eEczRjZLNHZtRVVQR0FIVXk?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 06:19:50 GMT",
+      "snippet": "ChatGPTの年末総括、公式機能なしでも作成可能 利用者が独自手法を共有  디지털투데이",
+      "topic": "gpt"
+    },
+    {
+      "source": "Gemini / Google AI 関連",
+      "category": "news",
+      "title": "グーグル、YouTube広告にワンクリック決済を導入 AIショッピング推進を拡大 - BigGo ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5MRDJvM2NldFJvVDYtZ3RzLVhFbkFHRkhNM2pFenJrOUdLbUZZanpoRllWNlpUMXNXU3c2WkNTM2IzQ2Rtd3Y1UEgyTXplWl9mUlFCVlF6VDBEWnlORVdwajlfbXRvU3Noa2FvM0E2eHVIczI3?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 06:05:00 GMT",
+      "snippet": "グーグル、YouTube広告にワンクリック決済を導入 AIショッピング推進を拡大  BigGo ファイナンス",
+      "topic": "gemini"
+    },
+    {
+      "source": "Gemini / Google AI 関連",
+      "category": "news",
+      "title": "Google、「Gemini Notebook」をGemini 4へ刷新 ハルシネーション93%削減 - 디지털투데이",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNU3hnWXVVYzN6LXFnVk5HU0djX1hhdzV5V01LRW9VZVFZRGJ1a2ppWjlPNG11aWFoMGtFTnlKOEp0bDNlSUVfSXpBdjZGZ3EwVFlkYUJKQ3dEUkgyOGZGZ0VZaXFLQTV6RmxJVzh0akdRUlJvS1hPRFhycXVhWlRsZnJxRE9kdndlUXVnZGc0OFNYSmFVc0xMTWVYdTZzdGsyYmZQcXA2SFVfRzlVOTZic0tETDNDZUo1dC04?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 05:53:41 GMT",
+      "snippet": "Google、「Gemini Notebook」をGemini 4へ刷新 ハルシネーション93%削減  디지털투데이",
+      "topic": "gemini"
+    },
+    {
+      "source": "Gemini / Google AI 関連",
+      "category": "news",
+      "title": "グーグル、8時間の録音を文字起こしできる「Gemini Transcribe 1」 - Impress Watch",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kYk8wUGs5NXE5NDBObEVXOG5VTlpIZFNQYnM3el9IbG9Da3AzSEhmMmpqQ3ZyRS1KejlXZFJRSkY5TTFEdU1Ud3NINDkwS0dYZXBfSldIWDJfbEZpQkVjbEQ5Z3E?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 05:13:15 GMT",
+      "snippet": "グーグル、8時間の録音を文字起こしできる「Gemini Transcribe 1」  Impress Watch",
+      "topic": "gemini"
+    },
+    {
+      "source": "Gemini / Google AI 関連",
+      "category": "news",
+      "title": "グーグル、8時間の録音を文字起こしできる「Gemini Transcribe 1」 - ｄメニューニュース",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pbXhGSDR0MXBxNkhZNjlaQm5ZVlotY3loS1JIdUVuS3pzQ3YyQ1JMVktKVVM2TDdyd2NLX3JLVk1Hb1JVRXRUZlVvNENqY05jWTBKR0RINE55ZVZJZ2dyek8wSHFtaWNhTzNpaC1OS1djR0xuajFzclBzS3lhZ9IBgwFBVV95cUxOLThQVTJ5TjI0N1loSldJZjJtTG5fWXVKWlNaMnBkd0NrVmRrTlBLUDVpZ1U0U3EzaE85Nm5aNVlsUGk0UEVoQ0hxaURrTmRrMkJ2QzFMcVhuaWNGU1hFSFNPdWtUSG1JcERvYmVCQ3lFczV4ZWtqbW4xbUpCUUR3WlpUUQ?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 05:13:00 GMT",
+      "snippet": "グーグル、8時間の録音を文字起こしできる「Gemini Transcribe 1」  ｄメニューニュース",
+      "topic": "gemini"
+    },
+    {
+      "source": "ChatGPT / OpenAI 関連",
+      "category": "news",
+      "title": "「タイム」年間人物にアモダイ、宿敵OpenAIの数億ドル株式を保有 - BigGo ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rWDNvaGo1WkxRUFFtM29TcGZiNV9WekNKQkJaYUthMGRGN291Q2xLLWk3bkxsZFNET21FUjVwTnduQUd2ZjhUaHVOaXVyRDdKeGl5TDdzV2E5YVNmX2c0Q1hVTklEclA0TXptdlIzbzg0bnZp?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 04:25:00 GMT",
+      "snippet": "「タイム」年間人物にアモダイ、宿敵OpenAIの数億ドル株式を保有  BigGo ファイナンス",
+      "topic": "gpt"
+    },
+    {
+      "source": "Anthropic / Claude",
+      "category": "news",
+      "title": "Anthropic、常駐型AIエージェントClaude Duetを正式提供。指示を待たずに業務を進める - マイナビニュース",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5nek9XS29tSzNkeXdZaGpzdVlWTUFkVE1uRm1Ma1lnakh5amlRYzJTMml5ZHdVU04wMkZrM29XMC1UMEJrcFBKVnlib21VeWx6SzRfZVh6TThkU0ZF?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 04:21:03 GMT",
+      "snippet": "Anthropic、常駐型AIエージェントClaude Duetを正式提供。指示を待たずに業務を進める  マイナビニュース",
+      "topic": "claude"
+    },
+    {
+      "source": "ChatGPT / OpenAI 関連",
+      "category": "news",
+      "title": "ChatGPTは電気と水をどれくらい消費するのか？ - GIGAZINE",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5SOFAyT05Fdlk0Y2U5T2Vqamc0QUU0MC1pUDlqSDc4RmNFUTVVQUExMTNkZGRFdFNxNlhxWXhZMzVtVUk2T3Z5SUtqYXNsWE11ZnphMG54QmVKX2hLdUVYY3dreThQUkUyUnQzVG9XVWtuVmFySzdZNA?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 04:19:00 GMT",
+      "snippet": "ChatGPTは電気と水をどれくらい消費するのか？  GIGAZINE",
+      "topic": "gpt"
+    },
+    {
+      "source": "ChatGPT / OpenAI 関連",
+      "category": "news",
+      "title": "ChatGPTは応答ごとにどれくらいの電力と水を消費しますか？ - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORTNTbG9ranJSUk9YQnFNSEV6aURkTjhGWWRVcE0tRHo5R0ZXcldDTlVMQmhmenJUWDNwYWNLelhITERIY0t2TS1tVEtlaF9zc3VTbFVrX0ZRNE5vOVprVHRlUEVQTVF0VDY0ejRhSjR2NEI2SV9Ed1M5ZFhfSnhKcmtNbUI4NW9NY0E?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 04:15:01 GMT",
+      "snippet": "ChatGPTは応答ごとにどれくらいの電力と水を消費しますか？  Vietnam.vn",
+      "topic": "gpt"
+    },
+    {
+      "source": "ChatGPT / OpenAI 関連",
+      "category": "news",
+      "title": "OpenAI、ウーバー元幹部ジェフリーズ氏をCMOに起用 IPO準備と信頼構築へ - BigGo ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1EWm9kdHZBR3pkMXZtaTg3aEpUY2wzcWtDMjNPR19wRS1PbHFyWWFMMmVOSFRWem12MFptQV80dnlXTERPOFljemNkdlQ2Z0NOTkxFcTZ1U2J3Z1dWd096a1FmRHJRaW5sWjY2R0Vuc3R0a0FH?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 04:05:00 GMT",
+      "snippet": "OpenAI、ウーバー元幹部ジェフリーズ氏をCMOに起用 IPO準備と信頼構築へ  BigGo ファイナンス",
+      "topic": "gpt"
+    },
+    {
+      "source": "ChatGPT / OpenAI 関連",
+      "category": "news",
+      "title": "AI生成画像をあえて人間の手で再現 OpenAIのCEOを描く映画の広告施策 - PR EDGE",
+      "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5McmoyQTdreFRIZTJ4S25oS092Wm1SNkVPM3hjOHZGN3M5WTBBemhNOTFmSGdObXYtOElSRzJn?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 04:00:46 GMT",
+      "snippet": "AI生成画像をあえて人間の手で再現 OpenAIのCEOを描く映画の広告施策  PR EDGE",
+      "topic": "gpt"
+    },
+    {
+      "source": "ChatGPT / OpenAI 関連",
+      "category": "news",
+      "title": "ChatGPTに200回質問するたび、コップ1杯分の水が消えていく（ギズモード・ジャパン） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tSVlZaTFUekhVaG5OdXpyTmwzZGU1Ukt0OXlNRDg2ZkJ2TTJSR0pJNUhmWWhya0EyNk1ZbVFQZVlmdHRLZVg2U3JZcjJGWjRPRjF5amFnV1hFWVJvcTRaeUZ2WFcyQldUOHY1anJMTXBSdDNaalltT2dvbzVXX0U?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 04:00:01 GMT",
+      "snippet": "ChatGPTに200回質問するたび、コップ1杯分の水が消えていく（ギズモード・ジャパン）  Yahoo!ニュース",
+      "topic": "gpt"
+    },
+    {
+      "source": "Gemini / Google AI 関連",
+      "category": "news",
+      "title": "グーグル、検索ライブに画面上の視覚回答を追加、Gemini 4 Liveが基盤 - BigGo ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44SkRHZlJralBrR0t6TFotc2R2ME1QdURqZmE0Q2xRaFJzX3RrRGN2NnNuMmtLLXZpWHZ0akNjbEpmcGY5eXFzX25Cakd2NU1jV0NmNzZIWUlrMldzTV9aMzdkTkhMN1U5dHF5enlvekZfQnd3?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 03:55:00 GMT",
+      "snippet": "グーグル、検索ライブに画面上の視覚回答を追加、Gemini 4 Liveが基盤  BigGo ファイナンス",
+      "topic": "gemini"
+    },
+    {
+      "source": "Gemini / Google AI 関連",
+      "category": "news",
+      "title": "Googleが文字起こしAI「Gemini Transcribe 1」と「Gemini Transcribe Live 1」をリリース、日本語対応でノイズに強い - GIGAZINE",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pVkZJUHlkYVhETWk0Y0pEVWVfOFFNNjFfemhjYW9JOGdmNDZveUY5SGRSYkxQZk5wdmFua0NuM1F1TG9MWTR1SUpqMmppUllFall2V0ZTcm5JMmtFMG1TcUo0anBLQ2t5Tnh4ZQ?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 03:54:00 GMT",
+      "snippet": "Googleが文字起こしAI「Gemini Transcribe 1」と「Gemini Transcribe Live 1」をリリース、日本語対応でノイズに強い  GIGAZINE",
+      "topic": "gemini"
+    },
+    {
+      "source": "Gemini / Google AI 関連",
+      "category": "news",
+      "title": "Googleの「AI学習オフ」はチェックを外すだけじゃ終わらない。あわせて見直したい2つの設定（ライフハッカー・ジャパン） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wNV9oMFI4N1BzRnVTMkhqSzlaYVlMSV9fWkdKdExCa2RRSXA2aHlWSW5PeFp6NWgxUHFoMnhSRlNzcXdsOWxabGNjcW1HY0tSenlzUXhfYXBXQm5Ed0ZjSHVXc0FtLVVjVmZ4VUxsd1RhZXl3a283Tk1hUW1nVGM?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 03:51:01 GMT",
+      "snippet": "Googleの「AI学習オフ」はチェックを外すだけじゃ終わらない。あわせて見直したい2つの設定（ライフハッカー・ジャパン）  Yahoo!ニュース",
+      "topic": "gemini"
+    },
+    {
+      "source": "Gemini / Google AI 関連",
+      "category": "news",
+      "title": "グーグル、高精度AI文字起こし「Gemini Transcribe Live 1」「Gemini Transcribe 1」発表（ケータイ Watch） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHSW1pRFhqeE9hNl92UDJwTEQxYzdLRVQwd09nWXMtcHBwRjZCTHRfVXp0d1lTZVBWLWlmTFFpNW54UTVpOUtFVmZOckduMWdteGhSZnFIOFhQdXlkTlZNWll3R0xBWmNhck1jNVVwRnlwNFY1UTVqSnJGUkJiYzQ?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 03:47:00 GMT",
+      "snippet": "グーグル、高精度AI文字起こし「Gemini Transcribe Live 1」「Gemini Transcribe 1」発表（ケータイ Watch）  Yahoo!ニュース",
+      "topic": "gemini"
+    },
+    {
+      "source": "Anthropic / Claude",
+      "category": "news",
+      "title": "Anthropicが報告、今や社内分析クエリの95%をClaudeが処理する - infoq.com",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zajhNeDktWnVLNzU5MEtqcnhnSENqSU1aZENRaTZIR1pLQTJxaTVHdTJvaE01Q0JLT3BVb0lDQzU5T2t5dk1TQU1SVW5ZdW1zTGNzT1FnTmdEandFTTM5c2F1NHpIZ2hxdFBjTXV4cnJnZk0?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 03:37:45 GMT",
+      "snippet": "Anthropicが報告、今や社内分析クエリの95%をClaudeが処理する  infoq.com",
+      "topic": "claude"
+    },
+    {
+      "source": "Gemini / Google AI 関連",
+      "category": "news",
+      "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表 YouTubeの字幕も高精度に - ITmedia",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1TWjhZQnhqZjl5TzRvcVJxVG1BS19QNlhyOXkzZDJHYXFGek9OdzFaMzN4MFM0aXdSdnFfNWNjcnhIZWlFemFiYkRNU25nYlAwaFY5TjJOYldseEdXLUpJbEkyMko3aHc2SVE?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 03:32:56 GMT",
+      "snippet": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表 YouTubeの字幕も高精度に  ITmedia",
+      "topic": "gemini"
+    },
+    {
+      "source": "ChatGPT / OpenAI 関連",
+      "category": "news",
+      "title": "OpenAI、ウーバーのジェフリーズ氏を最高マーケティング責任者に起用（TBS CROSS DIG with Bloomberg） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54QlJvelNWUTBISndLRnJNRDBoQ0NkX05wUTFWaE8wVmZLSU9vekJzM2tFUkRtTjZWakliZlg0eFAtYkgtY3dUVTd3d204bjR6NWV3blFGb0hhZkJzdzlIT29DaEo1U3hSQjlLekNqU0F2eG51X0s4M0xJcFNzZG8?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 03:32:14 GMT",
+      "snippet": "OpenAI、ウーバーのジェフリーズ氏を最高マーケティング責任者に起用（TBS CROSS DIG with Bloomberg）  Yahoo!ニュース",
+      "topic": "gpt"
+    },
+    {
+      "source": "ChatGPT / OpenAI 関連",
+      "category": "news",
+      "title": "米OpenAI「ChatGPTの電力消費量は1質問テレビ15秒、水1粒」 - 環境ビジネスオンライン",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9aQnZCcTdQRWdkekxNZmhlVlAwbGl0QWJhTkpvU3NzcGNleUxCeHVyNF9IZE14LWJyWHVWdDVMLXZkWVFULVRPd3R1Y0pMRDRqQlJZVEdTQ1dOTWpwVUxQcUpENTFHbXNMZWdDXzA0cGFHT3FwLXFwU3FGdGw?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 03:27:01 GMT",
+      "snippet": "米OpenAI「ChatGPTの電力消費量は1質問テレビ15秒、水1粒」  環境ビジネスオンライン",
+      "topic": "gpt"
+    },
+    {
+      "source": "ChatGPT / OpenAI 関連",
+      "category": "news",
+      "title": "OpenAI、Georgie JeffreysをCMOに任命 グローバルマーケティングを統括へ - Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTEhfS29SSC1HeW1XX3ZtZlpLLVFTWE1GT25DOHVOTWpOdHFQZ2ZXYVJENWpycVNHdzkzQUFRbVM0amViTlZzVHVXRS1uWF9zUzdTNXQ2MjFHTVhiZ1VvUGFVUUhUQmJGa21QalB1V1lldnBkSW02V0d2NjZFQV9oei1XczRLa2hDQVNJ?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 03:11:03 GMT",
+      "snippet": "OpenAI、Georgie JeffreysをCMOに任命 グローバルマーケティングを統括へ  Unite.AI",
+      "topic": "gpt"
+    },
+    {
+      "source": "ChatGPT / OpenAI 関連",
+      "category": "news",
+      "title": "【アーカイブ配信】AI時代のサイバー防御――情報資産を守り、企業変革を進めるために - ビジネス+IT",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tYWZ0SXpkTl8wYlh2ZDZpb1N0LVh2dGdyay0yN2phdXczbUhnQ21GU3ZwY2dfNEJnMG9kbTZhZHFzQVBabXY0WEdnR3JjNFZmQW52UkpB?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 03:05:54 GMT",
+      "snippet": "【アーカイブ配信】AI時代のサイバー防御――情報資産を守り、企業変革を進めるために  ビジネス+IT",
+      "topic": "gpt"
+    },
+    {
+      "source": "Gemini / Google AI 関連",
+      "category": "news",
+      "title": "グーグル、GeminiエージェントをGoogle Workspaceに段階展開―チーム minis に専用メールアドレス - 財経新聞",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ud3d0WG5fYlZKNjlqaGJSMTR1aWpKUjQ5bk9xeUJPN0NndHNOby1PZi05VV83dDlTajFiN0h1ejlQdzJsMVZMNXZVS3dkQm5pbENVVW4zWkNidl9teHNZNTl3a9IBaEFVX3lxTE9SZnk4UUlJNUlqVUJUaGlqNkdUOG1nUjA5YldXdmUxTkdOVnN2eEpiekkzMGU5TWRkRkpORDhSbkVBaGVNelFhM2Q2XzFUNTA4LUxmdktpbGw0a2FHdlRmYkhMTFJGeHda?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 02:44:14 GMT",
+      "snippet": "グーグル、GeminiエージェントをGoogle Workspaceに段階展開―チーム minis に専用メールアドレス  財経新聞",
+      "topic": "gemini"
+    },
+    {
+      "source": "ChatGPT / OpenAI 関連",
+      "category": "news",
+      "title": "OpenAIは、AIが100年来の問題を解決すると主張している。それは、人間はこれを検証する能力を失おうとしているということだ。 - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWTRlSXA2cGstTUd0d2pxd0dSRTR5MFRjdFhOUXRmUEY0VjZlZEV3WU1XREpFeGFjZGpDTG45MVJxWUxkVzVGMnRITGFrc0R0MklPOUJLVnhzZDhfNUVCUDlqVnFrWGhUa2p0dmdxSDRzVEdxZUZjNFdOU0VFdC1yVFE3UHVQWlRsX3RkaHd5MEFzc2FNM3B6d2RlOF9wQlZjMklEZHFEcG4?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 02:40:16 GMT",
+      "snippet": "OpenAIは、AIが100年来の問題を解決すると主張している。それは、人間はこれを検証する能力を失おうとしているということだ。  Vietnam.vn",
+      "topic": "gpt"
+    },
+    {
+      "source": "ChatGPT / OpenAI 関連",
+      "category": "news",
+      "title": "どうなるAIエージェントのコンテキスト共有：OpenAIなど4社が標準化を表明もObsidianは反対、GoogleとAnthropicは不参加 - テクノエッジ TechnoEdge",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1X2JIdWVfQ1Y2NGFnZ292Y0pnLTlKQmdfeXlVOEtsYks1bDRjeThacy1uNFA2Zm5veGJ1T05hejVtWXd5TzdxVnR1c215Rlo2Sld4RkFteGlQUDM1WS1MSnJqbDhhbkU?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 02:38:11 GMT",
+      "snippet": "どうなるAIエージェントのコンテキスト共有：OpenAIなど4社が標準化を表明もObsidianは反対、GoogleとAnthropicは不参加  テクノエッジ TechnoEdge",
+      "topic": "claude"
+    },
+    {
+      "source": "ChatGPT / OpenAI 関連",
+      "category": "news",
+      "title": "OpenAI、ChatGPTの「dots」で電話代行を試験―通話相手には毎回AIと明示 - 財経新聞",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5SZXJCVWw0eExLeUJzUmthd1llSG1Ic2l0WFlPVXNMT0VsWUVXSkNfOXU1OTBTVEhjSDdBNUd6MGtlQ1ctQVQySU9YcV80RmVIQktHdUFJMU02MEE0bjlpeGtmZ9IBaEFVX3lxTFBvdG42a3VxRE0tbkUza2YwZWhFai1QSmVzejVhVThSb3hBbWpad0JJb1pmaWdZV1kwekR1aEFxUUczQ0NibmxjQURQMjZPUnkwS2c0M2RJNkRmeHowQ3RCcWU0VzNLeU9u?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 02:32:15 GMT",
+      "snippet": "OpenAI、ChatGPTの「dots」で電話代行を試験―通話相手には毎回AIと明示  財経新聞",
+      "topic": "gpt"
+    },
+    {
+      "source": "Anthropic / Claude",
+      "category": "news",
+      "title": "OpenAIとAnthropicの新モデル、コード流出で長距離推論機能が焦点に - BigGo ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KRjdyTFVJdDJjdHdHNVZ5eDdxemU2UUFzVmFpQzlXcnI4YzM2NEwwQVpTT20tM0hCRkswX08zUWFlYXpwMWxCaDB2LWxldVktUDNTMkp2a3dsUzJjQi1MZ1g1UHdXX1hKc0w2MWVCcXBDUVgy?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 02:25:00 GMT",
+      "snippet": "OpenAIとAnthropicの新モデル、コード流出で長距離推論機能が焦点に  BigGo ファイナンス",
+      "topic": "claude"
+    },
+    {
+      "source": "Gemini / Google AI 関連",
+      "category": "news",
+      "title": "Google、音声認識モデル「Gemini Transcribe 1」「Gemini Transcribe Live 1」を発表（窓の杜） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5TGkwZ21oSkRxSENlOWpMN3VGVVNObXkwcEVOam51cE5GSlZvb1dIVGRBeThJMjZtT3FwOUJoTW1Yek5STWluMFA0UmJkdHpjVjIxUmg5LVRIemczV2ZZa0JqNU5RV3IwdVNIM0QydFZPLURkc0lzcUNSZFN3VlU?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 02:15:00 GMT",
+      "snippet": "Google、音声認識モデル「Gemini Transcribe 1」「Gemini Transcribe Live 1」を発表（窓の杜）  Yahoo!ニュース",
+      "topic": "gemini"
+    },
+    {
+      "source": "Anthropic / Claude",
+      "category": "news",
+      "title": "AI企業Anthropicのダリオ・アモデイCEOがTIME誌の2026年パーソン・オブ・ザ・イヤーに選ばれる - GIGAZINE",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RLThZZ1RZSWhGVW13OWdkN3h1Z3JRdmVKeGhSYkhrNkpBMVV6M09FNmYxRFk0X0FJY0NFYTdWMHJzQkszeGpweDh3QXVuMVl0cThvV1F0UDBpOXV2cVcyYl9ja1VtekJldTU2T0Z3LVB3RUxLanc?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 02:13:00 GMT",
+      "snippet": "AI企業Anthropicのダリオ・アモデイCEOがTIME誌の2026年パーソン・オブ・ザ・イヤーに選ばれる  GIGAZINE",
+      "topic": "claude"
+    },
+    {
+      "source": "Microsoft Research",
+      "category": "official",
+      "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+      "link": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+      "pubDate": "Fri, 11 Dec 2026 02:00:19 +0000",
+      "snippet": "Each December, NeurIPS brings the machine learning community together to share the ideas that will carry the field forward. \nMicrosoft's AI ",
       "topic": "other"
     },
     {
-      "source": "生成AI 総合",
+      "source": "Anthropic / Claude",
       "category": "news",
-      "title": "アリババ「Qwen-SVG」発表、画像・動画・文字・音声を1本のコードに統合 - BigGo ファイナンス",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzWmhCMkxJRGV0U2E2b2RaM1VlU211aWRqckNYLVRmUS03QjNKNE1ZdmpKRmpwSDZQeEVucXUtbUUtWHFybFBRTWhsYlJaVUZYSDFUWnV1dmZfSXpXV2tPUmxRbEhFVlZWdk1UNmNNai10NFd3?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 11:56:00 GMT",
-      "snippet": "アリババ「Qwen-SVG」発表、画像・動画・文字・音声を1本のコードに統合  BigGo ファイナンス",
+      "title": "Anthropic、自律業務AI「Claude Duet」を世界150カ国でリリース…韓国も対象に - BigGo ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BSmV4R3hDNDlENGt3NVRBRWpaWUw0ak9pMU1MX082clZ5MTBFenFERG1BbUFEVzlJRlhldGFDVGtoSzdxTFpabWk0M3VIcm9GeTV5MEZFSjE0emlncnNrQzAtV3pTRXJ6SUpQeHZJdDBrbDlG?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 01:55:00 GMT",
+      "snippet": "Anthropic、自律業務AI「Claude Duet」を世界150カ国でリリース…韓国も対象に  BigGo ファイナンス",
+      "topic": "claude"
+    },
+    {
+      "source": "Anthropic / Claude",
+      "category": "news",
+      "title": "自分から動くAIエージェント「Claude Duet」が正式リリースされる、Claudeとは別アプリでメモリやスキルは共有 - au Webポータル",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5BN2JSUklYbi10Y0VUX0Q0OElSWTQ1ZWM1ZExLT0o3eUNFRlV2eUZkOHZ2WEJVWS1RdlhwNUVFdE8zbkNqWEktemZQNzFYRl9DNGJkdElZd1VyWkFGLU1SZm1Pc3BfSFUwMklRQ013?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 01:40:00 GMT",
+      "snippet": "自分から動くAIエージェント「Claude Duet」が正式リリースされる、Claudeとは別アプリでメモリやスキルは共有  au Webポータル",
+      "topic": "claude"
+    },
+    {
+      "source": "Anthropic / Claude",
+      "category": "news",
+      "title": "自分から動くAIエージェント「Claude Duet」が正式リリースされる、Claudeとは別アプリでメモリやスキルは共有 - GIGAZINE",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44RUt4cldWZmt1SEJyLXAzRUx1M2o3MzR5NHlOTzNsQVRoX1NadVFWUTZja2pRaVBzOHhwbmlaOW9OaDFlQmk1ejdHLUpyWjVJREdFSlIyUmZWY00?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 01:40:00 GMT",
+      "snippet": "自分から動くAIエージェント「Claude Duet」が正式リリースされる、Claudeとは別アプリでメモリやスキルは共有  GIGAZINE",
+      "topic": "claude"
+    },
+    {
+      "source": "Anthropic / Claude",
+      "category": "news",
+      "title": "仕事を先回りして進めるAIエージェント「Claude Duet」、研究プレビューを終え150か国超で提供 - BRIDGE（ブリッジ）",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9qNGprbmltaHVzSUNrRFdRUmhrRnR1eDVtZDJnWDVRaDRHeHFvYzI3X1RoRWFta0t5TmRXS2NhVm5ibTZ1eGlnanBmZDM4UVZnVXVYR0E0UTdDeXkzWmxFSVB6UUQtZ29oUDN1OGVR?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 01:20:39 GMT",
+      "snippet": "仕事を先回りして進めるAIエージェント「Claude Duet」、研究プレビューを終え150か国超で提供  BRIDGE（ブリッジ）",
+      "topic": "claude"
+    },
+    {
+      "source": "Gemini / Google AI 関連",
+      "category": "news",
+      "title": "グーグル、Chromeの「スキル」に3つの新機能 「Geminiと会話して作成」などが可能に - CNET Japan",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56RlE1V24zNkM0MVdrandTVFJ6TnFmbGZoT0xZaE12VDZ4Vmh0aFh6dlBaN2hxTmotQUFDR0MtMDQ2V1VSUmxmNExnRDh1WWJOaEE?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 01:17:00 GMT",
+      "snippet": "グーグル、Chromeの「スキル」に3つの新機能 「Geminiと会話して作成」などが可能に  CNET Japan",
+      "topic": "gemini"
+    },
+    {
+      "source": "ChatGPT / OpenAI 関連",
+      "category": "news",
+      "title": "ChatGPTの会話が暴力の一線を越えた場合、最長24時間のアカウント停止と保護者への同時通知 - BigGo ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9jX0ZDYXloeHFVTks3T1hGc1pOWmp2TGRhbmRkdW9ibEdDbVpnSFFLNXFlX3UxbmNXUTVMYXdWeGUxa2R6OXYxSmdxSGd2a2g2UnlKTHdLMmhUcWMyclo3Ql9mNGxab0FpYUhaVnNDbXduZWp2?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 00:55:00 GMT",
+      "snippet": "ChatGPTの会話が暴力の一線を越えた場合、最長24時間のアカウント停止と保護者への同時通知  BigGo ファイナンス",
+      "topic": "gpt"
+    },
+    {
+      "source": "Anthropic / Claude",
+      "category": "news",
+      "title": "TIME「今年の人物」にAnthropicのダリオ・アモデイCEO - 디지털투데이",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZE5ZbGk1enpZVGV4WUZNb1Z0Wlp0OFhlRHVlWjZ6ZXJHcExvek1oaTFJdE5kcXlQcUlaQ1dBTHdOMzVIel9sTnJfclVfcmZHTG1WTEpaNFBMczVoWjFLeDVHZ2hJS09nVmtkY3FWdXRia0RnZWNGSUt4X3NjaWM3S25laFdJbFdBalNyQjFONWdXR0Z1ZEozU0lJTVFJZGFtcGZDUkZ6cUhFU0U?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 00:54:33 GMT",
+      "snippet": "TIME「今年の人物」にAnthropicのダリオ・アモデイCEO  디지털투데이",
+      "topic": "claude"
+    },
+    {
+      "source": "Anthropic / Claude",
+      "category": "news",
+      "title": "Anthropic、業務用AIエージェントを150カ国で発売 - Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9UYmRhb2N0SDVSNnhsQVd5M0lNRVR3M3F1M29zVjU2d2tkdm1uUlp5Uzk3UmdpMkYweEkxWDlVU2xxbFNwdzFadEtVMHZHM2tPcGNrNDRvN3FoX0MtMGV5elhSenQ0a25JMVktbnVRemR3alR4eHF1Wk5B0gGOAUFVX3lxTE1ETFF2QjZQVXY2NWNjc2tuUHdZbnY3aXV0aDhJSGtZMjNSWjFEUktkTkp3WUVuNWU5amtPWldtZU1YcEVwYXU1QjdwOEpwWExkOG93VWN4bTFtZ1hBUkhIMHZXU3NwSlphNlNXMGNaQTM5TFcxWVMyWHlUNWl2MnF3dUxDU2ducFZXTGdmM1E?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 00:46:00 GMT",
+      "snippet": "Anthropic、業務用AIエージェントを150カ国で発売  Chosunbiz",
+      "topic": "claude"
+    },
+    {
+      "source": "ChatGPT / OpenAI 関連",
+      "category": "news",
+      "title": "「学習塾のおすすめは？」とChatGPT・Geminiに質問、最も多く挙がったのは明光義塾（言及率59%）=ブランディングワークス調べ - ICT教育ニュース",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DSnRYRURzNzhnSGxjd00wcF9QQnFBOFVTZ0toRU53ZUVLYzd0ZTRXWGhKajdyaERJZ0NUM3JnZVdJem8zZ1IwOHlyTGp6aTdEWEJtblRYejJyWkU?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 00:33:48 GMT",
+      "snippet": "「学習塾のおすすめは？」とChatGPT・Geminiに質問、最も多く挙がったのは明光義塾（言及率59%）=ブランディングワークス調べ  ICT教育ニュース",
+      "topic": "gpt"
+    },
+    {
+      "source": "ChatGPT / OpenAI 関連",
+      "category": "news",
+      "title": "ChatGPT、「危険な会話」を強制終了へ 他者への暴力の恐れがある場合 アカウント停止も - CNET Japan",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95U3BCcUxqYnJoS2ZBVlNwdjdfWUJ0QmdTSjlUTjAtMzdXVndBUGZkcmdCUDlhbFdkYVJ0RXlqNWNDX1ZNTy1XekZ0UkZPWjBjY1E?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 00:30:00 GMT",
+      "snippet": "ChatGPT、「危険な会話」を強制終了へ 他者への暴力の恐れがある場合 アカウント停止も  CNET Japan",
+      "topic": "gpt"
+    },
+    {
+      "source": "Anthropic / Claude",
+      "category": "news",
+      "title": "米TIME誌「今年の人」にアモデイ氏 生成AI「Claude」開発のAnthropic CEO - CNET Japan",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SYjQwUGoxM1Vmb0VzeFBnbkZnUVdrTEktSjdpYkk2WmVMUXRZTXp3YTZJN1l0WXdmMnhIUUE3bVVPeTJNN1RNeDJzQkxxRlJIcGc?oc=5",
+      "pubDate": "Fri, 11 Dec 2026 00:05:00 GMT",
+      "snippet": "米TIME誌「今年の人」にアモデイ氏 生成AI「Claude」開発のAnthropic CEO  CNET Japan",
+      "topic": "claude"
+    },
+    {
+      "source": "Hugging Face",
+      "category": "official",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "link": "https://huggingface.co/blog/training-swarms-part-2",
+      "pubDate": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "snippet": "",
       "topic": "other"
     },
     {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "Lucidean、AIデータセンター向け光技術の商用化に向けてシリーズAで4,400万ドルを調達 - Unite.AI",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVW43NU9mQmdVWkItQ2NtY2FtTGlEQVlXbTJNbDBSanA0MVJUMlVJUWl5V0pKaHVMNklyUUhVdzRlRWdyLUR4cVBHVHZhVjZiLUhhZ3pteXhtUEhXSV8yUGZMYkdMMERCcG4yVW43TGNpZlJOb050a0MwS3BQMVNpWmxQTkRYbndmMms2SE45czgwcmxHRGsw?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 11:46:04 GMT",
-      "snippet": "Lucidean、AIデータセンター向け光技術の商用化に向けてシリーズAで4,400万ドルを調達  Unite.AI",
+      "source": "Hugging Face",
+      "category": "official",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "link": "https://huggingface.co/blog/hf-s3ream",
+      "pubDate": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "snippet": "",
       "topic": "other"
+    },
+    {
+      "source": "Anthropic / Claude",
+      "category": "news",
+      "title": "Anthropic、待機リストを廃止 「Claude Duet」が150カ国以上で提供開始 - BigGo ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1TUF5MDJrOVNnYVdzeWFUTTJYeV84bHBxYnhWNGNVU2ZrU0FlOHRYeURuQ0RKRWc0b1A3M1RhcXhaNDB5VzNCc2Vtem43Qk5VWVotY2dUZjJQOVZiMEhtV1FBV1JQUWF5eWRMU18zcndZY2l2?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 23:55:00 GMT",
+      "snippet": "Anthropic、待機リストを廃止 「Claude Duet」が150カ国以上で提供開始  BigGo ファイナンス",
+      "topic": "claude"
+    },
+    {
+      "source": "ChatGPT / OpenAI 関連",
+      "category": "news",
+      "title": "OpenAIがChatGPT 1クエリあたりの電力・水消費量を初公開 — 直接消費より発電に伴う間接水消費が桁違いに大きかった - ai.freelance-job.com",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WaHUxV2N2VDBEblg3X25HRlpTSVdtdWhfd21hMXpJVWZfX2NjMDdQQlNRcEl1Szd5cmYxbU9CMDRpX0tTalRBSmZ1eGw0WTlNVXRBcGY2aGZWOEhkOU1pNXJ1NEdpSlRDNTNuSVN3?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 23:35:43 GMT",
+      "snippet": "OpenAIがChatGPT 1クエリあたりの電力・水消費量を初公開 — 直接消費より発電に伴う間接水消費が桁違いに大きかった  ai.freelance-job.com",
+      "topic": "gpt"
+    },
+    {
+      "source": "Gemini / Google AI 関連",
+      "category": "news",
+      "title": "GoogleがGeminiに「AI同僚」機能を追加 — メールアドレスと職場IDを持つ「Gemini minis」がOpenAI「Dots」・Microsoft「Muse」に対抗 - ai.freelance-job.com",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45RnMxdThQc1RLRUk5VHBLRlVZM1U4S3owbkNRSzdRQjVxaGZuSW0xT3VtQXBRdnQtUDdpaDZPTjNzRGJSckV1QTdvNFdpbWZLMHE1aWVsZ3Q2TGpla3JEOUtQTUh5QU1raUQzaUdB?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 23:35:39 GMT",
+      "snippet": "GoogleがGeminiに「AI同僚」機能を追加 — メールアドレスと職場IDを持つ「Gemini minis」がOpenAI「Dots」・Microsoft「Muse」に対抗  ai.freelance-job.com",
+      "topic": "gpt"
+    },
+    {
+      "source": "ChatGPT / OpenAI 関連",
+      "category": "news",
+      "title": "ChatGPTが暴力リスクを検知すると会話を強制終了・24時間アクセス停止へ — OpenAIが段階的介入機能を導入、初期データで危害リスク示すメッセージが43%減少 - ai.freelance-job.com",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE41cURyY1BPclZ3ZEdHUkpITmRXX0tKRkJDS0JNWFlleFFMTi05N29Kd2dtaWJNRWpPQjRCSnF2cnV6S3Jrd3N5UjF6dURYUVNPSEFfX3EyQlFvTkdJZ3pUUUc0Y1M0UUZfNnhFbEp3?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 23:35:33 GMT",
+      "snippet": "ChatGPTが暴力リスクを検知すると会話を強制終了・24時間アクセス停止へ — OpenAIが段階的介入機能を導入、初期データで危害リスク示すメッセージが43%減少  ai.freelance-job.com",
+      "topic": "gpt"
+    },
+    {
+      "source": "ChatGPT / OpenAI 関連",
+      "category": "news",
+      "title": "OpenAIのAIエージェントが一部のデータセットでタンパク質構造解析を数時間で完了 — 専門ソフトなしの条件で研究者レベルの精度に到達 - ai.freelance-job.com",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1IdnFnbTNJUUl5dFAxOUF0bE5Nd1NWMkEyUlZob1IwWjVNWkJsSHp4ZDhFZkUxLTZmcjVmanFMLTF0RXFheDVnelhxOUVkTU5vNFdWRk5jWnhaRFhack54M3VTNGNyM1U0OU1CcHVn?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 23:35:30 GMT",
+      "snippet": "OpenAIのAIエージェントが一部のデータセットでタンパク質構造解析を数時間で完了 — 専門ソフトなしの条件で研究者レベルの精度に到達  ai.freelance-job.com",
+      "topic": "gpt"
+    },
+    {
+      "source": "Anthropic / Claude",
+      "category": "news",
+      "title": "AnthropicがAI暗号解析を禁止——報道されたECC脆弱性、量子コンピュータ不要の可能性も - ai.freelance-job.com",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1NZ3BxWlpaaEY5YnBfS0dJcVk3Y3VuM1lvMDYyRGlmYjkxeGNNNDgyeENHMGtQaFZheHNSaXhWWXhmNXg0Tm5RTDFmRFBDWXZxUkpBb3RZX3hxa1VwMjFOS3c2OTNiMDVFNGtrdm5B?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 23:35:28 GMT",
+      "snippet": "AnthropicがAI暗号解析を禁止——報道されたECC脆弱性、量子コンピュータ不要の可能性も  ai.freelance-job.com",
+      "topic": "claude"
+    },
+    {
+      "source": "Gemini / Google AI 関連",
+      "category": "news",
+      "title": "Googleの音声認識APIが36%値下げ＆誤り率改善 — YouTubeの自動字幕にも採用、8話者同時識別で商用利用が現実的に - ai.freelance-job.com",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqVk0xa0J1Z2NSSVI1U3Q4NXhqck44UVNZTnpoUGM2M2MxaGFCYV80MjJOVXl3bXhmUXl6Z0RfUVNZb1BRV0lCRWx1cHFCWDdtX3Y2QTdERlNIUXRsZ1htOUc2TG9reW96eXhCNktB?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 23:35:20 GMT",
+      "snippet": "Googleの音声認識APIが36%値下げ＆誤り率改善 — YouTubeの自動字幕にも採用、8話者同時識別で商用利用が現実的に  ai.freelance-job.com",
+      "topic": "gemini"
+    },
+    {
+      "source": "Anthropic / Claude",
+      "category": "news",
+      "title": "AnthropicのAIエージェント「Claude Duet」が150カ国以上でウェイトリストなし即時解放 — メール・カレンダーを自律処理、確認頻度は約3分の1減 - ai.freelance-job.com",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FYXA1SXFuSl9nNWQ3Vk5NMC14TDhoN1BvNlMyUVQwMGVWNWlMNzhDMl9lZWNLZkc4cC1iUURsT29oZlYxdENRQlZOV0pqSHlMS1RUU3JoUEpDZDAyN3hIWWZOa21ERWVUR2RZdVJB?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 23:35:19 GMT",
+      "snippet": "AnthropicのAIエージェント「Claude Duet」が150カ国以上でウェイトリストなし即時解放 — メール・カレンダーを自律処理、確認頻度は約3分の1減  ai.freelance-job.com",
+      "topic": "claude"
+    },
+    {
+      "source": "Anthropic / Claude",
+      "category": "news",
+      "title": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了 日本でも有料プランで利用可能に - Howl.Link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5EVTBSY1B4RTBnMEoxN3BNcTVFN2YySGFPeFJmbU5tRERPVTRNNkVhNG9hWnNKVFI1N1VV?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 23:28:07 GMT",
+      "snippet": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了 日本でも有料プランで利用可能に  Howl.Link",
+      "topic": "claude"
+    },
+    {
+      "source": "Anthropic / Claude",
+      "category": "news",
+      "title": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了 日本でも有料プランで利用可能に - ITmedia",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14cURoOXFaS0RBcTNRNXVreDYxQWJlOEhaMzBuMGhSMjlOY2dCZUJpRkFYVmk3eXNSMTNpQkpQRW1TRm1YOGFVbE1lWmN4cGZaNC05MjBJOEg0X0ZueUtZTFhIRWpURkpPY2c?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 23:27:01 GMT",
+      "snippet": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了 日本でも有料プランで利用可能に  ITmedia",
+      "topic": "claude"
+    },
+    {
+      "source": "Gemini / Google AI 関連",
+      "category": "news",
+      "title": "70個超！Gemini「アプリ連携」新規追加 - Jetstream",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVVkwNVRXMFZsYWJKVnJWdFBTSDNrQ2dWbWtiRV8zdjRnUU5lbjVibEtpeHdkdlZJZnJ3OEJZWGdrSm93X0JBTERRRXp1VjViRHpITEFwMFAyYmh1eFNwX0lSQlZkQ0xocDhUOFdpQjJKbzA0NHNQNHRBXzN0TGw2c01VcEN4Vm9ZTW81M0NfeVg?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 23:25:30 GMT",
+      "snippet": "70個超！Gemini「アプリ連携」新規追加  Jetstream",
+      "topic": "gemini"
+    },
+    {
+      "source": "ChatGPT / OpenAI 関連",
+      "category": "news",
+      "title": "Quest Diagnostics、ChatGPTで検査データの共有と予約リンクをオプトイン方式で提供開始 - Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYXpXVXBTVlJfdjZRenZadnZpaVRnNUhaZDgzZU9NN3Y2OXRGV0tDQ1FkZjdaZHlsMGthaWxzbV9LSjg3c3daV1VGM19welN3Z1lFMWNfaDF0MmZudVRqTF9ENFd1aFhERFlqY0RyaUNkWjJMcU4tcE9feFR3bU5CRUZPdHBiUG9uZWppcVNqaEZIeDYyTVVFZFAwbnBzSll1YVE?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 23:13:03 GMT",
+      "snippet": "Quest Diagnostics、ChatGPTで検査データの共有と予約リンクをオプトイン方式で提供開始  Unite.AI",
+      "topic": "gpt"
+    },
+    {
+      "source": "ChatGPT / OpenAI 関連",
+      "category": "news",
+      "title": "現場は「もうクタクタ」 サイバー防御、AI時代にどう見直す？ OpenAIと国内IT大手が示す対策 - ITmedia",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ET2VoLVJ4QnFHRjh0LThoTlRlMEZqaVhHQlVRZXRhTGFXS2k0OGxVbFZYaHhuV3ZWNW5ZaVlrWENvenYzcXBYeXBxcjRNNGM1SnI2M2NOZlFrTzdCc2t1eS1GenVKMW5Vb19qaA?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 23:00:00 GMT",
+      "snippet": "現場は「もうクタクタ」 サイバー防御、AI時代にどう見直す？ OpenAIと国内IT大手が示す対策  ITmedia",
+      "topic": "gpt"
+    },
+    {
+      "source": "Gemini / Google AI 関連",
+      "category": "news",
+      "title": "GoogleのAIグラスが米国などで発売、米メディアの評価は? - au Webポータル",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5rQVRmZDV4OWN1VzluaU5scnZ6OGxYcHNIRC1UdnQ2NzFqcGY2T3ZVOVhVOHdyUHpYTmEwampReGVmUVZHM0xvU1Brd3p6QUstdmc5eXExRlBRaUlfdzVNdWlRT1RVZ0w1djNBdVhR?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 22:49:19 GMT",
+      "snippet": "GoogleのAIグラスが米国などで発売、米メディアの評価は?  au Webポータル",
+      "topic": "gemini"
+    },
+    {
+      "source": "Anthropic / Claude",
+      "category": "news",
+      "title": "Anthropic、業務向けAIエージェント「Claude Duet」を約150カ国・地域で正式リリース - 디지털투데이",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSHB0MDR4VUh0ZTdHRnFLeWVzWTN5aHh4N1cyMWI2UFhXYXFLRE5Rek12SWVsbGZfa0dEbGxKcWtKUHJ1T3ZORDh0Y04tVU5vMnpOWjg2dlhSNzhyNnA1NjViWlh3X2dJQi0yeHhpWkhpOVY0RmNLNHV4N3c2R0RIV0VHVnFVcVh5N2lHNThqaWU3Si1iZ19Ia1lQN1pueUE3bl9XVzliY0N0WnB0bXV4RGZ6bElEdDNNTzBQanBLVkxLcmJWa251blRlRmZaSjljaHc?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 22:27:16 GMT",
+      "snippet": "Anthropic、業務向けAIエージェント「Claude Duet」を約150カ国・地域で正式リリース  디지털투데이",
+      "topic": "claude"
+    },
+    {
+      "source": "ChatGPT / OpenAI 関連",
+      "category": "news",
+      "title": "ChatGPT／Codexの1回当たり電力消費は「テレビ15秒分」、水消費は「ゴマ1粒大」 OpenAI自ら算出 - ITmedia",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XWlBjVFVHcjJzV29sUWw2TVRrZXpDTFhRTDFOR2ktZTlteVE0bUFaVzVjN3JoUXhjQ2UxR0xiWkFpbXJBcUhvTU84M3B6SXZ6cTc1THlHV2xIanQyMjR2cXJqa2FUWnNnYW9NdQ?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 22:00:00 GMT",
+      "snippet": "ChatGPT／Codexの1回当たり電力消費は「テレビ15秒分」、水消費は「ゴマ1粒大」 OpenAI自ら算出  ITmedia",
+      "topic": "gpt"
+    },
+    {
+      "source": "Gemini / Google AI 関連",
+      "category": "news",
+      "title": "Googleの企業向けAIエージェント「Gemini agent」全世界で提供 AIに専用アカウントを与える新機能とは - ITmedia",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qeE5ESm1vMkFGR1BDLUh1d0dSMmhWUVoyQVhxRURqSWYwMGo2Qnc5azRnaUZweHdQRHpadnQ3ckZOQnNndHpROXNIbURaNTVpdXlPbTBuekF2WjZqNFpUSnE3Y056U0hsWFJHcnJaT2Y4Tkpa?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 22:00:00 GMT",
+      "snippet": "Googleの企業向けAIエージェント「Gemini agent」全世界で提供 AIに専用アカウントを与える新機能とは  ITmedia",
+      "topic": "gemini"
+    },
+    {
+      "source": "ChatGPT / OpenAI 関連",
+      "category": "news",
+      "title": "OpenAIのGPT-6.2 Astra、クライオ電子顕微鏡解析を突破 専門の構造生物学者に匹敵 - BigGo ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0yY3Z6ZGRBZkwyNktVY3QtQlJRZ2NMUDc5OHBZUWVqRkVuV0Z3M3ROUU5QRGxQWHlYOVNNQTJtTFVTMFdyU3Zia3FONGttOVhIQ0szMHoyeEpqWGVNdHBaalZ3YVU1TWc2VVJWOFdNR1Jfb1NK?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 21:35:00 GMT",
+      "snippet": "OpenAIのGPT-6.2 Astra、クライオ電子顕微鏡解析を突破 専門の構造生物学者に匹敵  BigGo ファイナンス",
+      "topic": "gpt"
+    },
+    {
+      "source": "Gemini / Google AI 関連",
+      "category": "news",
+      "title": "グーグル、音声認識「Gemini Transcribe」2機種を投入 8時間録音を一括処理、誤り率2.2%に改善 - BigGo ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Jc3hvYzdkdC03akROWTZKSERCZ2N5OGxpSkc0bWt4M3FaQ3ZqRk8xckx1RmZTR0RMVG1kQ25uMjhleHRIcmdmTXRiMUdxM3RYQkIyWTFDWENCSXZNdmxlUHptRzg0NHlvajVqckZONXFSckpG?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 21:35:00 GMT",
+      "snippet": "グーグル、音声認識「Gemini Transcribe」2機種を投入 8時間録音を一括処理、誤り率2.2%に改善  BigGo ファイナンス",
+      "topic": "gemini"
+    },
+    {
+      "source": "Anthropic / Claude",
+      "category": "news",
+      "title": "Claude Duet、ウェイトリスト廃止で150か国超に 日本も対象、EEA・英国は後日 - innovaTopia",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9EX29HVW5NTmg5R1pTZTF6VC1GWi1GRDlHZk83Nmwwa1pjLWVuZEhMRGN2RXhEMU8wREFSdlpHNVpEbXlKTXBOQ3A2Rjc1UEJaZDN3?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 21:32:47 GMT",
+      "snippet": "Claude Duet、ウェイトリスト廃止で150か国超に 日本も対象、EEA・英国は後日  innovaTopia",
+      "topic": "claude"
+    },
+    {
+      "source": "ChatGPT / OpenAI 関連",
+      "category": "news",
+      "title": "マツダとOpenAI、Astraで車両設計 空力と衝突安全でAIが設計案を探索 - innovaTopia",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNWXJHeUdyRE50TG9MaHRXLXlweE9EX2UtYklEWW5kZ2UxMW1Kc2cyNDdiSlJZa1Q0NWxyc0xvazlnVExkUGNhMnpkaEh2THV5LUdJ?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 21:32:29 GMT",
+      "snippet": "マツダとOpenAI、Astraで車両設計 空力と衝突安全でAIが設計案を探索  innovaTopia",
+      "topic": "gpt"
+    },
+    {
+      "source": "Anthropic / Claude",
+      "category": "news",
+      "title": "Claude Duetが一般提供開始、待機リストなしで153カ国に - Pasquale Pillitteri",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPa3IwZ2JWNW81anVZVkd0aTNfZnYtZENNNksyeG5qU05oMDNUOWkwRUsySFZKLVpfMTU1bnQ1M21hOC0wOHREOUV4WFRIdHFmZ1ZDOWV1OXlHcmllSnJmdVZ5SjFMRVBoejQ0MmJiQ09aZGkyUG13RTZSMDZSQ3c4Rjl1RVo?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 21:18:05 GMT",
+      "snippet": "Claude Duetが一般提供開始、待機リストなしで153カ国に  Pasquale Pillitteri",
+      "topic": "claude"
+    },
+    {
+      "source": "Anthropic / Claude",
+      "category": "news",
+      "title": "【特集】 急ぎのメールに最速で気づくのは？Claude Duet・dots・Museを同条件で検証 - PC Watch",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nbFlDc3V3MWlZWkkxSWJaaDNmUGhmQUJzWlZGVVVfd3Q2a0dKSmN4Z1d1LWpvbk5MdDRkV09rX3MwbGZraVZYdko2M2dmam9ETDk4VWUyZklzYWJhQXpZa0U4d0ZoQnF0QUxyRmJ1VQ?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 21:11:00 GMT",
+      "snippet": "【特集】 急ぎのメールに最速で気づくのは？Claude Duet・dots・Museを同条件で検証  PC Watch",
+      "topic": "claude"
+    },
+    {
+      "source": "Gemini / Google AI 関連",
+      "category": "news",
+      "title": "「Geminiが使えるAIグラス」が米国で発売。日本にもたぶん来るはず - Gizmodo",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lbXFvRFlUd3BKU2ZaNjRWWERWQ0lrRnQ2bjJKdkJNZktPM2JWUGZTRnNvUDk0Z09FNlBmV0tVQ1Yzc1E3UkZUcF9lWEhnSmFzWnRmbjl4RmRfeXNVUkk0UWIzYkNidEtqM01mMUxFMDk?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 21:00:00 GMT",
+      "snippet": "「Geminiが使えるAIグラス」が米国で発売。日本にもたぶん来るはず  Gizmodo",
+      "topic": "gemini"
+    },
+    {
+      "source": "Anthropic / Claude",
+      "category": "news",
+      "title": "Anthropic、Claude Duetのリサーチプレビューを終了し、ウェイトリストを撤廃 - Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcnJ1SlF1OTBlOEhSYzAwSlM3ZjJoVG1fSC1DYjZXQmdzZC1TS3I5WHRkUlhBbkdsOW9EVWdaYzluRTA1QmNjUFRhR0ludWpfRjlWV2p2MTJEenR3M291WGJoTzZnUjd2QlB2b2ZzeWpQTUJQbDdmOU5QajhzaXRjbVV5NjAzWHlwR1F4QU1oZHlaMkE?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 20:15:04 GMT",
+      "snippet": "Anthropic、Claude Duetのリサーチプレビューを終了し、ウェイトリストを撤廃  Unite.AI",
+      "topic": "claude"
+    },
+    {
+      "source": "ChatGPT / OpenAI 関連",
+      "category": "news",
+      "title": "「NVIDIA」フアンCEOは隠ぺい、「OpenAI」も失速…2026年で「AIバブル」が弾けてしまう可能性 - 現代ビジネス",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXN0VVN2VvbFRaQ0FRUnBjRzgwakZYalJIMC1lMG9tQ01nSjBRZjN2Q0Y0VU9HYXBFNkpjQ1JkSU1TYzlRT3ZOVU9VN195Sjg?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 20:05:01 GMT",
+      "snippet": "「NVIDIA」フアンCEOは隠ぺい、「OpenAI」も失速…2026年で「AIバブル」が弾けてしまう可能性  現代ビジネス",
+      "topic": "gpt"
+    },
+    {
+      "source": "Hugging Face",
+      "category": "official",
+      "title": "The Open Data Behind Nemotron Models",
+      "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "pubDate": "Thu, 10 Dec 2026 19:15:09 GMT",
+      "snippet": "",
+      "topic": "other"
+    },
+    {
+      "source": "Gemini / Google AI 関連",
+      "category": "news",
+      "title": "グーグル、ChromeにGeminiで構築するスキル機能を追加 ブラウザへのAI統合を加速 - BigGo ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9lekwwdFF6cGNBbGlGM09BVnRQZGpXazd6T2M0dXRJQjlkc2ZtcnhSZFc5M2QxSlVEcXJrTGlMTjl3T2ZWYW1KcTk2UHdkUmNJMHd6NXNlSHJxdzNSd1IzVnRFQXBBel9hQUZuTzlJbzlyVWNX?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 19:01:49 GMT",
+      "snippet": "グーグル、ChromeにGeminiで構築するスキル機能を追加 ブラウザへのAI統合を加速  BigGo ファイナンス",
+      "topic": "gemini"
+    },
+    {
+      "source": "Gemini / Google AI 関連",
+      "category": "news",
+      "title": "Google、Geminiの接続アプリに7つの連携機能を追加 - Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMXh6TzI0SUFmYWhYckloNHpEWkhKbThZQ2NrZmVqNy1EeWxBTHljejF2YmRDaHlRZEE5bVpvMDZZMHdhbmxINFRJS0pFZ3BESU45b2pkWm1ENEpBbmJjSnNiUnp0UG1CUVZsN3J1dkMtNGZHa0VZbW4tel9ubk1sTVl1YUlXeUktc0FjSFB4dkJmZTFyUXd0SQ?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 18:30:09 GMT",
+      "snippet": "Google、Geminiの接続アプリに7つの連携機能を追加  Unite.AI",
+      "topic": "gemini"
+    },
+    {
+      "source": "ChatGPT / OpenAI 関連",
+      "category": "news",
+      "title": "マツダとOpenAI、AIでクルマの空力を見直す 空気抵抗を試算で9.3％低減 - TopNews",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PMng3azA4YTE3bXRLZHdqa0VfWFU3WTI1cGd2amd0cERJbjRYdzViMnFoNU1oYkRwbzZCVjdPYmxYOERDOUtlZ0l2WDlTRnlQRHBsdmNvaVl1X00wd19YV2hKM1l5S0dNZnc?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 17:38:00 GMT",
+      "snippet": "マツダとOpenAI、AIでクルマの空力を見直す 空気抵抗を試算で9.3％低減  TopNews",
+      "topic": "gpt"
+    },
+    {
+      "source": "Gemini / Google AI 関連",
+      "category": "news",
+      "title": "Google、リアルタイム音声とバッチ処理向けのGemini Transcribeモデルを発表 - Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORHlkaWp6OG5GRHBnNGVncEl0NUJOMUVCMDZITTZBanhuanZUZUZOVWxTVUNYUHE0NkxVMVpmU2xPUGtweFo4bzNpbURLM2xZOTA2VEtsT2dqSWs4dElHbGdaM2E2SDZnTEFUbkJsSVBSZFZOYU9aU2NLNUl6ZzdYTVdzQ0V4dkljQWJnVW40UTEzaktK?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 17:27:05 GMT",
+      "snippet": "Google、リアルタイム音声とバッチ処理向けのGemini Transcribeモデルを発表  Unite.AI",
+      "topic": "gemini"
+    },
+    {
+      "source": "Anthropic / Claude",
+      "category": "news",
+      "title": "Claude CodeのPro、Max、Ultraプランにおける利用上限の仕組み - Pasquale Pillitteri",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQczNVaklTT0g0anREWjF3N29vRW5yNjNoVDJ2dklkaThLYmpnam5XeTJWMWs5WUJTX1p5VEp6Zk41c3dsNjd6azAxUWEycTZhMkowTG5qMjhQTkZjNDFubmlwZld4NmFsdFFmOWVqcUw0WGZTX1BKRWZkR01ZZmpPTHI4LUVRRkdGYkE?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 16:24:56 GMT",
+      "snippet": "Claude CodeのPro、Max、Ultraプランにおける利用上限の仕組み  Pasquale Pillitteri",
+      "topic": "claude"
+    },
+    {
+      "source": "Copilot / Microsoft AI 関連",
+      "category": "news",
+      "title": "Microsoft Fabric、Foundry、Power Platform を横断活用。AIを“伴走者”に、花王が進める企業変革 - Microsoft",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWFF1LVM4WGdLN1IwdzBLRFNFbFpYVk9YbjRMc1pmV2hMc1doa2NJUml3UW1zeXN4QTJPdUVUVEtTaW1rUXE2eUZ1bE5Wdi1HcTR5ZkNzcmh6bGlJQmJoaXlxYy1hOFBjYU85NjQ0by1jbHNZTTNiRzlhN2NkTUpOSTZ4cUR1X3Rmb3NNZw?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 15:42:21 GMT",
+      "snippet": "Microsoft Fabric、Foundry、Power Platform を横断活用。AIを“伴走者”に、花王が進める企業変革  Microsoft",
+      "topic": "copilot"
+    },
+    {
+      "source": "ChatGPT / OpenAI 関連",
+      "category": "news",
+      "title": "OpenAI、ChatGPTに暴力リスク対策―警告や24時間の利用停止を導入 - 財経新聞",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vVGxmYm8wR0plSzlWa1BwM3ozWTRndXlTU2RwMU1pMVRaY1RQeEFsRHZILTZuUmprdlZ3QlQySlI3N01iYWhxbU44NW05aV9wNFRWTzJ5REdDc1FJdE42UDFOUdIBaEFVX3lxTFBCR0JFZG40SnJ3QXd5RWlGYjlZeW5TeEUxTjhOVWNYdDBKTnJlb2ZaTGlybTJXUEkzN2V2RlZQc3h6RHl2UmpDNkg0NG9IWkVHQnFWd1JPRU40Ni1HcGJTUHZYYjRORlVW?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 15:21:50 GMT",
+      "snippet": "OpenAI、ChatGPTに暴力リスク対策―警告や24時間の利用停止を導入  財経新聞",
+      "topic": "gpt"
+    },
+    {
+      "source": "Hugging Face",
+      "category": "official",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "pubDate": "Thu, 10 Dec 2026 15:05:52 GMT",
+      "snippet": "",
+      "topic": "other"
+    },
+    {
+      "source": "OpenAI",
+      "category": "official",
+      "title": "Investing in San Francisco",
+      "link": "https://openai.com/index/investing-in-san-francisco-housing",
+      "pubDate": "Thu, 10 Dec 2026 15:00:00 GMT",
+      "snippet": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Franci",
+      "topic": "gpt"
+    },
+    {
+      "source": "Anthropic / Claude",
+      "category": "news",
+      "title": "Claudeがユーザー名付きプロフィールとExploreを公開、アーティファクトを共有 - Pasquale Pillitteri",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRlZPYllwUWg5YkJvd3IwdkFrVkRnWHM0YzJ5T3JCTkczUDdlb3NWZWFtM1NtYjhLZUFGMGlIZmRNSlFQeVdrMzAzYzFOY0ZvTEl3OFlqR0FBYzVYdTNrTnlqTzd6MERiY3ZhLTloYzQ0MHpScDRyMW4tS0NHTVJlVnZ5RmRLQlFPUGphZTQ2VEc?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 14:20:01 GMT",
+      "snippet": "Claudeがユーザー名付きプロフィールとExploreを公開、アーティファクトを共有  Pasquale Pillitteri",
+      "topic": "claude"
+    },
+    {
+      "source": "OpenAI",
+      "category": "official",
+      "title": "Honoring human rights defenders",
+      "link": "https://openai.com/index/honoring-human-rights-defenders",
+      "pubDate": "Thu, 10 Dec 2026 14:00:00 GMT",
+      "snippet": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and repor",
+      "topic": "gpt"
+    },
+    {
+      "source": "Gemini / Google AI 関連",
+      "category": "news",
+      "title": "Google Cloud上でGeminiエージェントを構築・評価するScale AI - Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONEFJQzZjRXJEbVBDNlJZVG9NRWpZSkp3d21JREVsR05ESDBCclFxOFNLMGdtUmVfdHdKNkMtVDFDR2JSOFd2YU8waVRSSng0MUZVSWNiT1Z1SGkyZmtOa19VeDlXNDEzNS1KY3VUNHBXS01NTmpZcjl2WFluSUYwRFowb3BPUjJ5c3hhSUN3?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 13:28:03 GMT",
+      "snippet": "Google Cloud上でGeminiエージェントを構築・評価するScale AI  Unite.AI",
+      "topic": "gemini"
+    },
+    {
+      "source": "Gemini / Google AI 関連",
+      "category": "news",
+      "title": "Google AIがGemini Notebookのチャット機能を強化？資料を読み込む調査がもっと頼もしくなる「Gemini 4」のポイントをチェック - DXマガジン",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9tRFpaYXhHdTcyVThIWDBkX2dwZHREUHNoQmMzOFRHbFduQmNiVlNJQTZsb3I5SC1idHhJeF9sX1dkZnhEUS1fMzFGWkU4N0RT?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 12:58:17 GMT",
+      "snippet": "Google AIがGemini Notebookのチャット機能を強化？資料を読み込む調査がもっと頼もしくなる「Gemini 4」のポイントをチェック  DXマガジン",
+      "topic": "gemini"
+    },
+    {
+      "source": "OpenAI",
+      "category": "official",
+      "title": "Additional privacy information for Australian users",
+      "link": "https://openai.com/policies/au-privacy-information",
+      "pubDate": "Thu, 10 Dec 2026 12:00:00 GMT",
+      "snippet": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "topic": "gpt"
     },
     {
       "source": "Gemini / Google AI 関連",
@@ -65,60 +1001,6 @@
       "topic": "gemini"
     },
     {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "カナダ銃乱射事件でOpenAIが訴訟却下を申し立て―凍結アカウントの警察通報義務が争点 - 財経新聞",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5zSUhmbjhtYVRFOFJHejF4YlFybXVLNWJhd1VJT280SXBvS0hHUl80dEx6UXAtMUg4NHBmTmQ0WUpjRlFYanFvekEzSlZBS3ZOR0QySWZyV1VPaU1oM1JyTjdBQdIBaEFVX3lxTE9GdGNGWEl2SHFjdWVIV2NhbkxmbGVkMS1XTU5CVjcwcTJDUmp2ejEydU5qeFlvZG5jbThUalBLRzRHcjhvbm5GdTNUV2pUZkRuUU5Ca0ZkRUdOblBjQnNIeHQtRm9VMjZR?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 11:36:02 GMT",
-      "snippet": "カナダ銃乱射事件でOpenAIが訴訟却下を申し立て―凍結アカウントの警察通報義務が争点  財経新聞",
-      "topic": "gpt"
-    },
-    {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "ChatGPT、米国で医師や検査の予約先を探せる機能を追加 - remio",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObEhBa2x5bjBvR2JKMnFKcXF5VDVRSnVFdnE5WGFGTHhmOTNjcTU4QUUyZ0dlREhvSkRSYzFEWFQ2Vk1qZHJpclo0X0ZfVkg3U09xRnJsN2hWay1mM0x0SmdGaTltUGtxbVU4RkgzdDNTUm5VUWZMejdiQ0ljbi1iOHFtTHl3cFRVTVE?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 11:29:17 GMT",
-      "snippet": "ChatGPT、米国で医師や検査の予約先を探せる機能を追加  remio",
-      "topic": "gpt"
-    },
-    {
-      "source": "Gemini / Google AI 関連",
-      "category": "news",
-      "title": "Google AIがGemini Notebookのチャット機能を強化？資料を読み込む調査がもっと頼もしくなる「Gemini 4」のポイントをチェック - DXマガジン",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9tRFpaYXhHdTcyVThIWDBkX2dwZHREUHNoQmMzOFRHbFduQmNiVlNJQTZsb3I5SC1idHhJeF9sX1dkZnhEUS1fMzFGWkU4N0RT?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 11:26:15 GMT",
-      "snippet": "Google AIがGemini Notebookのチャット機能を強化？資料を読み込む調査がもっと頼もしくなる「Gemini 4」のポイントをチェック  DXマガジン",
-      "topic": "gemini"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "生成AIに「債務整理におすすめの事務所は？」を144回質問、言及率50%超は3社【2026年11月調査】 - ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBhVFYtanFzRTZQRHJFN0dJWFJrTGtZMUtHVUpnVUY5OXBLZVFOWk9GVnV5Zk1vSGs1X2RDVmpYNGJ5R0VIX2d1N04yd1lsSHFTX0JXOGxBdmIxZmlURGxXTjZQMmRxWGswSlFxUFc2cFhiVTRvck96Sg?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 11:15:20 GMT",
-      "snippet": "生成AIに「債務整理におすすめの事務所は？」を144回質問、言及率50%超は3社【2026年11月調査】  ニコニコニュース",
-      "topic": "other"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "「Qwen-SVG」発表。画像・動画・文字に音声まで、1つのコードで生成 - PC Watch",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1fMmVYRGhmMkdmTEgwSl9pb18yMFJIbjY2TEN5aXJnUUdSb0dITVo4Y0RPVmgtVGhjb3hLektiR0dDbmNsMEZ6RnhOX3VBcjd3RTVFZXRRSmNKMjJjUXhHTXIzQQ?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 11:08:33 GMT",
-      "snippet": "「Qwen-SVG」発表。画像・動画・文字に音声まで、1つのコードで生成  PC Watch",
-      "topic": "other"
-    },
-    {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "エラー増加を受け、OpenAIがChatGPT WebとCodex Webを復旧 - Unite.AI",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTkdreDhWazhUMWxBLW9NUW1LTUE0U1ctVl9WTGV4RlVhblZlX3VubjhfellqOC1nYUd0UFBmXy1URzJ2YUR5clBVbUZWSGJ0cXBWR05zS1dPNUJjeXBHZmdJbzhRelJUS0dUMG5GdFhHTDFkNnJpMmdrM3NCWEpDdG9KWk4yb0tVSnBMREpvNGl0Zw?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 11:03:02 GMT",
-      "snippet": "エラー増加を受け、OpenAIがChatGPT WebとCodex Webを復旧  Unite.AI",
-      "topic": "gpt"
-    },
-    {
       "source": "Gemini / Google AI 関連",
       "category": "news",
       "title": "GoogleがWorkspaceに自律型AI「Geminiエージェント」と「minis」を導入　アプリ横断で業務を遂行 - リアルサウンド",
@@ -126,15 +1008,6 @@
       "pubDate": "Thu, 10 Dec 2026 11:00:49 GMT",
       "snippet": "GoogleがWorkspaceに自律型AI「Geminiエージェント」と「minis」を導入　アプリ横断で業務を遂行  リアルサウンド",
       "topic": "gemini"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "部長・課長の8割が生成AIを使う一方、一般社員は半数にとどまる。広がらない現場のAI活用 - ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9hRzlfRVVZV0FLTm1weVdGRmhnbUpiWVo4eDNhTk5ZVHRIUE9BTHFwczNITzMxZlpZR003R1RHM2pKVmxlZ0ZPQzRXN045V0Y2andaNDhaaHcyQlRSTUtKR3poSWFYUGI0NkZmUzJlaXpVM2VrZDlQdEQwTQ?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 11:00:35 GMT",
-      "snippet": "部長・課長の8割が生成AIを使う一方、一般社員は半数にとどまる。広がらない現場のAI活用  ニコニコニュース",
-      "topic": "other"
     },
     {
       "source": "Gemini / Google AI 関連",
@@ -148,20 +1021,11 @@
     {
       "source": "ChatGPT / OpenAI 関連",
       "category": "news",
-      "title": "ChatGPTやGeminiといったAI生成ツールは、2027年までに世界中で1680億時間の利用が見込まれている。 - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTldjQl9qMXdfN096S1VKOE1Bb3hwSU8tWm04bmhRUDNIT0UtdlYycEVRYmNCZVR3SXVRckxSMWNIZ2tXUDY5UlNreXctWHZzMGxXM2hHTlBNSS1Ma3FXeHFoUEo4WFZFbVZjZGV6NGxfUDZPS1U0SDFrMFpyQldSYzNsVXFFSEoxdlkzLW5WZmZsMUtmczJTcG02UEV6X0o3eGUzZ1NFWkZOT0dRQ1piUmNIV0FOZw?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 10:52:33 GMT",
-      "snippet": "ChatGPTやGeminiといったAI生成ツールは、2027年までに世界中で1680億時間の利用が見込まれている。  Vietnam.vn",
+      "title": "【障害発生】ChatGPTのWeb版、チャットが読み込めない（ギズモード・ジャパン） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxMGNoNHI2X0NPSURJUnFkckFjaE1nQi1WU2F2cE45bUtwT1hnZGo0dXdBZ3N3ZVlQbjg0czNVSmptbThIdjRFSW5Kc0JZVFJsRDEyMHYzRXNsa3pUcDdhcWg2bWVmYXBjekhhRUo4YUhaYXh2M0dUay1wSWxWSnM?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 11:00:01 GMT",
+      "snippet": "【障害発生】ChatGPTのWeb版、チャットが読み込めない（ギズモード・ジャパン）  Yahoo!ニュース",
       "topic": "gpt"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "そりゃそうだ…AIを使いこなせる人ほど「記憶力」がいい納得の理由 - ダイヤモンド・オンライン",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBacVg1RENkSkg1a09DY2VwZ2RsVFFaMWRRSHJDSi0wNEczZ2FySTVWaFR4dGpyUmloaUdMQmhfZEdVX3lPNmhHekN3blA?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 10:30:00 GMT",
-      "snippet": "そりゃそうだ…AIを使いこなせる人ほど「記憶力」がいい納得の理由  ダイヤモンド・オンライン",
-      "topic": "other"
     },
     {
       "source": "ChatGPT / OpenAI 関連",
@@ -173,75 +1037,12 @@
       "topic": "gpt"
     },
     {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "ChatGPTがPC相談の最中に脳卒中の兆候を見抜く - Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ25UcEFQUFNuNUJrZzl5bjlNZ0pTU0ZWWGNMMnZnN3VMRmJ2UGZOYnU2Vm1WdkVmcU9Kbkd5Rm5tN01DNGhFM1EwVjVRSGRhUlNjTUdXbDRhSUhxZ1llMU1ZOHktZ18zWGFiVUd1ckh6dEJiamUtSDBDR1pIRXhZcA?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 09:57:17 GMT",
-      "snippet": "ChatGPTがPC相談の最中に脳卒中の兆候を見抜く  Pasquale Pillitteri",
-      "topic": "gpt"
-    },
-    {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "ユーザーはChatGPTに1680億時間を費​​やすと予想されている、とGeminiは述べている。 - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTS01VjZ4RTlRazNtM2U4bEFZYWpPdzhTa2lNOEZBcDY5MnhreGJYd2dZY2ZzUTVwaWlpVjZKcUNzbXhRYnE4dDhQOVRuT1ZkaGtVX05TZUlhcVNZVVJkX3FEckRFYnp0VlRuanF6a1p1Nm1nRHlUUWQtdC02WmZUYTA5ZGN6dw?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 09:52:22 GMT",
-      "snippet": "ユーザーはChatGPTに1680億時間を費​​やすと予想されている、とGeminiは述べている。  Vietnam.vn",
-      "topic": "gpt"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "アンソロピック、Claudeの有害な振る舞いは事前学習データが一因 安全性訓練でも残る - ビジネス+IT",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1peVBnTjZhTjY5QWNhUC1Uc3lFc0hCeWlGekRaVjAtOGZkWkZnVmdBekJHWGZ2Q0dzWGFfbVZuaXR0cHlFTVB3SVhVZ2pKeVdFVVJF?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 09:45:00 GMT",
-      "snippet": "アンソロピック、Claudeの有害な振る舞いは事前学習データが一因 安全性訓練でも残る  ビジネス+IT",
-      "topic": "claude"
-    },
-    {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "オープンＡＩ、ＣｈａｔＧＰＴの電力・水消費量を公表 依頼内容で大きな差 - 時事ドットコム",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNMUFkQTZhb2YyLWgzczF5ZUxDR2VPQlJQSnJFV21JWks1NlY5TjZyUDUzWENFUnUzWmhNT21TdXNoSXRfS0laU212WHh6aDhPV1ZqVE1JWGhkUVExWXY0QUZvTW1WQQ?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 09:43:00 GMT",
-      "snippet": "オープンＡＩ、ＣｈａｔＧＰＴの電力・水消費量を公表 依頼内容で大きな差  時事ドットコム",
-      "topic": "gpt"
-    },
-    {
-      "source": "Anthropic / Claude",
-      "category": "news",
-      "title": "Anthropicの研究者、事前学習データとモデルのミスアラインメントの関連を指摘 - news.lavx.hu",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcU1oZnRXZlJYZXU0SUo1TW5YMXU3R2tqcXhxdTRCazJOd0FLSklWZmNhdk9fakJ3dmFKTEtET0E0SmRTTGt6ODQ2WUFfYTFZQVk5SklCaFo5MGpwS2ZacVRBWm5Idk1OQWdFQlJuWk5YcDZrdy1ERF9OeElGeVBSSDdLU2V3cmRfTDRReDRSQVlEYTZPckJ3RGttSThTVU9ZZFBuOUdXN0FNNjFSUXptellDYnBOcXhsV3lhQkZPQQ?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 09:20:33 GMT",
-      "snippet": "Anthropicの研究者、事前学習データとモデルのミスアラインメントの関連を指摘  news.lavx.hu",
-      "topic": "claude"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "生成AIを導入した企業に忍び寄る「AIっぽさ」の罠 - IT Leaders",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE11VnVxeHV6WVdHZDFhZm9iY0pwcE9lTU5qWHM5NFNoaWZ3QXlYVDBsVjBSMC1kcmEtOVZXX0dkOHZvdUxaNkcwOU8zRTVvMW1ZLWFV?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 09:18:46 GMT",
-      "snippet": "生成AIを導入した企業に忍び寄る「AIっぽさ」の罠  IT Leaders",
-      "topic": "other"
-    },
-    {
       "source": "Hugging Face",
       "category": "official",
       "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
       "link": "https://huggingface.co/blog/qvac/transcribepsy2",
       "pubDate": "Thu, 10 Dec 2026 09:18:08 GMT",
       "snippet": "",
-      "topic": "other"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "中国Migu Music、音楽生成AI「MGC Music」リリース 中国の伝統音楽が基盤 - 音楽業界総合情報サイト",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9MVk1ZczJ6Y2VaNF9DbzVhbV9PQWc0eGZLYmE4bWxKem5tOHYxSUYxaktMMTQxVDV1S2MtUGtBZlBpWWRLYWxxenFEel9qMHJ4QnlWWQ?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 09:09:20 GMT",
-      "snippet": "中国Migu Music、音楽生成AI「MGC Music」リリース 中国の伝統音楽が基盤  音楽業界総合情報サイト",
       "topic": "other"
     },
     {
@@ -263,13 +1064,13 @@
       "topic": "gpt"
     },
     {
-      "source": "生成AI 総合",
+      "source": "ChatGPT / OpenAI 関連",
       "category": "news",
-      "title": "音楽生成AI「Suno」、YouTubeによる完全AI生成曲サブスク分配対象外の措置を支持 - 音楽業界総合情報サイト",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9UeWg3aXBicVN6OGFrN1NUMnpEZ3dWdTZqa25mU2J6Q09aQTd1Q1hXRDNyUXFqbFg5ekdQMWd0YUpvaDhVMWtMTlgwaTc0S2xXTFRzSQ?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 09:00:49 GMT",
-      "snippet": "音楽生成AI「Suno」、YouTubeによる完全AI生成曲サブスク分配対象外の措置を支持  音楽業界総合情報サイト",
-      "topic": "other"
+      "title": "オープンAI、ChatGPTの電力・水消費量を公表 依頼内容で大きな差（ＡＦＰ＝時事） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02THRwWDVaR1NpRU9iVm1JMUNNbkdSSUZ4YURULXdtQ2kyR1drMklXM2Y1WHRCblBubjZyeENRWFhaSnBaNmdXVFVyZHlMUl9vR3E0RGp0Z2FqZkwwZzNmOXhidGdNcFlqUU9CdlRBYUFGMXAyYXdtb3pmTlI3MUk?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 08:59:38 GMT",
+      "snippet": "オープンAI、ChatGPTの電力・水消費量を公表 依頼内容で大きな差（ＡＦＰ＝時事）  Yahoo!ニュース",
+      "topic": "gpt"
     },
     {
       "source": "ChatGPT / OpenAI 関連",
@@ -281,15 +1082,6 @@
       "topic": "gpt"
     },
     {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "生成AIが挙げるクラウド会計ソフト、1位はfreee会計（出現率93.6％） - PR TIMES",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xMUhBbVkyb1JVWEdxN0JfUl83VFc1M2YtaVBnRGdXdWQ0UGRVbmpORlVOVW9LQVhwRDFQX1pWdWhtRjQ3dWh5RGF5dEkyVmttTUlicmFUN2dwRzlqM0E5czVPMjViVV9JRGc?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 08:55:45 GMT",
-      "snippet": "生成AIが挙げるクラウド会計ソフト、1位はfreee会計（出現率93.6％）  PR TIMES",
-      "topic": "other"
-    },
-    {
       "source": "Anthropic / Claude",
       "category": "news",
       "title": "Anthropic、Claude Code v2.1.339を公開 Bedrock・Vertex・Foundry経由で「/model」からHaiku 5.5を選択可能に - 株式会社インプレス",
@@ -299,67 +1091,13 @@
       "topic": "claude"
     },
     {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "生成AIで知財ビジネスマッチング、支援機関向けセミナー開催 - J-Net21[中小企業ビジネス支援サイト]",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkZUdwMHYyTEtid1Q3RzJoU2VCOUdOZUtxQmc2MGhoSmNrN1RhQWZoUHVvU2hsaGtJbnY0SW8tZFMwNDVPMk9Hb2VjNjRYWE8yUXhfSk1FcC1oWlEteHVqalRqTQ?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 08:29:48 GMT",
-      "snippet": "生成AIで知財ビジネスマッチング、支援機関向けセミナー開催  J-Net21[中小企業ビジネス支援サイト]",
-      "topic": "other"
-    },
-    {
-      "source": "Anthropic / Claude",
-      "category": "news",
-      "title": "Claudeで週末に作れる16のプロジェクト、コピーして使えるプロンプト付き - Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMWFjYjA5NXZ5dmQwTEtfdXE4RFJOQW90eTA5NlRUSGc4Ri1DVmlnbUREa3EwRC0tTGoweWU5LWZhdVZqdFI1cDFfX1Jfbmc2aXlZZUR6TEZDczJOVTd3VkxkQWVJcVh3U3R6VDZHVzVUUmVWaVBWS2g2c1I3NFI3eTZ5aTVxOFRSWTln?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 08:20:53 GMT",
-      "snippet": "Claudeで週末に作れる16のプロジェクト、コピーして使えるプロンプト付き  Pasquale Pillitteri",
-      "topic": "claude"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "生成AIを活用した「SNSショート動画講座」【初心者クラス】の参加者を募集します - 写真・画像(1/1) - 西日本新聞me",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE50UlM4bGpGZTBDWERzUEFLeEE2RkR5dFNDLXIyX3NEcG5iYThreDQ0blZtRDJoOHhIazRLWDBxWVVRdWFldEpTT3lhWmtQSzdET05GeFpBZw?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 08:17:50 GMT",
-      "snippet": "生成AIを活用した「SNSショート動画講座」【初心者クラス】の参加者を募集します - 写真・画像(1/1)  西日本新聞me",
-      "topic": "other"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "LINEヤフーなど、生成ＡＩの判断力を育てる教材を無償提供 - 月刊私塾界",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrT1BxbzViTmJ2aXQ0YjZ1ZC10em8yM19RSnptNEZlWVJPTExpbFlRQWNEZ3hNXzFQOWtuUXFlX2k0bkFIYjhsX0pzT0ZsYXJHZGc?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 08:10:29 GMT",
-      "snippet": "LINEヤフーなど、生成ＡＩの判断力を育てる教材を無償提供  月刊私塾界",
-      "topic": "other"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "【開催報告】AWS FSI GenAI Builders Guild － 金融の未来を、生成AIで共に創る － - Amazon Web Services (AWS)",
-      "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPVWVvUjFnZnZITWZZc3VTekM4aEFqZjRROW1aWklGTzE4VzJrRXhhSEJYSXl6Sk9ZQzVwTTVkREtFdFZqVW55aUNHNGh6N3h5UmJ0Zl9wbFVJQUVWMjVJRmpINUhOSWlFS2paWXZwYzJhUUlUQXNlTGN5eDQybU9TNmRGWUNjOWpQOFgxVktmRjBmWXRyb29yaUZsRTRsTE5RRGdELTdPNzA2cE9XMXZ0eFNmSldVTXM5Rk5RWndiRWtRV0ZVRnViSm1USlRtRlc1b3BaYVRfYmNPeVZMbFE5RHZ2UlJQaFBRYVZ5cFFDUkRPRmpFTTI3cEJhYWpiOVd0T0EyLVl2VzVFblFRVHF4aDdEejRnU0lmMGVMN0cxc1pEWlRRUXpSQ0RmdXVLNTR1TWZkUXNIM21Ebl9VTGNMeDIwRlZsd3c0ZzRNb1hnOXIwQQ?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 08:03:56 GMT",
-      "snippet": "【開催報告】AWS FSI GenAI Builders Guild － 金融の未来を、生成AIで共に創る －  Amazon Web Services (AWS)",
-      "topic": "other"
-    },
-    {
-      "source": "Gemini / Google AI 関連",
-      "category": "news",
-      "title": "Gemini 4 コーディングエージェント対応、AI Ultra試験は2027年1月9日まで - Meteora Web",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUXE0Q0VlZFo1SE03U3pfVGkwcF82bkN2ZHhpam5ZaEJvRll1VnZVcVNWU3BLbmNldEp3LXdYQTZLMjMwQjdIcUhUT1U5VjkwZUgyWkdjdTlOQWRuWmY2cUxJdGVVMXVHTlplQVZhc3VqUnNGelAwUXU5UTBmRnFHS2NnazV1aHhXaHRTM21mQ3lMaW5XeV9zbzl4UWc?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 07:47:01 GMT",
-      "snippet": "Gemini 4 コーディングエージェント対応、AI Ultra試験は2027年1月9日まで  Meteora Web",
-      "topic": "gemini"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "レガシーシステム刷新にAIエージェントを活用！ 開発工程の大幅な効率化を実現 - 上毛新聞電子版",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44Zm1qbUp4amtBeGxjTXRCR3pHeGZ1aTRoMmZiNlZYakQ1aWFkZkRtWFdXT1NqYVpLVGdfcG9ua2Q3ampTOWZjTGZWVlFlSnZDMWhzaWZZRm5Idw?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 07:45:00 GMT",
-      "snippet": "レガシーシステム刷新にAIエージェントを活用！ 開発工程の大幅な効率化を実現  上毛新聞電子版",
-      "topic": "other"
+      "source": "OpenAI",
+      "category": "official",
+      "title": "Reconstructing molecular structures with AI",
+      "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "snippet": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler mo",
+      "topic": "gpt"
     },
     {
       "source": "Gemini / Google AI 関連",
@@ -380,15 +1118,6 @@
       "topic": "gpt"
     },
     {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "プレスリリース：［AI×人事DX］Attuned、ClaudeやChatGPTと連携する「Motivation + MCP」を提供開始（PR TIMES） - 毎日新聞",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qTUc5RFNJbXBkWEptM0twSHFqd0VPVHhGLU93a1dsclVwWWlZd2lJTTNtOS1jUmdBOEVVR1Ayd1BKSVdTYWtfNUVmWXFzRkpfTUg5TjYwSl9wYUtMRlVkSVVKTmNaYWJ0?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 07:23:34 GMT",
-      "snippet": "プレスリリース：［AI×人事DX］Attuned、ClaudeやChatGPTと連携する「Motivation + MCP」を提供開始（PR TIMES）  毎日新聞",
-      "topic": "claude"
-    },
-    {
       "source": "Gemini / Google AI 関連",
       "category": "news",
       "title": "Google、業務向けGeminiエージェントを世界で提供拡大、Workspaceに組み込み専門エージェント「minis」も - BRIDGE（ブリッジ）",
@@ -407,76 +1136,13 @@
       "topic": "claude"
     },
     {
-      "source": "Gemini / Google AI 関連",
-      "category": "news",
-      "title": "グーグルが企業向け「Geminiエージェント」開始、同僚AI「minis」やClaude対応　一般向けもまもなく - ｄメニューニュース",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZ21Fa3ZtbG0wLUZFUGlobERqZ3BzTTc0bW9rSzQ1X0tPSndkXzVXeFByeEtXZzZ1V3JyMmU0bXNpdVJwcHFHbU11b1ZQZWttVmZmcWdhZGVEcjd3MV9fb0tpd25MQ214NEFKX1Z2WjgwaXNVZmhYTGJRVTItMmtQZFFETUhvUnMtc1gwbm4xeHRFdUZEWEl1ckhEd2gtWG5HTUFEcmdDaWJ6LTZPemhadTBTRmVRbjBMa0Q2UG5wZnlWM0ZLNFozONIBeEFVX3lxTE44OTVNT1RNSTcxblhaU29GM1diZEkxc2RJZDZ0Q2t6aXRGdzQySEdJZ3Boc1lpVVlXdGRmNXdLZDJiUHQ1ODNueExmVVRYTkVQVHJzdGVEdlRkZDBYMmMyMjZpWmNBNDQ3a2Y3M0plaGo1Q2ZqYkNqag?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 07:12:00 GMT",
-      "snippet": "グーグルが企業向け「Geminiエージェント」開始、同僚AI「minis」やClaude対応　一般向けもまもなく  ｄメニューニュース",
-      "topic": "claude"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "【公開調査7件を地域・規模別に統合分析】生成AI活用率は東京44.6%、四国30.0%。愛媛は33.4%｜ネクストスケール調べ - 松山経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1mM09haHctMTNrR1hPd3ppNVVWbzBGaW0xbmJiREdGVUwtelpieV9VTXdTNGIwNkZldU5fSjlpRjVxRlA3TWtDTk1OQlN2bGtPZDMwRXRrVQ?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 07:09:44 GMT",
-      "snippet": "【公開調査7件を地域・規模別に統合分析】生成AI活用率は東京44.6%、四国30.0%。愛媛は33.4%｜ネクストスケール調べ  松山経済新聞",
-      "topic": "other"
-    },
-    {
       "source": "ChatGPT / OpenAI 関連",
       "category": "news",
-      "title": "【ChatGPTとGeminiに68回尋ねた】おすすめのAI研修会社、2つのAIの上位10社で共通は6社｜ネクストスケール調べ - 松山経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9MVTRpYk1HN253NlNrU3FGU2dFVHRvemx5MUd4OUNNN3dfWFR6T3RtNjVMX2Rrck5jbTd0ZWlQaDQyaXZqZXVMOUUzNEN1Zm1adFBsdmYxRQ?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 07:09:44 GMT",
-      "snippet": "【ChatGPTとGeminiに68回尋ねた】おすすめのAI研修会社、2つのAIの上位10社で共通は6社｜ネクストスケール調べ  松山経済新聞",
-      "topic": "gpt"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "【愛媛・松山の5業種で調査】生成AIが挙げた事業者のうち、Google検索の1ページ目のどこかに名前が出たのは46%｜ネクストスケール調べ｜Infoseekニュース - Infoseek",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1kWGRjSnRzdkVRcG90ZWhHTTV3VmxrYVkweHJ1Nk5kaWVYcEp4MThmOUJ4VXcwa09UOVRwT2xvblg5bkp0NUZSb0U4U0xHOHljQXVyZEc0Yjdsd0o5LTRINVZaRWFLVzFqQTkzeXJBcjV2UQ?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 07:00:00 GMT",
-      "snippet": "【愛媛・松山の5業種で調査】生成AIが挙げた事業者のうち、Google検索の1ページ目のどこかに名前が出たのは46%｜ネクストスケール調べ｜Infoseekニュース  Infoseek",
-      "topic": "other"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "Alexa+の無料早期アクセスがついに来た！生成AI搭載の新しいAlexaを使ってみた - OREFOLDER",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5RZkFpaHNvODBOUk85V2FVa3BPZElKVmxzdTA3NXMxUlhGdlRvN2FESy1WOGU0QjNnUm1uc0E0WVA3U25ZVnpXM1NzNVRaYXpLRnNMUi1kMEEtY0VGNHd0Z01OYw?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 06:54:22 GMT",
-      "snippet": "Alexa+の無料早期アクセスがついに来た！生成AI搭載の新しいAlexaを使ってみた  OREFOLDER",
-      "topic": "other"
-    },
-    {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "OpenAIのサイバー防御戦略「Daybreak」 次世代モデルはミュトスの2倍の能力（Impress Watch） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGS0hZUlpHNVpDRlBUNUU1ZEpEZzBLY21FNXJKRGM4cEhaaEFRWk1rbzZ1WGhfbmcwTUo1X0JzT0NNZUhEb0daV0tNV21nc3Z1R3puVHY5YTI5aUV1MWx2eVBqcC1GVHhZajRnaThlbkJiNmwwSEQ2WXRmMGFELUU?oc=5",
+      "title": "OpenAIのサイバー防御戦略「Daybreak」 次世代モデルはミュトスの2倍の能力 - Impress Watch",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xM21adjNUYkdibzkzUE5oTkpIa2hVYjE5YUN1OVBCUjdjWVVEaHBMNFo4M2tDSWIxdFdhdlUwUDhMczBBZ2JVbjJvWVR5YWxVTHZVY2p4ZjJkMVgxejZibVJacnk?oc=5",
       "pubDate": "Thu, 10 Dec 2026 06:52:57 GMT",
-      "snippet": "OpenAIのサイバー防御戦略「Daybreak」 次世代モデルはミュトスの2倍の能力（Impress Watch）  Yahoo!ニュース",
+      "snippet": "OpenAIのサイバー防御戦略「Daybreak」 次世代モデルはミュトスの2倍の能力  Impress Watch",
       "topic": "gpt"
-    },
-    {
-      "source": "Anthropic / Claude",
-      "category": "news",
-      "title": "ChatGPTとClaudeは、中国のAIに対して後れを取っている。 - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LYWFPckVBOHFkQW9TMnhOckFLMFptNVdmVFhRRGhuaWI3UzBiVHlqdEtjd3QwVHNUaUxBODNQWmMyRzNnNU9nZHhMS3B4Uy1wc1c1RnV5NDVRaVAtZlV6dzNOX1V5NEQtWFIyMVJBZnlxT1pOSUJmaVhSOA?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 06:52:01 GMT",
-      "snippet": "ChatGPTとClaudeは、中国のAIに対して後れを取っている。  Vietnam.vn",
-      "topic": "claude"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "生成AIを活用した「SNSショート動画講座」【初心者クラス】の参加者を募集します - PR TIMES",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyV3E0SWhrS2ZRWEpLUEhScjRqWVVscVBxR1B1elhDZWE0UktoZGdpS3JJX1FqemZMTDhoTTNjaDhYdXdrZ0ZreGxCaUtrVU5UWFRiV2RiaXZfSEpNTWlfT1JrWEY0UlhIRVE?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 06:50:36 GMT",
-      "snippet": "生成AIを活用した「SNSショート動画講座」【初心者クラス】の参加者を募集します  PR TIMES",
-      "topic": "other"
     },
     {
       "source": "Gemini / Google AI 関連",
@@ -488,85 +1154,13 @@
       "topic": "gemini"
     },
     {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "富士通、生成AIに必要なGPUサーバを10台から1台に 研究所長が語る最新技術 - マイナビニュース",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rV0xOUnMtVjFGQUYxMEREbjMwaVUzWFN5SFZ2MkVfM2dseHR5M2g5Qks2Snh3RENBWDBmeU5jR0w3cG03X2lwM2hmQzVYS1h5aDdpalEweDVpWHpxRjZVSmlSLVZKVEsy?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 06:11:43 GMT",
-      "snippet": "富士通、生成AIに必要なGPUサーバを10台から1台に 研究所長が語る最新技術  マイナビニュース",
-      "topic": "other"
-    },
-    {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "AIが自分の訓練を意識か、50万件中40件で確認｜OpenAI - CRYPTO TIMES",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aTkxxbVhfUGRWUGJocVptaTRCNnBVUWk3bHI1RVZLWWZBZDRLcS0tNUM2eU9jNnpiV1BCbG5mNkk0cFplN0JHUkIwdUREdU9EX1cxME9kbDBZOUZVOGF6YmlMeUVVcDZ0QzJV?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 06:04:02 GMT",
-      "snippet": "AIが自分の訓練を意識か、50万件中40件で確認｜OpenAI  CRYPTO TIMES",
-      "topic": "gpt"
-    },
-    {
       "source": "Gemini / Google AI 関連",
       "category": "news",
-      "title": "Googleの仕事用AI「minis」とは？ 個人向け新エージェントも近く登場か - 週刊アスキー",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE51VUNQWXBYMTBxUjdyMmxkNHBVck40YzN0UTRxQi1MRHFsVlM4U0Vobkt0STlGMlZBSnhKeVFxQTh3VVhFM3l0cFFUNmdoSWZqdzlJSkRLM01YTlBkcGc?oc=5",
+      "title": "Googleの仕事用AI「minis」とは？ 個人向け新エージェントも近く登場か - ASCII.jp",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBTazd5ckgxTTBKSEpQcjR4QXpoX1dNMFV2TnpsSHpyOWJub0pubnV4ZmM3bkdwZzZ5Nkpvc2F5VEZQaVhHVm9mWGVEX0RIeFAwWm0xNQ?oc=5",
       "pubDate": "Thu, 10 Dec 2026 06:00:00 GMT",
-      "snippet": "Googleの仕事用AI「minis」とは？ 個人向け新エージェントも近く登場か  週刊アスキー",
+      "snippet": "Googleの仕事用AI「minis」とは？ 個人向け新エージェントも近く登場か  ASCII.jp",
       "topic": "gemini"
-    },
-    {
-      "source": "Gemini / Google AI 関連",
-      "category": "news",
-      "title": "Googleの仕事用AI「minis」とは？ 個人向け新エージェントも近く登場か（アスキー） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jcDBNUG1MM1ZzR2dxV0lFVERiU0R2X2J3cE5uaS02UVk2N0VNWlZFRXJlODlEUkFnQlBjbzRrVVdmTUE1VXFmcU5ra0xHWE5UdE9zUXNRa2RGWWUtbzNZRFJ4MlBOOFFQMENQYmtkaXQyaHlkSGZmc0UwUmJBSW8?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 06:00:00 GMT",
-      "snippet": "Googleの仕事用AI「minis」とは？ 個人向け新エージェントも近く登場か（アスキー）  Yahoo!ニュース",
-      "topic": "gemini"
-    },
-    {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "OpenAI、Microsoft、NVIDIA、Notionが共通規格づくりで協力 AIエージェントの垣根を越えてスキルや指示を再利用へ - Ledge.ai",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPbzBsMTFyYW5falBZazZGSUtuRG5IdE45c3JSSGlxZHF1NVJ0blhPcmFGVmNUaHVCT0VkSDc1cktnaWdkdm55RTZXeUtRem9WaFBrbVpoWVlENTA?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 05:57:35 GMT",
-      "snippet": "OpenAI、Microsoft、NVIDIA、Notionが共通規格づくりで協力 AIエージェントの垣根を越えてスキルや指示を再利用へ  Ledge.ai",
-      "topic": "gpt"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "アンソロピックがClaudeに「Explore」、同僚のAIツールを探して自分用に作り直せる - ビジネス+IT",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9jSmZ6MFZHMFhxWnlyVlZOZkNQSHJuMlllZ3A2UGhyNS1JWVlXS21pdVM5dzcwUFVhdHJzTkxlT0NDUWJoUDAtRjhtSk5LYWNhZzlV?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 05:47:00 GMT",
-      "snippet": "アンソロピックがClaudeに「Explore」、同僚のAIツールを探して自分用に作り直せる  ビジネス+IT",
-      "topic": "claude"
-    },
-    {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "電子機器の安全性を誰もがAIでチェックできる時代へ OpenAIがバイナリ・スキャン事業に参入 - 株式会社エクサウィザーズ",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yaGRkQUpxNUUxNlFOWEtXT0Fyd1E1Sm9YUEN2R0I3NjQ5U1dvdFplMHlnVEZ0VV9CbGZSNXFmUG12OGt3MGExRTZPbGdBTnAzelJNOVFwakI4U1Rfd1hjam1vZmhTaDFz?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 05:36:48 GMT",
-      "snippet": "電子機器の安全性を誰もがAIでチェックできる時代へ OpenAIがバイナリ・スキャン事業に参入  株式会社エクサウィザーズ",
-      "topic": "gpt"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "繰り返し編集対応の画像生成AI「Ideogram 4.6」の重み公開。24GBのGPUで動作 - PC Watch",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKaXE5UzQ3cEUwWGVabmdLcWJheE5fcG4yUWsyNkJLOEVPektUMk50eUdtN193WUNZcWFVbm5zZXhnNVNpWXY4NUotbXFmOGJHamxxZ0hkeWhUaEo1d2MwN0RVUQ?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 05:34:45 GMT",
-      "snippet": "繰り返し編集対応の画像生成AI「Ideogram 4.6」の重み公開。24GBのGPUで動作  PC Watch",
-      "topic": "other"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "玄素県議が一般質問で生成ＡＩの活用促す - 日高新報",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QVjE2Q0FfYndYZWo4clB1WnBCajhVbk41NmtMZlJkWkNSa1pOYjhyaE9VM0Z0ME5SdkFlVmo2SDc5R3lFcjNpeW1DRko?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 05:31:47 GMT",
-      "snippet": "玄素県議が一般質問で生成ＡＩの活用促す  日高新報",
-      "topic": "other"
     },
     {
       "source": "Gemini / Google AI 関連",
@@ -575,24 +1169,6 @@
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBOdExJT2l4UklIX1Y4SVVJZzJnNG1RUjFVVUIyOEkzeERTd3A0U0tJQmczbTRCZWVzZXU4a0lvbHAteFpidWExaG9TNktvWE9HdjFJV3MzU2V1SlJMcDVxUzYxSHY?oc=5",
       "pubDate": "Thu, 10 Dec 2026 05:27:00 GMT",
       "snippet": "企業向けの「Gemini エージェント」がGoogle Workspaceに直接統合される、特定の用途に特化したエージェントの「minis」も登場  GIGAZINE",
-      "topic": "gemini"
-    },
-    {
-      "source": "Anthropic / Claude",
-      "category": "news",
-      "title": "Claude Explore、Anthropicのartifactsページ - Meteora Web",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObVhRck5ZaUFyTXdQS3BSWlRfRGpUT0RqTzl1a0RKTlRBemtZdU96RzJvZnB2a0EtaFRyV3dPaHNVNTZDNEgxdWJCZ21oRmIxRVR5T19WckdIcE94ZXpkNVR1T2hub2RYMzZpRGVSek1kSGtBU2staW9zTjBfX3BzSFpiN0lNdkRaal84dHZobnE5a1k?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 05:17:19 GMT",
-      "snippet": "Claude Explore、Anthropicのartifactsページ  Meteora Web",
-      "topic": "claude"
-    },
-    {
-      "source": "Gemini / Google AI 関連",
-      "category": "news",
-      "title": "画像生成AI「Nano Banana 3」を発表2日後に導入。genas.ai「Google Studio」で8K・レイヤー分解、画像1枚66円・Gemini Omni動画1秒22円から（税込） - PR TIMES",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMZWNKM2ljTHAzSDhFbXRtUmVvbUxsdWFkVG1sQlU5dU8ybDF3U3BSemtvM0pjbDdtMjVwdHozcmIwSngwQ2pQM3FtaWlsR192bkMwQWdHVEZEQzVaZUFqeDdQSS1MS2NtRHc?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 05:13:32 GMT",
-      "snippet": "画像生成AI「Nano Banana 3」を発表2日後に導入。genas.ai「Google Studio」で8K・レイヤー分解、画像1枚66円・Gemini Omni動画1秒22円から（税込）  PR TIMES",
       "topic": "gemini"
     },
     {
@@ -614,33 +1190,6 @@
       "topic": "other"
     },
     {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "【ChatGPTとGeminiに68回尋ねた】おすすめのAI研修会社、2つのAIの上位10社で共通は6社｜ネクストスケール調べ - 山陽新聞",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKbFc3WUtjSm9wVElWcWFHSm50eV9Odkdfam94R2pBNjhTX3FaV1Q4Xy02UldEYzkzVjB0a1BENmh1NGVnZERMXzBubF9FV2dtZXc?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 05:00:00 GMT",
-      "snippet": "【ChatGPTとGeminiに68回尋ねた】おすすめのAI研修会社、2つのAIの上位10社で共通は6社｜ネクストスケール調べ  山陽新聞",
-      "topic": "gpt"
-    },
-    {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "【ChatGPTとGeminiに68回尋ねた】おすすめのAI研修会社、2つのAIの上位10社で共通は6社｜ネクストスケール調べ - Infoseek",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KUktsM0JEVUE5S0ZOdVJGVWpFMzNRSVFKX0pnRzE0UWFEcTVsSFRub2c4b1Z6dWxna1lfb3JMemdOUmdMU01GX3hZZGdLc3RVUndqQzNXby1YbUpZLW9fWlNya1hURnQ0aVNCYkY2NnJZQQ?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 05:00:00 GMT",
-      "snippet": "【ChatGPTとGeminiに68回尋ねた】おすすめのAI研修会社、2つのAIの上位10社で共通は6社｜ネクストスケール調べ  Infoseek",
-      "topic": "gpt"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "画像生成AI「Midjourney」思考モード、4Kアップスケーラー搭載で便利に - ASCII.jp",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKb2t1YWg5TWpDWjR3bHdOb0YtN0ZFVDMydW5MUGd6YlJXVi1lX0wtNTA0TDdGa1BhdDljSVFHanZhUVF2QjZVOFFoWEs0b0VVWHhvMg?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 04:55:00 GMT",
-      "snippet": "画像生成AI「Midjourney」思考モード、4Kアップスケーラー搭載で便利に  ASCII.jp",
-      "topic": "other"
-    },
-    {
       "source": "Anthropic / Claude",
       "category": "news",
       "title": "Anthropicのダリオ・アモデイCEOが海賊版ライブラリからのファイル入手を承認していたと証拠開示手続きで指摘される - GIGAZINE",
@@ -648,69 +1197,6 @@
       "pubDate": "Thu, 10 Dec 2026 04:52:00 GMT",
       "snippet": "Anthropicのダリオ・アモデイCEOが海賊版ライブラリからのファイル入手を承認していたと証拠開示手続きで指摘される  GIGAZINE",
       "topic": "claude"
-    },
-    {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "ChatGPTへの質問1回でどれだけ電力を消費する？ OpenAIが実際の利用データから算出 - マイナビニュース",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81SXJnNjd3SmdsbVlZTFU5Q3U5Q1Q3ZEhCdXFtNGdzaldZbHE3WjV3SUZXVU9xQVBmOW94UjRyUEo3Q0NpM0lnV1plRC1Nd0ZFNVNkSUY3bmdkLUVodng4Y05hM256U1J5?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 04:41:10 GMT",
-      "snippet": "ChatGPTへの質問1回でどれだけ電力を消費する？ OpenAIが実際の利用データから算出  マイナビニュース",
-      "topic": "gpt"
-    },
-    {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "OpenAIのDots、代理発信を限定テスト - remio",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNS01TQW4wT2M5R2JFSDlPanZlZGxaaDhkYk43UUVWbFpYSnZ5WVg0YmQweWpSUGxhWC1KeGdjQVRQVERESTFfUTJ0OXZNQ3EwN3Z4SVFhcy1Mb1RQNVRCeEJsRG0ya3RJWXh6NzE3dFFzdk15YzNKdHJCVTh4a1pOaDhEYw?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 04:33:53 GMT",
-      "snippet": "OpenAIのDots、代理発信を限定テスト  remio",
-      "topic": "gpt"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "教師84％「児童・生徒が生成AIで課題提出」 - 조선일보",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVFhvbG5rUlA0aUNtRjFnYzFBSmtsQy10aWRzZTRHNGlhX2JIQWFvNnYtTHV2SGpoRUhuWU85SXllMlNGWk9qMnduT2hZaV84UGdsUmhjbDVkNk1PbFlKOHlnSlJObk1MaC1fVU5taFVkdDlfQ0ZtYjNuUkVBalAzLTlrMU9oa0RHelE4MHR3?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 04:17:00 GMT",
-      "snippet": "教師84％「児童・生徒が生成AIで課題提出」  조선일보",
-      "topic": "other"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "【叡啓大学】受講者募集！2月24日(水)開催 生成AIで実践するエネルギーマネジメント - 広島経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA1RmxVV0kzYzJsWEhoLXdkVElfQy1WeVZVVUNlaDF0TGt1Vmtfd0JHRmFPVTBhZV9mb1lsdThSUFRWOVpsYTdKVGNHaFlhM2RRWF9VZGF6RQ?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 04:10:45 GMT",
-      "snippet": "【叡啓大学】受講者募集！2月24日(水)開催 生成AIで実践するエネルギーマネジメント  広島経済新聞",
-      "topic": "other"
-    },
-    {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "AIエージェントが「電話をかける」新機能、OpenAIがテスト開始 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1IcEQtYm9VRmg5bFl1ckxra2FPWDNhdGY1cFphaEtPc2RPeEVjdmxnbmM5OS1oN0lqRmg4NVNaNnlFLTdHT29hLUpuZFRtbHBXWWdMRjBNeGZjaUwwMmF5NzJVWTdoSlVEUUVRMkVXYlc?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 04:05:59 GMT",
-      "snippet": "AIエージェントが「電話をかける」新機能、OpenAIがテスト開始  Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-      "topic": "gpt"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "LINEヤフー、情報モラル教材「AI情報訓練」を無償提供 - 株式会社インプレス",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkZ0lpTmM4OXZqRmRaZWpUSHgzSjZ5dHRVRTBBVldQTlJ1NjE4Rzk1eVR5WmU0SmNYYmZFeVg2UlhORDRUaWZUZGxvQWloNG5CaHZxSHlyZWdfclNZZjA0Wkhsbw?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 04:01:41 GMT",
-      "snippet": "LINEヤフー、情報モラル教材「AI情報訓練」を無償提供  株式会社インプレス",
-      "topic": "other"
-    },
-    {
-      "source": "Gemini / Google AI 関連",
-      "category": "news",
-      "title": "Google Workspaceに自律型AIエージェント「Gemini agent」。専用アカウントで同僚のように働く - ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JZWMwX21lUXBkS04teDRLY09laGtEaHZOb0ctQ0J0bGI4dXRxcTdPZWhZX296S1VoMWQzd3pnUFpZTzN3SE5La1VJdUFITVV0cDlDT1ZOTm5Uc2JRR3NOTEh3NlBHSjh2?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 03:57:30 GMT",
-      "snippet": "Google Workspaceに自律型AIエージェント「Gemini agent」。専用アカウントで同僚のように働く  ニコニコニュース",
-      "topic": "gemini"
     },
     {
       "source": "Gemini / Google AI 関連",
@@ -722,67 +1208,22 @@
       "topic": "gemini"
     },
     {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "ミロク情報サービス Research Memo（8）：2029年3月期経常利益率20%に向け生成AIをフル活用（2）(フィスコ) - Yahoo!ファイナンス",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZzFVVVpVM2p6V3E1OXlUNkZIQk01VWJLZWEwak14TjJWOG9NQW5IellHZkxpOGs2V0M4ckhDN09BOU56YnZjejZrWC1zc2lUZzhYbzJHSjhkLWRsMmd2a0ZkcWhJVHE0YmQ0d1JKelY0elZVVTBTR1ctd0JaNXpVVTJNTThvaGM?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 03:48:00 GMT",
-      "snippet": "ミロク情報サービス Research Memo（8）：2029年3月期経常利益率20%に向け生成AIをフル活用（2）(フィスコ)  Yahoo!ファイナンス",
-      "topic": "other"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "AIエージェント事業が大きく伸びる TDSE＜7046＞ - Yahoo!ファイナンス",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5MR0NOUmU4Nl9iZnVWa0thNmlRVE9qSnE5czhUbjBjQjFYNTFzQ3JjSnVUdUxHOW1tZW9Sa3Jsd3A1VUJoWkVVNTJ6YVdlRG51b0ZZeU9VbEthTUdWWWR2Z3MyV19JWWJuWUNHN25kNA?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 03:36:55 GMT",
-      "snippet": "AIエージェント事業が大きく伸びる TDSE＜7046＞  Yahoo!ファイナンス",
-      "topic": "other"
-    },
-    {
       "source": "Gemini / Google AI 関連",
       "category": "news",
-      "title": "Google Cloud、「Gemini エージェント」を提供開始 個人・チーム特化型「minis」やマルチモデルにも対応 - 株式会社インプレス",
+      "title": "Google、個人・チーム特化型エージェント「minis」を発表 「Gemini エージェント」提供開始 - 株式会社インプレス",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8zQ1VtZFAwb3hrVGlkWl9zVHYzLWEyYkZXSHV4enl4M2NLMXRBNkpkQjFleXg2Q3JwcE83RUQtYktlVW54TUJ4UXVEb1lFZDNpNFJld1dGTzg3bWRiNk5OYVppNA?oc=5",
       "pubDate": "Thu, 10 Dec 2026 03:36:35 GMT",
-      "snippet": "Google Cloud、「Gemini エージェント」を提供開始 個人・チーム特化型「minis」やマルチモデルにも対応  株式会社インプレス",
+      "snippet": "Google、個人・チーム特化型エージェント「minis」を発表 「Gemini エージェント」提供開始  株式会社インプレス",
       "topic": "gemini"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "「2027年のスマホ上での生成AI利用時間は1500億時間を突破」「2027年にスマホ向けアプリストアでリリースされるアプリの総数は670万個」など市場分析企業がスマホ利用実態を予測 - GIGAZINE",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12NVFENnY4czdyV28xaVhLZDFKdFBmOFU3ZjhzMGRnaDByQ0wtNEJPSnhCb09PRFpua29zVHVaVGdSYVpYTXFTVHpMSXlTZGN1UFZxZVRIU2tOZDA5YXJNOVlCTDFQOVVW?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 03:35:00 GMT",
-      "snippet": "「2027年のスマホ上での生成AI利用時間は1500億時間を突破」「2027年にスマホ向けアプリストアでリリースされるアプリの総数は670万個」など市場分析企業がスマホ利用実態を予測  GIGAZINE",
-      "topic": "other"
-    },
-    {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "AIアシスタントが初めて米国App Storeの上位2位を独占！ChatGPTが連覇、Geminiは10位から2位へ急上昇 - BigGo ファイナンス",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YakJFVE1ZcHN4NHpXSjFCaU00bjllcEZrdW9XMVpJTGMtc3I3MjlYQUM2dm5rX3VPQUljdDEtMlM2RUhCZ3V0SThlSlotTzFaZkNjNW5ocmp1eFVYMHFVVnRMV2hSR0d0dnc0bDZpeTM3bTJv?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 03:35:00 GMT",
-      "snippet": "AIアシスタントが初めて米国App Storeの上位2位を独占！ChatGPTが連覇、Geminiは10位から2位へ急上昇  BigGo ファイナンス",
-      "topic": "gpt"
     },
     {
       "source": "Gemini / Google AI 関連",
       "category": "news",
-      "title": "Google、マルチモデル対応と新たなワークスペース連携を備えたGeminiエージェントを世界中の企業向けに拡大 - news.lavx.hu",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSGczR0pnaGY3V0Q3elBwQjh2R3c3TUdjcnZ5MTk2X1Z1Ykg1dmpSSXhCUXprekRmQW5VR2hsOW9IUGV2bmpMTGJ5UC1LTW02QkVjSThBUXZGd3RvcTdsQ3JGQmR5alR2WHYxcHlIZE9Pd2pmZHdNT0F1bHdIT1VYVEZfTHVPUUs2enVFNzhPdVRzM0NBRzdCVmJqSkZVVm9jRnNNTkd2U1JsUFQ2RGFIakR1LWZUQjRmWDA2Tnl4VFl0QU5CM0x1WlhZQ1RxcFJ3OFI0XzFhb0hQOFNTQ3c4LTMzWQ?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 03:34:00 GMT",
-      "snippet": "Google、マルチモデル対応と新たなワークスペース連携を備えたGeminiエージェントを世界中の企業向けに拡大  news.lavx.hu",
+      "title": "定額プランのAIを他社製の開発ツールから呼び出す仕組み、Googleが試験提供 AI Ultra契約者にGemini 4の別枠を付与、OpenCodeなど7種に対応 - au Webポータル",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13NkhoemY5WDVTY1Nhb1NsSG16bTAwTDk1VDI0T0Q4UjRjUWlYYThrUzVldjQ3ZHQxcWI3WDNiN3FDQmpXQzJlckY1WWprM3BkU1psbG90WjlWeVZfRWJlRzlUalBWcGJQcUlqSlFR?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 03:26:35 GMT",
+      "snippet": "定額プランのAIを他社製の開発ツールから呼び出す仕組み、Googleが試験提供 AI Ultra契約者にGemini 4の別枠を付与、OpenCodeなど7種に対応  au Webポータル",
       "topic": "gemini"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "Google「AIモード」、もっと便利になる設定「4選」 “検索の延長”ではもったいない……？：その悩み、生成AIが解決（1/2 ページ） - ITmedia",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE40RjRVS1hQc2FFbnZDWUM4bXVyckhHS1Q2WTE5R1k0bUJ2RjZvQ3JQM3dOQ1Q4S2tKQjJKbmw3NXVRZm55STBmMjVlamxTWjVzVlNBMEFPUlc3aUh4THNwQ2lpQjVvNU5pQy1ZRHlBaDlGdw?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 03:30:00 GMT",
-      "snippet": "Google「AIモード」、もっと便利になる設定「4選」 “検索の延長”ではもったいない……？：その悩み、生成AIが解決（1/2 ページ）  ITmedia",
-      "topic": "other"
     },
     {
       "source": "ChatGPT / OpenAI 関連",
@@ -792,42 +1233,6 @@
       "pubDate": "Thu, 10 Dec 2026 03:26:00 GMT",
       "snippet": "ChatGPT広告の購入率0.37％、グーグル検索の3分の1 出稿判断は「3条件」  BigGo ファイナンス",
       "topic": "gpt"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "ローカルで実行できる画像生成AI「Ideogram 4.6 Dev」が登場、高度な画像編集能力を備えNano Banana 3超えのテスト結果も - GIGAZINE",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DOXlBM0tiaURzQ3FuUl8ta3RJa3NBNV9mUHVTZG04YUlvam5idVhnZVpudWFsTWFZVVZVU2EzUXJmVlF4YnliTTRFZWRDMDZvVVk1cEstLUNtNzlPcjZ1anlR?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 03:17:18 GMT",
-      "snippet": "ローカルで実行できる画像生成AI「Ideogram 4.6 Dev」が登場、高度な画像編集能力を備えNano Banana 3超えのテスト結果も  GIGAZINE",
-      "topic": "other"
-    },
-    {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "ChatGPTの電力・水消費、OpenAIが方法つきで初公開――平均は中央値の9倍 - shiritomo",
-      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBRT2IzTkVSeU9JYTBCVkZfWEFLeW9MVDRwMnduTW16Sk9UMlRzdHVWV3FteDFCMEVacWlYYmFIc2ZtZw?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 03:16:19 GMT",
-      "snippet": "ChatGPTの電力・水消費、OpenAIが方法つきで初公開――平均は中央値の9倍  shiritomo",
-      "topic": "gpt"
-    },
-    {
-      "source": "Anthropic / Claude",
-      "category": "news",
-      "title": "「コスト約23%増」の声も――Anthropicの公式ブログには、その数字の記載なし - shiritomo",
-      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9ObXJVZUtuQVAwN2xwVE9SY1BZcURRSzByT28xRHBfNkhRUndNVVlzenpxQ3VGaXJSYUpCbC1PT2JsUQ?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 03:16:13 GMT",
-      "snippet": "「コスト約23%増」の声も――Anthropicの公式ブログには、その数字の記載なし  shiritomo",
-      "topic": "claude"
-    },
-    {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "ChatGPTアプリの月間利用者1876万人、Claudeは1年で15倍に…ネイバーとカカオは既存サービスにAI統合＝韓国 - AFPBB News",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1reVdmLVVEWWZDS1VFd1ZfNEN0dEV4SEtFc1ZBbkV5cWZSaGc4NWNWT0FuZHh6MUl3NXAzdVdNRVIzSEsxZER2U3BUTjBveUhJVjNGQk1tTWV4dV9VZ2QwMGEtSXJuS0Y4TlotNEo1T1h4d9IBVEFVX3lxTE84MlpUUFRhY3MydFlCXzJJVVhlbFJrYm1HQXYxU25aamNoT1BUakpDUFd5eExyYUo2ZmZidVhud1Q5ejRZSlc1UGp1UUtkQ1c4WDlvQw?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 03:15:50 GMT",
-      "snippet": "ChatGPTアプリの月間利用者1876万人、Claudeは1年で15倍に…ネイバーとカカオは既存サービスにAI統合＝韓国  AFPBB News",
-      "topic": "claude"
     },
     {
       "source": "Gemini / Google AI 関連",
@@ -841,38 +1246,11 @@
     {
       "source": "Gemini / Google AI 関連",
       "category": "news",
-      "title": "定額プランのAIを他社製の開発ツールから呼び出す仕組み、Googleが試験提供 AI Ultra契約者にGemini 4の別枠を付与、OpenCodeなど7種に対応（テクノエッジ） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80aXItZlRJZXQzZmhTMGZCVC1mLUNLNEFhWWV4cTJoUkNZQUUzckNsWDdoemoxMXdoWXQ0RVhlT1l1bl9TZ2t3WXVqTnlRZWYwVjFXd1dmRjVZbHNvT29KenRuMVpnTm01RWYyYlpCVGRwNXE3UFpwZ2pleUh2VWM?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 03:10:47 GMT",
-      "snippet": "定額プランのAIを他社製の開発ツールから呼び出す仕組み、Googleが試験提供 AI Ultra契約者にGemini 4の別枠を付与、OpenCodeなど7種に対応（テクノエッジ）  Yahoo!ニュース",
-      "topic": "gemini"
-    },
-    {
-      "source": "Gemini / Google AI 関連",
-      "category": "news",
       "title": "定額プランのAIを他社製の開発ツールから呼び出す仕組み、Googleが試験提供 AI Ultra契約者にGemini 4の別枠を付与、OpenCodeなど7種に対応 - テクノエッジ TechnoEdge",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fTmlpLXgwWkNZdjh1Y0xNcVpNMk5Ic1ZkS1JVdnVuVUVzMU9UM3A1X3FZYllPYnoydzV6eWEwZ3dLaGlZOWZHcG1nNS1CMW00a0piN3Nlb3RvWnRoN0MwemREVVVpTW8?oc=5",
       "pubDate": "Thu, 10 Dec 2026 03:10:47 GMT",
       "snippet": "定額プランのAIを他社製の開発ツールから呼び出す仕組み、Googleが試験提供 AI Ultra契約者にGemini 4の別枠を付与、OpenCodeなど7種に対応  テクノエッジ TechnoEdge",
       "topic": "gemini"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "LINEヤフー、情報モラル教材「AI情報訓練」を無償提供（こどもとIT） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01dXZfSDExMVF0YTBma3NNSGotMHNIRW9ZX1FwMlNGMVN1dlpBNkx3eHotZVk3WEUzZ18tMTJGRkhYdE16dVFnWUF2dkRQSE1NMFdyOURwMjNHZHc3aVZ4a2FaNTNWNzQ2TGVtUWVQWFNLT3RMaTZVTG96ZmU2cUk?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 03:03:00 GMT",
-      "snippet": "LINEヤフー、情報モラル教材「AI情報訓練」を無償提供（こどもとIT）  Yahoo!ニュース",
-      "topic": "other"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "生成AIで領収書などを偽造し病気休暇を不正取得 20代の市職員を懲戒免職 福島（2026年12月9日掲載） - 日テレNEWS NNN",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUHRrcDVpT0hwNVV6UnRPUVBHTGpBd0tHZlpyelB0cUt1UWtNNUVOcXlRd3UzSHJqYXFIbkV1V3U4bTFVc3o5cUJsb0kzQ0ZsT1Q4UTRRWkZBMk1Yak05UU5GaGJyVjl6cjZxbUFjajJ3MV9kbEpRRzhpM3VtU1g1aUsyUXp5bk0?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 03:02:00 GMT",
-      "snippet": "生成AIで領収書などを偽造し病気休暇を不正取得 20代の市職員を懲戒免職 福島（2026年12月9日掲載）  日テレNEWS NNN",
-      "topic": "other"
     },
     {
       "source": "ChatGPT / OpenAI 関連",
@@ -902,22 +1280,13 @@
       "topic": "gpt"
     },
     {
-      "source": "生成AI 総合",
+      "source": "Gemini / Google AI 関連",
       "category": "news",
-      "title": "池谷裕二氏 講演会「脳科学から考える生成AI時代」【1/29(金) 帯広】 - 帯広商工会議所",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tUEV4RzdGZ2ZxOWd6VE9UVkpVR3lIM3RMRHFvcm1MVmU3Mi1tOUhudzdEX0RyQm1mM3Nkem9VYVZ1N2pyaG1yQll1dnVCYXpPamFCNXAtbTBkSVQzY3Y3VGtTaWFBT091YmlQQw?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 02:46:10 GMT",
-      "snippet": "池谷裕二氏 講演会「脳科学から考える生成AI時代」【1/29(金) 帯広】  帯広商工会議所",
-      "topic": "other"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "〝人間に読めない言葉〟をAI自身はどう答えたか Claudeに聞いたニューラリーズの正体（尾藤克之） - エキスパート - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2pScy0wOF9EZl85MkgwX09vUTN4RDRYS2JGSko1TVZ3dlI4QWR6QmpKcGNYb2FLdFFhdEdWZnNNM3N1dlpTTE50azJYRl9rZXhGN25hc21UcFR4Yzg5ZXh0ZnB0M2JmRHY1empTT1YtMU1HR2RDZDdWQTc4X1hUYzRtdXZwdDM2?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 02:45:30 GMT",
-      "snippet": "〝人間に読めない言葉〟をAI自身はどう答えたか Claudeに聞いたニューラリーズの正体（尾藤克之） - エキスパート  Yahoo!ニュース",
-      "topic": "claude"
+      "title": "Google Workspaceに自律型AIエージェント「Gemini agent」。専用アカウントで同僚のように働く｜Infoseekニュース - Infoseek",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTU3ZMU0JGcWZHajRhNERQelNCRFNGTmlDbXNFV3NfdHptbWFid0RRVVJOUTYwck1KV2YwV0NxMFpnWVhzdnNEaFA4Y3p4TEQ1cnFPanIwLUFFLWZNRmZmbA?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 02:57:10 GMT",
+      "snippet": "Google Workspaceに自律型AIエージェント「Gemini agent」。専用アカウントで同僚のように働く｜Infoseekニュース  Infoseek",
+      "topic": "gemini"
     },
     {
       "source": "ChatGPT / OpenAI 関連",
@@ -956,78 +1325,6 @@
       "topic": "gpt"
     },
     {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "OpenAI、Codex活用の重大な脆弱性連携対応を拡大 - 株式会社インプレス",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ORXptRDBpYWxsR1lTVmZLV3dEY1E5YldkdzVLOVlMa0JZdXFBenBCOHh6U29tT19Fejh1aEVJSDlTM1Q0cjJDZUpiRmFwQ2hYcVlseEg1VktTSGVpVnR2al9XTQ?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 02:29:21 GMT",
-      "snippet": "OpenAI、Codex活用の重大な脆弱性連携対応を拡大  株式会社インプレス",
-      "topic": "gpt"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "東京大学 吉田塁研究室、教育における生成AI活用を推進するリーダー育成プログラム 受講生の募集開始 - ICT教育ニュース",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0ZlJOdzhsZzlSek1ncUVHbTBRR0NvOFgwcFZ1OTdpX1o1LVVuTFluczNjeGF1cTVHNFZHYm1zQldMMU1NTEpEN3lIRnFhcHdPR0RSbA?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 02:27:04 GMT",
-      "snippet": "東京大学 吉田塁研究室、教育における生成AI活用を推進するリーダー育成プログラム 受講生の募集開始  ICT教育ニュース",
-      "topic": "other"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "スマートスケープ、GUGA加盟を通じてAI人材育成と安全な生成AI活用を推進 - ICT教育ニュース",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43a1RQTWcyZThBcDNRUnJHMHotUlhjbjdnNk1NTjI3QkdaRlJIck1SVHhJbUFuMVZzazcwMG1pWW1EYWxablY0clVXeGlDelJTS04tS19B?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 02:27:04 GMT",
-      "snippet": "スマートスケープ、GUGA加盟を通じてAI人材育成と安全な生成AI活用を推進  ICT教育ニュース",
-      "topic": "other"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "サイバーエージェント GEOラボ「生成AIのユーザー利用実態調査」（2026年11月期）を実施 ショッピング・旅行の「比較・検討」で、最初に生成AIを利用する割合は約1年で3倍超に - 株式会社サイバーエージェント",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Sbk9jR1E2aUZZMGpXRzI3R0R3MzFPYkNYRF96TWpYRXE2QVNLNi1rZkE1Slh2NDlSdDE2RkpLTDdnTHhCeUpEOVVnbzR5U2hncWQyc1hIdUhTNW12UkE?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 02:14:48 GMT",
-      "snippet": "サイバーエージェント GEOラボ「生成AIのユーザー利用実態調査」（2026年11月期）を実施 ショッピング・旅行の「比較・検討」で、最初に生成AIを利用する割合は約1年で3倍超に  株式会社サイバーエージェント",
-      "topic": "other"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "動画生成AI「FLUX 3.1 Video」が登場、複数参照からの動画生成で世界一の性能を達成 - GIGAZINE",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1PQm9wRmlyVWpfakFtZjVHSFdiVGZpaXdzc0hYU2xRUE9xT09QMUxQZGR0NDgzRGlpZVdvR2N3OXhlcTRzWnNpaUZzN000d1RGRERJMlJLTHdaNkczN2hJ?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 02:10:00 GMT",
-      "snippet": "動画生成AI「FLUX 3.1 Video」が登場、複数参照からの動画生成で世界一の性能を達成  GIGAZINE",
-      "topic": "other"
-    },
-    {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "ChatGPTの質問3000万回でシャワー1回分の水消費－OpenAI環境負荷公表 - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcWtqb3Z1OVFnenVXTDBiSFF4NzZ5OVpCY2UzVjYzZ045eHN4QmF0WGpEeFV2MHBDdW5JM08tWENUTGVRMFVCUi12b0hSUGFQSVVtRGRGXzJLUVRpZW5pczNwdDQ3aUFTWEd1ZTYxTGw4UzFGMnpQRzNKazRkcmhXdXc1Z1dnWWtzVS1MaW13?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 02:09:00 GMT",
-      "snippet": "ChatGPTの質問3000万回でシャワー1回分の水消費－OpenAI環境負荷公表  Bloomberg.com",
-      "topic": "gpt"
-    },
-    {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "ChatGPTに「暴力行為を実行する相談」をブロックする機能が導入される、悪質な場合は24時間ブロック - au Webポータル",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqVENteFNrREJ0ajZJU3BQNFppcFVIa0pxRWhHdUxMcDlqVW1UYXhGenZpZWFwTi1Lb251bFoxV1piRU45RDdHVk5BMmN6STRNbDZtdGtKMTB5cTYxNzlSLXhyWXB3ZWNTNXN6ek1n?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 02:08:00 GMT",
-      "snippet": "ChatGPTに「暴力行為を実行する相談」をブロックする機能が導入される、悪質な場合は24時間ブロック  au Webポータル",
-      "topic": "gpt"
-    },
-    {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "ChatGPTに「暴力行為を実行する相談」をブロックする機能が導入される、悪質な場合は24時間ブロック - GIGAZINE",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZG5uWlJiV1BTdVdHOEtZdVZma3V6Zk1iSlVxekZuVHhLbUozNU05anRIcmF6dHliMU9Ed09jdVV5M0E4dnlzNmN3eFhhQVpfNXJJSHNMLTJRYmFwdWdBRmhMOGpWWlI5M1R6WXNETGJYclJNQVNFMFQwN1ZWMDZMRm0zeUl2X0VEQlkxdllsSjFvMnRhOEMxUTMxc1JpMUd2UEZlQzVzWGFyQ3gyWks2RG9MVk4ySDg3TWN6eWNn?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 02:08:00 GMT",
-      "snippet": "ChatGPTに「暴力行為を実行する相談」をブロックする機能が導入される、悪質な場合は24時間ブロック  GIGAZINE",
-      "topic": "gpt"
-    },
-    {
       "source": "Gemini / Google AI 関連",
       "category": "news",
       "title": "グーグル、外部コーディングツールに「Gemini 4」開放 最上位プラン契約者に専用枠 - BigGo ファイナンス",
@@ -1037,129 +1334,21 @@
       "topic": "gemini"
     },
     {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "識別AIと生成AIの連携で広がるデータサイエンス - Meiji.net",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9URnFYSFF1UGo3dTFENmNnd2o1WllJY3pvWWxvRExGVlVUaUVEbV9rTUxFNjEwai1pOWlTRlFNeUNRTXJFMUt1UWVFUkpoY0J1TFB3UngweHRPdXl6QnVvVGs1WlEwZw?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 02:03:09 GMT",
-      "snippet": "識別AIと生成AIの連携で広がるデータサイエンス  Meiji.net",
-      "topic": "other"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "Stella AI、Google社の最新画像生成AIモデル「Nano Banana 3」に対応 - PR TIMES",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBeFVvWGJPU2N0QU9lTFNqc09uZ2stSmlDNWxqdkVQSnE3OFllUmtvOGVWQzE5QzgwNGNYWmpBVHY3U2RYYTRNNzd0Wi1sVDYyT1F6ZFhlcEViWHZzY05lYTdhWDRCWmduVWc?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 02:00:02 GMT",
-      "snippet": "Stella AI、Google社の最新画像生成AIモデル「Nano Banana 3」に対応  PR TIMES",
-      "topic": "other"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "生成ＡＩは脚本家から何を奪ったのか？（脚本家・今井雅子） - 時事ドットコム",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wbko5T1I5d3hxNGd4MEw3OExXQ19xM2FsUHNud2VtVGxDVE1KOWRZLU9hY0dvOG9od21tX0N5aUdjQnpuRXh5OXI4T0twRUNRTVJhZDNB?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 02:00:00 GMT",
-      "snippet": "生成ＡＩは脚本家から何を奪ったのか？（脚本家・今井雅子）  時事ドットコム",
-      "topic": "other"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "「自分は安泰」のはずが 中高年や女性の職に忍び寄るAIの影響は - 毎日新聞",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wXzU3ZVlJNXkwNEcxWjdrak9ndzA0ZEw1c19ZSFRPQjV5M3hPZTVCclVIZlNSU2E4UzBqVWFoa3FVUGJWU3ZBOVk5c3ZBbnAtWjB1NThhbzZiMWdaVHozeU9pX252RTNV?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 02:00:00 GMT",
-      "snippet": "「自分は安泰」のはずが 中高年や女性の職に忍び寄るAIの影響は  毎日新聞",
-      "topic": "other"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "『レイマン レジェンド リトールド』に隠し音声―生成AIと出社方針に異議 - 財経新聞",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBXaVdaVGx6b3pGTlA4Z19Sem1rR3hWUkJtYnkyN2x0S2JUc2xXV3Q4aTY1MkZ4Nl9KZ2YyeEY0Skl6MFJpN2ZiQ3JXV2RsUnF5NnBMeXd4a1Z0aHpHZHNMYlo1UdIBaEFVX3lxTE8wQVM4SW1ocVZhQ21jVmlNM3VYM0FHREdFanVnaXB1dlJYS3VJS3JXRkxwalJHQXNxYUlid3JHaTRFOEtQSGFQeXFPRjZkUjNQdlBnVGhQMWhvSm9SR0hNR2RpTGxSN1FJ?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 01:56:13 GMT",
-      "snippet": "『レイマン レジェンド リトールド』に隠し音声―生成AIと出社方針に異議  財経新聞",
-      "topic": "other"
-    },
-    {
-      "source": "Gemini / Google AI 関連",
-      "category": "news",
-      "title": "「Google AI Ultra」サードパーティコーディングエージェント試験プログラム開始【2027年1月9日（土）まで】 - Jetstream",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNDJYcU44SXA4Z3hDN3pKTENINElFUGdqUGh3RngzYVpJMjhHYjlEWU1RcThXSmFrRHEyZkwzMENrU1dZa0FqcTc3MG1FR19Hby1KRTd0NU4wcG1lNHNxSGlVRm1sb282SThrYW9rM1Bjbmg5VG8waXlSV3ZjS25GWHhnOXlmVkpYc0pPOEFjYzRjT1NLRUE?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 01:55:08 GMT",
-      "snippet": "「Google AI Ultra」サードパーティコーディングエージェント試験プログラム開始【2027年1月9日（土）まで】  Jetstream",
-      "topic": "gemini"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "【埼玉県幸手市】生成AIイベントから生まれた妖怪「ネロハー」が絵本に。閉校を迎える権現堂川小学校の地域に伝わる「まこもの馬」を描いた『ネロハーとちいさなマコモの馬』 - Koubo",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mdFFXQWdIdVlMTEpsdW9LNWhyY0J3T1Y1X2JGNFNnZVI4SXlCNVdsU1pUMy1venZaa0pyeXN6d3B2SHhmWFdJd29IQ3ZhUWl0Z1JjYlBBMkQ5Y29ZZkE?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 01:52:38 GMT",
-      "snippet": "【埼玉県幸手市】生成AIイベントから生まれた妖怪「ネロハー」が絵本に。閉校を迎える権現堂川小学校の地域に伝わる「まこもの馬」を描いた『ネロハーとちいさなマコモの馬』  Koubo",
-      "topic": "other"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "LINEヤフーなど3者、「生成AI」との付き合い方を学ぶ学校向け教材を開発（ITmedia Mobile） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84V1cwdmxfcVZpOV9qQzRjaDNGVXBKQlB1VllTdWdPS09oaVJoa1BRakpTcVcxMGJwU2xwQU1BMVVKY01WX01pYmdOTDRUb2o3UkcxMHdBaW45bHdZaV9FcEVVVFRjSkN6OVBwYjdDbGhKRUhuZzd4Vkt6a2lHU1k?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 01:46:09 GMT",
-      "snippet": "LINEヤフーなど3者、「生成AI」との付き合い方を学ぶ学校向け教材を開発（ITmedia Mobile）  Yahoo!ニュース",
-      "topic": "other"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "「な・か・ま」を合言葉に生成AIとの付き合い方を学ぶ――LINEヤフーなど3者が学校向け教材を開発 - ITmedia Mobile - ITmedia",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5JMzg4aWhBSHp2cGJXeVJYWmJZckhMcmNybDFTQmd3dlVSYy1UYTBicW1SUDg3SWxYeHAwYzY1Ml9HUU1nZDVCblNNUmFqTUdQLV9NcVlpTkRscGw1Vm9MOWdxNXVwcWY5MlJFRk5Db9IBaEFVX3lxTFBhdmpYUUhSOWNVTXVyWWpMeXlLbHQ0TG96NTUtYkc2UUtwd0pOZW9pUTA3dGRpSU9PMmp3RWNkaEdCRGlfUlJ4S09KdWVMZllzQkxremRwM3pYZkhFckFhMERKY3JCcWFw?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 01:42:00 GMT",
-      "snippet": "「な・か・ま」を合言葉に生成AIとの付き合い方を学ぶ――LINEヤフーなど3者が学校向け教材を開発 - ITmedia Mobile  ITmedia",
-      "topic": "other"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "スターキャット、全編AI生成動画の劇場作品を12月18日から上映。架空特撮ヒーロー「仏造人間ナンマイダー」 75分の劇場版が完成 - 電波タイムズ",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wdGpiUFBIbG5HTVgyOWxFY0pzZzZFVktPblBTNHRYMVNac0ktdUZmWUwwMUpBWkxEQ3JMa0pyckdlbk5nTUU3SFpQcjdaZE1IQ1ZN?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 01:21:43 GMT",
-      "snippet": "スターキャット、全編AI生成動画の劇場作品を12月18日から上映。架空特撮ヒーロー「仏造人間ナンマイダー」 75分の劇場版が完成  電波タイムズ",
-      "topic": "other"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "basicmath、自社環境にインストールして使う法人向け生成AI基盤 「mitsumonoAI Workspace」を提供開始 - 共同通信PRワイヤー",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56RmMxRDhHdnJkMGdCX3BscW94dlJibXlCYVl2YkNUZnN3bG4zYnhWSUdvajA4STllZFJ0Z0ZvSnJWYngzYzZhS2RhUG55Z2xNT0JGZU1TcXgwQmc?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 01:15:00 GMT",
-      "snippet": "basicmath、自社環境にインストールして使う法人向け生成AI基盤 「mitsumonoAI Workspace」を提供開始  共同通信PRワイヤー",
-      "topic": "other"
-    },
-    {
-      "source": "Gemini / Google AI 関連",
-      "category": "news",
-      "title": "マルチエージェントツール「Gemini agent」と「minis」がGoogle Workspaceに　法人向け各プランに順次展開 - Infoseek",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93bjE0V3RBRktxTmlzR1NTT2hWcUlVR04zU0d3amJFMm5DMnVESFhFTElNNFZ4RW9aa3o2dG9LczVadjlJVGNqOEEzNkFMS0ZfWHdzVGlZUHY3aHM5MmNMWGFHb2JvY0VGR1FveFZQR1FRNmlMUVRnMXRB0gF_QVVfeXFMTXZFNDlFWnVudXhrQ05XeFo4c1kwd3lQV1UxVUxWS1dncDNFQ2lKYV9nVFlPM09NSmFQUnZ6WXhlX1Z4bmY0TTA2NXZvWmEzUWhHekNYMEZ4WmVraDVvLWlKcm1mX3pVdjBKRWVBUWFZZDNHTVI4ei1UUkdTNzhyVQ?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 00:49:42 GMT",
-      "snippet": "マルチエージェントツール「Gemini agent」と「minis」がGoogle Workspaceに　法人向け各プランに順次展開  Infoseek",
-      "topic": "gemini"
-    },
-    {
-      "source": "Gemini / Google AI 関連",
-      "category": "news",
-      "title": "マルチエージェントツール「Gemini agent」と「minis」がGoogle Workspaceに 法人向け各プランに順次展開（1/2 ページ） - ITmedia",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjSXdMZkQyVFl0NGd4YWFzVDdKMWIzcDVPOV9XOGJxUFNCc2owbDBqU1Bid0VNVFdvT19yZmpqVkVLbi1JRHYtRTlQcGRhdTRnNElLLWxnLWp0cjA5ckFEZ2g1b2F6bUNIY19JSw?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 00:47:46 GMT",
-      "snippet": "マルチエージェントツール「Gemini agent」と「minis」がGoogle Workspaceに 法人向け各プランに順次展開（1/2 ページ）  ITmedia",
-      "topic": "gemini"
-    },
-    {
       "source": "Gemini / Google AI 関連",
       "category": "news",
       "title": "AIエージェントに専用のメールアドレスと社員同等のIDを付与、Googleが業務用「Geminiエージェント」を企業向けに提供開始 - au Webポータル",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pUkhxcWpqclB1S0tIdDdhRG9CQ2JENGo0c1h3NU5NdkhwaVQwSHRfMmZ2eW9QMkxKSERXWFdYWUtYTEZpb0dVZ1lwVmI5TzNVZlNZeS1tQjB3RVZMWlYwVHlGdVBVbTRiVEV4MW13?oc=5",
       "pubDate": "Thu, 10 Dec 2026 00:41:28 GMT",
       "snippet": "AIエージェントに専用のメールアドレスと社員同等のIDを付与、Googleが業務用「Geminiエージェント」を企業向けに提供開始  au Webポータル",
+      "topic": "gemini"
+    },
+    {
+      "source": "Gemini / Google AI 関連",
+      "category": "news",
+      "title": "グーグル、「Geminiエージェント」本格展開 同僚AIは「minis」（Impress Watch） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtdXNWb2JGRGZLX1BYdW9ldVJ5MkRqb0tjUDBUQkxkdzhmZEJrbDcwdkdYbzVtZDg4MFZadjJYRWtBQXcxRjBLSmFCSFZFUWpQR1B4YTd2VGtKOERQS1hKYzYwQUhmYjJXREdaNUFzNzVvMFAtUV94bl9Kd1ZCTlE?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 00:35:06 GMT",
+      "snippet": "グーグル、「Geminiエージェント」本格展開 同僚AIは「minis」（Impress Watch）  Yahoo!ニュース",
       "topic": "gemini"
     },
     {
@@ -1187,33 +1376,6 @@
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DaC1NVUhQODNVUHQxeXY3NzJob1dHeEVDTmN3WEFPS0tfWEw5V2ZWZ2xHYnpwRWFodGlHbXk2b2FPT1VLN0R0ci1GZ2lnYzYyWmZzU2xoY1NsZ2o4YTBuRVVfU3pHR1E?oc=5",
       "pubDate": "Thu, 10 Dec 2026 00:30:45 GMT",
       "snippet": "AIエージェントに専用のメールアドレスと社員同等のIDを付与、Googleが業務用「Geminiエージェント」を企業向けに提供開始  テクノエッジ TechnoEdge",
-      "topic": "gemini"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "生成AIやICTの授業実践を紹介、ロイロノートが公式note開設（こどもとIT） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuYlhPd2hCaW14NDFHR3REdWVYM3psWDJ6Y1hPM3N1bnhUODYwNkExUlNOS29zQmhWTmU4eEVyeHRwclRITkpEWmx2RkFsbUx0eExHUHRLN3E5ZmlaVC1uMnFYZk92TjRsMmJhMHpzWWRlOE5sOE1xcDg4MFNkR28?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 00:30:00 GMT",
-      "snippet": "生成AIやICTの授業実践を紹介、ロイロノートが公式note開設（こどもとIT）  Yahoo!ニュース",
-      "topic": "other"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "LINEヤフー、生成AIの情報モラル教材を無償提供 ソフトバンク・静岡大学と共同開発 - マイナビニュース",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56U0VqQzhsOTBaYzVCa0lNaWJITWpUZy1iaDVPNXpVZTRfMEJxcTVLQUxNQWhEaU1reFJRNmdyX2o5MEl5cVJfbVdUS3VIWnRuSWQ4dTVQNXF3T0VvYUM4c3JaVkJRV0Iy?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 00:26:30 GMT",
-      "snippet": "LINEヤフー、生成AIの情報モラル教材を無償提供 ソフトバンク・静岡大学と共同開発  マイナビニュース",
-      "topic": "other"
-    },
-    {
-      "source": "Gemini / Google AI 関連",
-      "category": "news",
-      "title": "Google、法人向け「Geminiエージェント」世界展開を開始 | スマートニュース - SmartNews",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Pc0huUWRDaWc1UXV6bzVHVUFoWklZM0ZxNjN1Q29zX1hPOGFxWjQ1VEtwc3NPMWRPY1VFb0E3S2lseXl5VXNDOHNWYXVZSWk3SDQ0SGlxR0xFTHpXcWh2YVRWTUd4cVRQb3c?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 00:26:00 GMT",
-      "snippet": "Google、法人向け「Geminiエージェント」世界展開を開始 | スマートニュース  SmartNews",
       "topic": "gemini"
     },
     {
@@ -1246,37 +1408,10 @@
     {
       "source": "ChatGPT / OpenAI 関連",
       "category": "news",
-      "title": "OpenAI、米Axiosの地域報道網に資金 14都市へ拡大、記者20人超を新規雇用 - BigGo ファイナンス",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1mZWkwaXBYemRzX3M5Ym9KenExa0VWTEVVdUdhVG40S0RzUU5MMGF5d3NKd3p0RGh5NEpsTllLQUVzck1kX0pvMDd5Zi1aOXVreHg3eXpTUGNsdTJPejN0T1NVWEtMU1hmSmZxRFh1LUx2MUlI?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 00:05:00 GMT",
-      "snippet": "OpenAI、米Axiosの地域報道網に資金 14都市へ拡大、記者20人超を新規雇用  BigGo ファイナンス",
-      "topic": "gpt"
-    },
-    {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "ChatGPTの質問1回の電力はテレビを約15秒つけた分に相当、OpenAI実測の中央値（テクノエッジ） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iSURXZGVwU2FsMTZleVVkRm1aSU1xb2FXZm1nS2pycklvR2NSTG1IMzJsRTlSUXJBbENKVDFQZDZ5XzBncEJseFFNQzlFTVdrUFlpaEtld0ZVTDdad3JWVlhLYzFCMTBsVXNuUWZhcVEzdlhaR2xCVVMwdlpmbGs?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 00:03:27 GMT",
-      "snippet": "ChatGPTの質問1回の電力はテレビを約15秒つけた分に相当、OpenAI実測の中央値（テクノエッジ）  Yahoo!ニュース",
-      "topic": "gpt"
-    },
-    {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
       "title": "ChatGPTの質問1回の電力はテレビを約15秒つけた分に相当、OpenAI実測の中央値 - テクノエッジ TechnoEdge",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Fd3V3R3pISllxTUNpQkhrbDQxU05PbEhRVUJMWmJsZEktcHVINmxUUmdTbmJhSmlaMXh0MUYwMWRobVczWV80NjdHTE9ZNmwtbW5ZNEF2RUJLeTJxYjRwVERyUzhHX0U?oc=5",
       "pubDate": "Thu, 10 Dec 2026 00:03:27 GMT",
       "snippet": "ChatGPTの質問1回の電力はテレビを約15秒つけた分に相当、OpenAI実測の中央値  テクノエッジ TechnoEdge",
-      "topic": "gpt"
-    },
-    {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "ChatGPTの質問1回の電力はテレビを約15秒つけた分に相当、OpenAI実測の中央値 1枚目の写真・画像 - テクノエッジ TechnoEdge",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QS3VfTjByend2LXUwUHpTVWd1UUhCNHZsbGFGcnUyR3VodHZGOFZ5TncyZkdIbm9VQU9VTDFPaXlrYlV0UHhRV3JYZWhaRzB1M2VTZ2s5UENaZkw1c2s4VFBmTnU3NHM5ZFlYZDFwcTNSU3NY?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 00:03:27 GMT",
-      "snippet": "ChatGPTの質問1回の電力はテレビを約15秒つけた分に相当、OpenAI実測の中央値 1枚目の写真・画像  テクノエッジ TechnoEdge",
       "topic": "gpt"
     },
     {
@@ -1287,6 +1422,24 @@
       "pubDate": "Thu, 10 Dec 2026 00:00:04 GMT",
       "snippet": "Anthropic、Claudeを使った暗号解読手法の開発を禁止 OpenAIと発見した暗号技術の数学的弱点、耐量子暗号への移行加速を促す|セキュリティニュースのセキュリティ対策Lab  合同会社ロケットボーイズ",
       "topic": "claude"
+    },
+    {
+      "source": "Hugging Face",
+      "category": "official",
+      "title": "Phonon TTS now speaks 15 languages",
+      "link": "https://huggingface.co/blog/phonon-15-languages",
+      "pubDate": "Thu, 10 Dec 2026 00:00:00 GMT",
+      "snippet": "",
+      "topic": "other"
+    },
+    {
+      "source": "Hugging Face",
+      "category": "official",
+      "title": "Accelerating Color’s beta development with open models",
+      "link": "https://huggingface.co/blog/color-speech",
+      "pubDate": "Thu, 10 Dec 2026 00:00:00 GMT",
+      "snippet": "",
+      "topic": "other"
     },
     {
       "source": "Hugging Face",
@@ -1307,15 +1460,6 @@
       "topic": "gpt"
     },
     {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "OpenAI、Dotsエージェントによる発信電話を少人数グループでテスト - Unite.AI",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUzBGOFVyamo0STlBMTM2cW0zQWllakwwVzRtVUdVTTVUWEo4Z0VsemZQUzZkS3hWTVFwNjdaYUY4aVhQOHVRSkYtcTlpenRmRl9XTEdsdHMxOUpBZDlRNkNHcFJfaW9XRThQMkduYXdrME5TbTdxR210SXI5ak1FR3VNeDhUR3VIYXNsbDZRRk1IdVZOV2VoR2R3?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 23:50:04 GMT",
-      "snippet": "OpenAI、Dotsエージェントによる発信電話を少人数グループでテスト  Unite.AI",
-      "topic": "gpt"
-    },
-    {
       "source": "Gemini / Google AI 関連",
       "category": "news",
       "title": "Google Workspaceに「AIの同僚」が登場。専門業務を任せられる「Minis」とは - ライフハッカー",
@@ -1325,15 +1469,6 @@
       "topic": "gemini"
     },
     {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "OpenAI、米地域メディアに投資--「記者が独自取材に専念できる時間」をAIで創出へ - CNET Japan",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KMVJKX0xIRXdZMXhXdS1zRmloYTBvZkJ0Qy1kZi1hUV9HZW5RODUwOVYtd0tmcDZrU2dWeVdETS1lZE1ua2pEdVhNQU5GU3dfQkE?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 23:40:00 GMT",
-      "snippet": "OpenAI、米地域メディアに投資--「記者が独自取材に専念できる時間」をAIで創出へ  CNET Japan",
-      "topic": "gpt"
-    },
-    {
       "source": "Gemini / Google AI 関連",
       "category": "news",
       "title": "GoogleがGeminiエージェントにClaudeとOpenAIを統合 — 競合モデルを取り込みながら「メールアドレスを持つAIチームメンバー」も投入 - ai.freelance-job.com",
@@ -1341,42 +1476,6 @@
       "pubDate": "Wed, 09 Dec 2026 23:35:48 GMT",
       "snippet": "GoogleがGeminiエージェントにClaudeとOpenAIを統合 — 競合モデルを取り込みながら「メールアドレスを持つAIチームメンバー」も投入  ai.freelance-job.com",
       "topic": "claude"
-    },
-    {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "ChatGPTのAIエージェント「Dots」が専用メールアドレスを取得可能に — メールを送るだけで契約書の変更点フラグ立てや経費レポート作成を支援 - ai.freelance-job.com",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtRUp1bnEyNlJ3eWRINDFPZWk2LVRGOGJhYjE0TWVqN3lBbmpiQTBjOG9fRlhQcTJNMHlFbXFCU2dXZEl3UWNrMGJPaFFVOWg4MXpjVXRfOEZIbGRxb1dNOHpPV1BpTURWZUJWT3ln?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 23:35:46 GMT",
-      "snippet": "ChatGPTのAIエージェント「Dots」が専用メールアドレスを取得可能に — メールを送るだけで契約書の変更点フラグ立てや経費レポート作成を支援  ai.freelance-job.com",
-      "topic": "gpt"
-    },
-    {
-      "source": "Anthropic / Claude",
-      "category": "news",
-      "title": "ClaudeがQuickBooksの帳簿を直接操作できるように — 8万5,000社が利用する一方、筆者が「書き込み権限は渡せない」と語る理由 - ai.freelance-job.com",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sbzE1Y2cxbTlDeUhrMllEamdrcmFEcXJNTW1NT1FwaEhidTFwTGZaUk1DRnhMUGUwODBHYzc4SllxOGFVRGNzR19tS19RN2JaR2Mya2JsSEZEQko2VFBaQ1ptUUFXeDNpRFlfU0Rn?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 23:35:42 GMT",
-      "snippet": "ClaudeがQuickBooksの帳簿を直接操作できるように — 8万5,000社が利用する一方、筆者が「書き込み権限は渡せない」と語る理由  ai.freelance-job.com",
-      "topic": "claude"
-    },
-    {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "MazdaとOpenAIがAIエージェントで自動車設計を自律最適化 — クラッシュ缶の吸収エネルギーほぼ2倍、空力抵抗9.3%減をシミュレーション上で達成 - ai.freelance-job.com",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJOVNKbGlvOWZ4QjRsUTFOS3RfNUxkcjNLZldEZk1nLWk2V1p3Mnh3Zm8wUnZIRGs4SVBZME1MZGlSYkZjYm1VNFNaV25GNWZYdGNTRjJoeHdiaUxQMXlPSWFxTmpfZHhabHlmSnRR?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 23:35:38 GMT",
-      "snippet": "MazdaとOpenAIがAIエージェントで自動車設計を自律最適化 — クラッシュ缶の吸収エネルギーほぼ2倍、空力抵抗9.3%減をシミュレーション上で達成  ai.freelance-job.com",
-      "topic": "gpt"
-    },
-    {
-      "source": "Gemini / Google AI 関連",
-      "category": "news",
-      "title": "Google、特化型AIエージェント「Minis」発表 Gemini agentの世界展開も開始｜Infoseekニュース - Infoseek",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpVjNPVWVfR1ZZSDZONktEbjRLTWJ3RGdtaTQ3d01ocHZxX2JHdDhwZE4wNFpKbzI3OEVlN2F5cXJNamg4TkoxM3VKYUpfcnd1YzlxMG9oTThTc1lZY0ZKNQ?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 23:20:30 GMT",
-      "snippet": "Google、特化型AIエージェント「Minis」発表 Gemini agentの世界展開も開始｜Infoseekニュース  Infoseek",
-      "topic": "gemini"
     },
     {
       "source": "Gemini / Google AI 関連",
@@ -1397,30 +1496,12 @@
       "topic": "gemini"
     },
     {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "生成AIで医療機関の領収書偽造、病休不正取得...20代喜多方市職員を懲戒免職 - 福島民友新聞社",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MSURkckpNRWQwbDBmNUdNcHU0MkRuUDB2a255MlUtTzEwTnkxSllWcE9fV3JLOVN2clllYlI4X1oxSDA2OHF2Z3Q1Rll5a3NybHp2SkkwRzRGajJvQVF1MFQ2ZXV3d1R2?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 23:00:40 GMT",
-      "snippet": "生成AIで医療機関の領収書偽造、病休不正取得...20代喜多方市職員を懲戒免職  福島民友新聞社",
-      "topic": "other"
-    },
-    {
       "source": "Anthropic / Claude",
       "category": "news",
       "title": "AnthropicやOpenAIらが共同策定 エージェント認可の新標準「WAG」が解決する3つの課題 - ITmedia",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE00bHl5ZURXcVVQTmFqYUhwa216QWYyZzVDZjN1eUJaTnBOT1VmWWZiNll2ZENyVkZ4ZmhjLXZyZGhINEo4d3cwb19NS1FuMVdEbGx3T1lOaWF3b3VDTF9FTVpvUzczdlk3MFZqVlRiXzQ4QQ?oc=5",
       "pubDate": "Wed, 09 Dec 2026 23:00:00 GMT",
       "snippet": "AnthropicやOpenAIらが共同策定 エージェント認可の新標準「WAG」が解決する3つの課題  ITmedia",
-      "topic": "claude"
-    },
-    {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "なぜOpenAIとAnthropicは反発するのか？ 米政府、AI企業の暗号研究に制限を検討 - ITmedia",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OcXNiMHpVZlNaZzB4SjdEX0RlTGtiT1JvX2xNMUFZQnhMVnEtRElZazlSYll0RGpKMWM2M2JaWlRxUUdrSUlybUFVNU56ZkFlYXZyaHpfaTh3SVF6dWZzSFpUZG9KcFZKZlVhOWRlVHdkV3lu?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 23:00:00 GMT",
-      "snippet": "なぜOpenAIとAnthropicは反発するのか？ 米政府、AI企業の暗号研究に制限を検討  ITmedia",
       "topic": "claude"
     },
     {
@@ -1471,29 +1552,11 @@
     {
       "source": "ChatGPT / OpenAI 関連",
       "category": "news",
-      "title": "AIが「自らの将来」を見据えて行動する兆候 OpenAIが研究で確認、検出強化へ - CNET Japan",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lYW1qOS1JU0Q0X29faUVLUy1LX0htdVU0MGNqbV9qZlVZMHVNSE9MZklWUzRCeEp5YU5rYktmQ01qdDN1dF9wdlE4ZVFGRXE4Ync?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 22:10:00 GMT",
-      "snippet": "AIが「自らの将来」を見据えて行動する兆候 OpenAIが研究で確認、検出強化へ  CNET Japan",
+      "title": "マツダとOpenAI、最上位AI「Astra」で自動車設計 空気抵抗9.3％減の試算 - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Jc0R4SzlmM1hnLTJjTDVGMnRsNGo0SlJGMHp4b2RRbzkxTEl5U1RZRTFqbUU4R1pwUkNadS1hOWp2dnc2VHl4WG4wWjQ1bnZCUVNFU1hpZFRYRlJ5Qy1CNGZ6ZEo5bm9JWmdydEFPQ3FvXzEtOG1TeVVxTnZWMDA?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 21:48:00 GMT",
+      "snippet": "マツダとOpenAI、最上位AI「Astra」で自動車設計 空気抵抗9.3％減の試算  Yahoo!ニュース",
       "topic": "gpt"
-    },
-    {
-      "source": "Anthropic / Claude",
-      "category": "news",
-      "title": "アンドドット、Anthropicの「Mythos（ミュトス）」の利用権を取得し、顧客の脆弱性診断を開始 - PR TIMES",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mQlE1dTNYdkRCV0dkd0RHWkR2MTgyS0VtT3ZrOHZMeDctMnZTSzEyTC0wOFpxWUxVOUQ3TXo3NEVZb2NBdVJwV0cyWEdXNHdYZVpsRmN0dnNVUjRWMHRIY1dNZlRaX3lRZlE?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 22:00:01 GMT",
-      "snippet": "アンドドット、Anthropicの「Mythos（ミュトス）」の利用権を取得し、顧客の脆弱性診断を開始  PR TIMES",
-      "topic": "claude"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "生成AIで医療機関の領収書偽造、病休不正取得...20代喜多方市職員を懲戒免職 - 47NEWS",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE80MHFoQXJXSkVBVTd6VW8zbnY2b0hQdWNlbTAwUkQ5UThBamljRXVlajFpWEVoWGhjaDhLc0pTQU1BaUtadDJiNG5Ybw?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 22:00:00 GMT",
-      "snippet": "生成AIで医療機関の領収書偽造、病休不正取得...20代喜多方市職員を懲戒免職  47NEWS",
-      "topic": "other"
     },
     {
       "source": "ChatGPT / OpenAI 関連",
@@ -1505,24 +1568,6 @@
       "topic": "gpt"
     },
     {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "マツダとOpenAI、最上位AI「Astra」で自動車設計 空気抵抗9.3％減の試算 - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Jc0R4SzlmM1hnLTJjTDVGMnRsNGo0SlJGMHp4b2RRbzkxTEl5U1RZRTFqbUU4R1pwUkNadS1hOWp2dnc2VHl4WG4wWjQ1bnZCUVNFU1hpZFRYRlJ5Qy1CNGZ6ZEo5bm9JWmdydEFPQ3FvXzEtOG1TeVVxTnZWMDA?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 21:48:00 GMT",
-      "snippet": "マツダとOpenAI、最上位AI「Astra」で自動車設計 空気抵抗9.3％減の試算  Yahoo!ニュース",
-      "topic": "gpt"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "東大の教育×生成AI活用リーダー育成講座、第3期生を募集（こどもとIT） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZSjdYNUt1QldhQ09ydnN4RkQzUWI0dTRESmY2cUJsdWtuQlR1S00tZzdnNU9xTW1tdlBzRkphdE9qWEMwQS1nMENUcnJWNU13UjlQaTJmUGQzRTJOV1R1VVdCdk9yQUZWRHdfWlAxdWZVak80cXF5NVduWldHRms?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 21:40:16 GMT",
-      "snippet": "東大の教育×生成AI活用リーダー育成講座、第3期生を募集（こどもとIT）  Yahoo!ニュース",
-      "topic": "other"
-    },
-    {
       "source": "Anthropic / Claude",
       "category": "news",
       "title": "Anthropic、Messages APIで非同期ツールの一般提供を開始 - Unite.AI",
@@ -1530,24 +1575,6 @@
       "pubDate": "Wed, 09 Dec 2026 21:30:05 GMT",
       "snippet": "Anthropic、Messages APIで非同期ツールの一般提供を開始  Unite.AI",
       "topic": "claude"
-    },
-    {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "【なぜAI大手3社は「財布」を狙うのか】ChatGPT・Claude・Geminiの戦略 - ThinkIT",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5KM054aGczd2VoTzBlRlNBbkszVFhUako5QzhGOTlCSnNqazRHQlJ6azc0UFc0VTN4OGtBNmJpOHZfTkE2WkVjdTdyRQ?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 21:30:00 GMT",
-      "snippet": "【なぜAI大手3社は「財布」を狙うのか】ChatGPT・Claude・Geminiの戦略  ThinkIT",
-      "topic": "claude"
-    },
-    {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "OpenAI、Microsoft、NVIDIA、Notionの米4社、AIエージェントの相互運用標準化へ（ビジネス＋IT） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LT3h1T19UcmlsWklPZHVRQzVYb2wxUy1GenNwU2kxTkFrMUpQTnB5d0RfaGU0YlhRRkpjb1hmYVJMWDFzWjFXcmxBS0FyQWlrdVk2WXA2SC1EbjBUd2pBUUVBajNMSE9OeXB0cU90WUxTbW4wd3pZZTNFTXpEQkU?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 21:26:58 GMT",
-      "snippet": "OpenAI、Microsoft、NVIDIA、Notionの米4社、AIエージェントの相互運用標準化へ（ビジネス＋IT）  Yahoo!ニュース",
-      "topic": "gpt"
     },
     {
       "source": "Gemini / Google AI 関連",
@@ -1559,24 +1586,6 @@
       "topic": "gemini"
     },
     {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "生成AIで開発は速くなるが、では品質は？ AI駆動開発で変わる「品質」の考え方 - ThinkIT",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBpOWt5UldQMGtuME94bEpSMjI4eEw4a2xZSXNXaXZQRFpMVVpGRmZNYXd6SGRhc29qTVYxR3VCOFEwRk5VdUdjMzVnQQ?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 21:00:00 GMT",
-      "snippet": "生成AIで開発は速くなるが、では品質は？ AI駆動開発で変わる「品質」の考え方  ThinkIT",
-      "topic": "other"
-    },
-    {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "OpenAIが示すAI時代のサイバー防御、Daybreakで脆弱性の発見から修正まで自動化へ - マイナビニュース",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4Nm5uUXh4ZlF2aHJMNUJpSktkYzlKVXlrSkNMdnlaUi1qMWMzU01ZOUc3NmhhMWFWTHphb1pIeFZBdFc3VEVWUWdGcmE5bzFxWVBOMjFzZ3loMFBacDhfYlVNR1plSHBJ?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 21:00:00 GMT",
-      "snippet": "OpenAIが示すAI時代のサイバー防御、Daybreakで脆弱性の発見から修正まで自動化へ  マイナビニュース",
-      "topic": "gpt"
-    },
-    {
       "source": "ChatGPT / OpenAI 関連",
       "category": "news",
       "title": "OpenAI、ChatGPTに警告表示・チャット強制終了・24時間のアカウント停止を導入 暴力防止策を強化 - BigGo ファイナンス",
@@ -1584,24 +1593,6 @@
       "pubDate": "Wed, 09 Dec 2026 20:55:00 GMT",
       "snippet": "OpenAI、ChatGPTに警告表示・チャット強制終了・24時間のアカウント停止を導入 暴力防止策を強化  BigGo ファイナンス",
       "topic": "gpt"
-    },
-    {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "OpenAI、ChatGPTで暴力リスクへの介入措置を段階的に導入 - Unite.AI",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcmhFT0FGSWtfMFIwMTV0NTYzcHpYeV80ZmRjYjZfQW9BOHk2Q3FCLVJ4alRUeFNaTnBITktlOW5RN0NSUm1TcERIY1NSYUVMUGlRZHg2Q3JMVEZZdENnMlUyTDExTTluakRNNXY1b1JyUnc5TzNmeVJuZmFVblFsdGdXZDFqOXJTU0xBV3c3dzd3dW8?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 20:33:01 GMT",
-      "snippet": "OpenAI、ChatGPTで暴力リスクへの介入措置を段階的に導入  Unite.AI",
-      "topic": "gpt"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "AI生成UIだとバレる“臭い”8パターン 同じ見た目になる3つの原因と消し方：Deep Insider Brief ― 技術の“今”にひと言コメント - ITmedia",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5sNnNIN2ZyRURlbkNOUl9fYzNFX2JMN2JiNlo4NG5Yd0lyYy12ejRhTXVxS28wSkRhWmhpV0VwX1JUcnpLMjBnNTRMSE9VLV9IbEFEbGE1WTYzU1JhekZjTFBTeDcyZVlQeDVUZ3dkdElHdw?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 20:00:00 GMT",
-      "snippet": "AI生成UIだとバレる“臭い”8パターン 同じ見た目になる3つの原因と消し方：Deep Insider Brief ― 技術の“今”にひと言コメント  ITmedia",
-      "topic": "other"
     },
     {
       "source": "Anthropic / Claude",
@@ -1629,15 +1620,6 @@
       "pubDate": "Wed, 09 Dec 2026 19:14:53 GMT",
       "snippet": "",
       "topic": "other"
-    },
-    {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "OpenAI、ChatGPTに不動産仲介向けプラグイン 顧客専用サイトも自動生成 - BigGo ファイナンス",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5mSmN5UnVtbWxQTGduZE5HVktWUjhMQzJwYThodVhsV1RzUnU2WlVwem85QnNEeDBXa2xIN1RZT29lVEFRR3ZJYVpfVVl3OGpDRURrOVh3TENJWEdnQ0ljenhJS1o0NlA1T3cxU2NHX2hEM2tv?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 18:16:00 GMT",
-      "snippet": "OpenAI、ChatGPTに不動産仲介向けプラグイン 顧客専用サイトも自動生成  BigGo ファイナンス",
-      "topic": "gpt"
     },
     {
       "source": "Anthropic / Claude",
@@ -1685,24 +1667,6 @@
       "topic": "claude"
     },
     {
-      "source": "Anthropic / Claude",
-      "category": "news",
-      "title": "Anthropic、Claude EnterpriseにMicrosoft Purviewのラベルによるブロック機能を追加 - Unite.AI",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWVVGZl9GeW80a2E4dXFHbkJJMUNTdzZWdURNYUJKQ3dtc0tfOHZvQVJzSU1kWXUyM0RHcC1XYVRyWFFhVlhiblo4MU41WTY1cFgzaDJhWVZWa2FYNVVnT3l6YTN4Q2JjdVZBdHkxbVo3d3VJd1lCbm9aX3RjclYzaGxzaHhrQndVWHBIN2Jubmp6QXhpUVlFMg?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 17:33:04 GMT",
-      "snippet": "Anthropic、Claude EnterpriseにMicrosoft Purviewのラベルによるブロック機能を追加  Unite.AI",
-      "topic": "claude"
-    },
-    {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "法人向けChatGPTで高度な推論モデルの利用伸びる 1人あたりの週間リクエストが約7カ月で3.5倍 OpenAI調査 - Ledge.ai",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40WDdRV0dSeTNfc0laWlR3RGsyN09Qd3ozZWRIV0xFZEkyY29OZEkxdWowWmpCem1tLUluQkMxOGNZTmxjQzZNYzFONDA4dW5mMVQ4ZXo1OERWeW5JTEN1SURnQTUxZjY3TTR6TW5CX1Q?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 17:04:50 GMT",
-      "snippet": "法人向けChatGPTで高度な推論モデルの利用伸びる 1人あたりの週間リクエストが約7カ月で3.5倍 OpenAI調査  Ledge.ai",
-      "topic": "gpt"
-    },
-    {
       "source": "Hugging Face",
       "category": "official",
       "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
@@ -1718,15 +1682,6 @@
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMNEVpRmJsVUJqSjl2MlhyUEtyTVk0clhpUE1BamNEdmxuR21nOGJXY1p0ZkxXemVWMzFEQ3BZVXRjbHN5cUdiTWVNR1dCeVdaZ3pHN2p3TjJnbnFkU0R1a0I0bThpNUdRNmxfY0dHc0QwUXNJ?oc=5",
       "pubDate": "Wed, 09 Dec 2026 16:55:00 GMT",
       "snippet": "OpenAIのブロックマン氏、アルトマン氏の後継候補として浮上―IPOは2027年視野に  BigGo ファイナンス",
-      "topic": "gpt"
-    },
-    {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "マツダとOpenAI、AIエージェント「Astra」でクラッシュカンとエアロパネルを検証、抗力9.3%削減を確認 - BigGo ファイナンス",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1kdUtlcnpVUm5rLWpmdmt4WVRaZWlISzV5MmNuM21BaDBsdnFDMk5uSWtmUkhlVnpfekFmWWpHd3hsR2NkOXVQX2VrXzhzbmdDcW8zVjM0LUVfRUpHeVRxVy0tZWhrWTNlVlBxVzJQbEwwZkN5?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 16:55:00 GMT",
-      "snippet": "マツダとOpenAI、AIエージェント「Astra」でクラッシュカンとエアロパネルを検証、抗力9.3%削減を確認  BigGo ファイナンス",
       "topic": "gpt"
     },
     {
@@ -1748,7 +1703,7 @@
       "topic": "gemini"
     },
     {
-      "source": "ChatGPT / OpenAI 関連",
+      "source": "Gemini / Google AI 関連",
       "category": "news",
       "title": "グーグル、企業向けAIエージェントを全面開放 来週OpenAIモデルも接続 - BigGo ファイナンス",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMNHh1YXhmRFVjTmFaaXNDTmNCQzhvVmYyTm5ORGNIcHB6ZGxTcnRMWDNldDB1OW9ZY2VBZ0ZxR2tfcUU0YWV4S1lxdmppY2FkUTlmc3RxcWV4VDQtUzhDS1NzWUs3VTFDRmxoS1R5eWlrcEtr?oc=5",
@@ -1802,51 +1757,6 @@
       "topic": "gemini"
     },
     {
-      "source": "Anthropic / Claude",
-      "category": "news",
-      "title": "AnthropicのシステムClaudeが、NASAのTESS望遠鏡のデータから準惑星候補を特定した - Informat.ro",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUG91ZjJkREJTY0F5eWtsai1OV1RiZFc4ekxycV9LcnNZUmxGZWtTUVl0a3htVktEcEFpZWJsdG84Vzhfd0RyVGlTMm1rRG9xbk5YaUIwekx4RGRDSDBrTmZfWFh4d2syYmc2d1BvbndUQ0RhVkxhTExlbm82Wi14SnVFRmtITHRGdi1QSW1xcFNRcUNKeEF0QTdWTW5Ibm9PbnlfakV6aw?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 14:51:17 GMT",
-      "snippet": "AnthropicのシステムClaudeが、NASAのTESS望遠鏡のデータから準惑星候補を特定した  Informat.ro",
-      "topic": "claude"
-    },
-    {
-      "source": "Gemini / Google AI 関連",
-      "category": "news",
-      "title": "Google、OpenAIのモデルプレビューに先駆けGeminiエージェントを世界展開 - Unite.AI",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTEJFMlB3M18zbGRsUU9KNE5HcERyTXdsRElnQWpuLXBxUVJYSm1YMWg0Ykk5VFFoSVJBUE93X2ZNYVM5b0NuZ0pSRHlMOTdyR0JGYmtURHdfNjl6QzZDTWlCaG5QenRPeTJvcE9UREduMkhqdFZNN2F2NkZjZWNVLTB0bUxSMy1DMzRaZmhRcDZKb2pMSkE?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 14:49:05 GMT",
-      "snippet": "Google、OpenAIのモデルプレビューに先駆けGeminiエージェントを世界展開  Unite.AI",
-      "topic": "gpt"
-    },
-    {
-      "source": "Anthropic / Claude",
-      "category": "news",
-      "title": "AnthropicはClaudeにフィルターを導入し、AIを暗号解読手法の開発に使用することを禁止 - Informat.ro",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYnA4UnMyb01RRHg5enlyQU5RYnVfczJNZ2NRM2hNc1JSeFBOTnp1bmtZX1hod0dNVHp1eFkwbzQ2OW16NTI3cFJCREI2aGxJcTdtV1JNNWdrbHNQbDdHRHlkNE5LbmhrRmV6Ymt0b2pINlhVNW1NVkVOaHZPTjllczNaMzZGb19vR3Z1OWo2Z3B4dUxTT3U4QjdDdnlONHhLTmtDSGI3RTFjTWw0dlE?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 14:46:32 GMT",
-      "snippet": "AnthropicはClaudeにフィルターを導入し、AIを暗号解読手法の開発に使用することを禁止  Informat.ro",
-      "topic": "claude"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "生成ＡＩで医療機関の「領収書」偽造、病気休暇を不正取得した２０代職員を懲戒免職…福島・喜多方市 - 読売新聞",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tS1M2NHM4alZpNTBja29YZ0lIcDdwX0JLWk9BRXJiTVNIREJISVBHRndPZGZKMHV5dHBjd2dlSUtpSkpJbTU2X3ljYy01dzR4XzN1R0xpaGt2blh1THpGSmpxQWc5QQ?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 14:10:00 GMT",
-      "snippet": "生成ＡＩで医療機関の「領収書」偽造、病気休暇を不正取得した２０代職員を懲戒免職…福島・喜多方市  読売新聞",
-      "topic": "other"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "1年半後、職場のパソコン消える？ 「生成AI活用は道内一詳しい」米沢さんに聞く - 北海道新聞デジタル",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pWTJUN3dWMWIzMlFNT2lFaGlyQlp2ektTX0FQeXN4b0ZoSFpXLXkwNTBPNzAwVy1kNEFTUXduQ0ZuNUNsdk5LNE1vV3FVTjB1QklGcXNEMm5Ldw?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 12:41:35 GMT",
-      "snippet": "1年半後、職場のパソコン消える？ 「生成AI活用は道内一詳しい」米沢さんに聞く  北海道新聞デジタル",
-      "topic": "other"
-    },
-    {
       "source": "MIT News (AI)",
       "category": "official",
       "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
@@ -1854,24 +1764,6 @@
       "pubDate": "Wed, 09 Dec 2026 06:30:00 -0500",
       "snippet": "The quantum computing system will enable researchers to work with on-premises hardware to explore the full transformative potential of quant",
       "topic": "other"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "生成AIで書類偽造 病気休暇を不正取得の職員を免職 福島・喜多方 [福島県] - 朝日新聞",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1MUVZiNGU4YmVERXhoVXdveHp0SDZRNE45VVhhbTU0bGdPNWhRbTFlSmduYUZ0ZEFkZlJqMFV0UDdhcHJRSXp6TjMtRUs3U0t4WTJsbkl1ODVYaXFhcEdLTV9DYldTVjQ?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 11:03:37 GMT",
-      "snippet": "生成AIで書類偽造 病気休暇を不正取得の職員を免職 福島・喜多方 [福島県]  朝日新聞",
-      "topic": "other"
-    },
-    {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "ChatGPT、日本での利用者数は前年比80%増　dots利用は世界2位 - ｄメニューニュース",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBEX2UwWXlNdUd4U3c3SXIwWGNzUlFIWDc0VnBxUVFhaXp1cEVfNzkxWUZSLXBpemUzUmV2cGJYdldmMzQwMEZkM0thdVlDQ29McXFrZHJ2WXJ0elZ3M1UyS2trVmRpSFpIQmhHNDZvNTFVaWRFNWw0YnVaVzloZ9IBgwFBVV95cUxPUER5TmZoWWF5NFpsUkJBNVNuVDFENlFaSlFDbEdhYTFDRUNYRVhoSGJlVGFncUFCRFJUaGR4MThXOWxsWk0xcjViLTBYdmtQRWl5SDAyQTRfNEY0cjM2azdIRWFlcVA1cFFRdm9Ed3FRRDRaSjd6WXJzNlZsd3U5RkRYdw?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 11:00:00 GMT",
-      "snippet": "ChatGPT、日本での利用者数は前年比80%増　dots利用は世界2位  ｄメニューニュース",
-      "topic": "gpt"
     },
     {
       "source": "ChatGPT / OpenAI 関連",
@@ -1883,21 +1775,21 @@
       "topic": "gpt"
     },
     {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "LINEヤフー、生成AIの「答えを疑う」教材を無償公開 小5から高校生まで対象 - BigGo ファイナンス",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1hemVuemxmYXIwLTc2NXkzd2c4a3g5YU41X3BxOGpUUGY3c1JaYjVHTTFXcUxFajlEZUhRZEZobU9aQXRSZ1VObDV1ZzdSckRNdnd6UDB5dFYyQjNHbDVsNGoxWFZINXZxcVVaNkd6eFcyc1Vv?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 10:55:00 GMT",
-      "snippet": "LINEヤフー、生成AIの「答えを疑う」教材を無償公開 小5から高校生まで対象  BigGo ファイナンス",
-      "topic": "other"
-    },
-    {
       "source": "Anthropic / Claude",
       "category": "news",
       "title": "AI「Claude」で数学の難問「ABC予想」など複数の重要な予想を証明したとAnthropicの研究者が発表 - GIGAZINE",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfWmRrcmVMOHhMZXFhSVhrTDBad285ZzdUNEVWbnBGNkN2WjdYeHlIZGxrSXo0SkJpeFI0azRGWGFMUzZKOGVOYVh5anVoUkJ0SDh0ak9DWFhZSnNnYl9wZ251azVRS0JmNlE?oc=5",
       "pubDate": "Wed, 09 Dec 2026 10:52:00 GMT",
       "snippet": "AI「Claude」で数学の難問「ABC予想」など複数の重要な予想を証明したとAnthropicの研究者が発表  GIGAZINE",
+      "topic": "claude"
+    },
+    {
+      "source": "Anthropic / Claude",
+      "category": "news",
+      "title": "AnthropicとOpenAIが見つけた弱点、楕円曲線暗号に関係か 米NSAは耐量子暗号への移行を勧告 - Ledge.ai",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xeVVHbHk5QWdMQmJNZ0ZzNTU5d3FtZFhnM2NJclNfWkdhQkRmWFktQzUyOTBmUTNMekxsbWVRUmE5OGcxOGpQV0JLNU1hbU5SWmdjN0JDUzM0WElpMHZwU2gyYzdMbkkyMWc5UEx2ZTdZUQ?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 10:39:57 GMT",
+      "snippet": "AnthropicとOpenAIが見つけた弱点、楕円曲線暗号に関係か 米NSAは耐量子暗号への移行を勧告  Ledge.ai",
       "topic": "claude"
     },
     {
@@ -1928,15 +1820,6 @@
       "topic": "gemini"
     },
     {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "生成AIでSEO記事の依頼は「ほとんど無くなった」…月収100万円を経験したWebライターが語る“ただ書くだけ”では生き残れない理由（みんかぶマガジン） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95clA4UGhpSUU2OU1tb3hsR2trWEcwa21GUDM2bnRfRXNlYXF0Tk9hd3Z0TVhHVFdBMlVzZ1hUd01XcXU3cXFSOGJWcjUxZ2ZQSGNBd20xWjNndUtBb1hmdlRqUkxBVDY2MnFpeG9kZ09xak5abEJkbTM3dkQ4Umc?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 10:10:08 GMT",
-      "snippet": "生成AIでSEO記事の依頼は「ほとんど無くなった」…月収100万円を経験したWebライターが語る“ただ書くだけ”では生き残れない理由（みんかぶマガジン）  Yahoo!ニュース",
-      "topic": "other"
-    },
-    {
       "source": "MIT News (AI)",
       "category": "official",
       "title": "A better way to identify unknown molecules",
@@ -1944,42 +1827,6 @@
       "pubDate": "Wed, 09 Dec 2026 05:00:00 -0500",
       "snippet": "The “ICEBERG” deep-learning model could accelerate drug discovery, improve disease diagnoses, or enhance pollution monitoring.",
       "topic": "other"
-    },
-    {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "日本での「ChatGPT」は利用者80％以上増、音声会話は5倍以上――OpenAIが2026年特設サイト - ケータイ Watch",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vMDBRS3NZM0Vtb2Y2YjNieXdXOVlrZzh3U21hdFQ5MVBHUzBRdWVfcWtQdGdxQmhEc1BVdEtXa2hHUVlMNUg2bTEzZFItUW5vOHVwdGdGdmlWRW1Gc1pLcW1FOWRuS1k?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 09:52:45 GMT",
-      "snippet": "日本での「ChatGPT」は利用者80％以上増、音声会話は5倍以上――OpenAIが2026年特設サイト  ケータイ Watch",
-      "topic": "gpt"
-    },
-    {
-      "source": "Anthropic / Claude",
-      "category": "news",
-      "title": "Anthropicが人型ロボットを自社開発か、年俸40万ドルの求人票が露呈後に緊急削除 - BigGo ファイナンス",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aMFBNWEE0UWw5amZ4ck9IencyOWJYZTI0bHJ4OE80MnVBb0VzaFZWSjFzNWZZTk9fSWI1VzdpcW1EYVVCM1VTX1k3RWxoYXE5TTdVdzZpam1TXzJiR2VfWmdHcTFsenNSaWVHMGVDN1RpVF9t?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 09:35:00 GMT",
-      "snippet": "Anthropicが人型ロボットを自社開発か、年俸40万ドルの求人票が露呈後に緊急削除  BigGo ファイナンス",
-      "topic": "claude"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "生成ＡＩで医療機関の領収書偽造 喜多方市の20代職員を懲戒免職処分 病気休暇を不正取得 福島（福島テレビ） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ENHJMYTlWNGp4enhRVklKS3N1NjN1YjN3NHhYNHl1ZS1xVG0zQUlmRHNkNU94bGxZblYxMk9LUl9UU0JCZF9GaEMtclFtNWRFQVJmTXRwRDdLdzJQVkduMGJnV1pzS2NYOV8xNXB3Q0FhSlRfTVNOR0pRcHNHbEU?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 09:33:01 GMT",
-      "snippet": "生成ＡＩで医療機関の領収書偽造 喜多方市の20代職員を懲戒免職処分 病気休暇を不正取得 福島（福島テレビ）  Yahoo!ニュース",
-      "topic": "other"
-    },
-    {
-      "source": "Anthropic / Claude",
-      "category": "news",
-      "title": "Claudeが望遠鏡の公開データから準惑星候補を発見 - Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVEhGdHBiXzRkMC1PNWxjWXp3aFJyWF9paVlVM3p5WXFyTGxvY08zbW9kMVg2Vkc2VUJEUC1ZdlNJZWdQeDRvdmpLYkdZbTRJVVE4S21uSm5tV3owSDhLUm1mWkRpOER0blJxaWhKV21tWnM5bXZJcEw5c3ZaTV9nVFl1dnQ?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 09:07:35 GMT",
-      "snippet": "Claudeが望遠鏡の公開データから準惑星候補を発見  Pasquale Pillitteri",
-      "topic": "claude"
     },
     {
       "source": "OpenAI",
@@ -2000,24 +1847,6 @@
       "topic": "gpt"
     },
     {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "東大、生成AI教育のリーダー育成プログラム…第3期募集 - リセマム",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95cUttTXN1M241OUFuOEdtcFBITHlPWXJMWWEyYkZ2MUtWY2licjNoMkg0NW1wb0phWkI3Q0tWQXBDZmtRdENWYmtmSVNLR0lFazZEZ01zLWlIckZsRnBwQnotMGpYUQ?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 08:45:03 GMT",
-      "snippet": "東大、生成AI教育のリーダー育成プログラム…第3期募集  リセマム",
-      "topic": "other"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "東大、生成AI教育のリーダー育成プログラム…第3期募集 1枚目の写真・画像 - リセマム",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DNF80TV9NVnBPLUR4U3B1RXVvYkdFNmRaRXpQTzFNekFiWEdDa2tKd2p6U1V6Q0ZMVnFyVG5OSmZ0eXpKalZsM2dRVElVS0p3U2R4OG90R3AzUVM0ZXRiYy1wYlFmZVhBMkpBN1k3Y0lsMEU?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 08:45:03 GMT",
-      "snippet": "東大、生成AI教育のリーダー育成プログラム…第3期募集 1枚目の写真・画像  リセマム",
-      "topic": "other"
-    },
-    {
       "source": "Anthropic / Claude",
       "category": "news",
       "title": "Claudeで暗号解読手法開発 禁止 - Yahoo!ニュース",
@@ -2032,44 +1861,17 @@
       "title": "OpenAI、AIエージェント「dots」にメールアドレス メールで作業依頼 - Impress Watch",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1mU1VQRFUtZkd3YmJONU1UcHdXZ0paY1BnNFhqbmlqMTdZQVN2MjlRVXlwNDBVai1DQjE2LUlTeVA1RDlQbGZlT0lkYU05cFdlN0k2VTg0V3hESGVoNXBxXzFWOG8?oc=5",
       "pubDate": "Wed, 09 Dec 2026 08:31:17 GMT",
-      "snippet": "OpenAI、AIエージェント「dots」にメールアドレス メールで作業依頼  Impress Watch\n「dots使えばPlusプランの元取れる」――OpenAIサム・アルトマンCEOが勧める活用法（1/2 ページ）  ITmedia\nChatGPTのAIエージェントDotに",
+      "snippet": "OpenAI、AIエージェント「dots」にメールアドレス メールで作業依頼  Impress Watch",
       "topic": "gpt"
     },
     {
-      "source": "生成AI 総合",
+      "source": "ChatGPT / OpenAI 関連",
       "category": "news",
-      "title": "生成AIなどで医療機関領収書を偽造…病気休暇のべ67日不正取得 喜多方市職員を懲戒免職処分 福島（TUFテレビユー福島） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMlU3U0RhUnVrRXFPT3FNSHN6LTN1aW9HX213ZmRHZ01KQUEwZDgzWHdtdWN4RDBsc1pKN3R4ZERmYkJQTVF4cGNrTUNyTGZocXZtRlg5dU1rOVRaZzhnQ012bEZQOGwxV2dwVXFBT1ZsSEVIbjZUS2YxRnU2NlFoLWVKS2hwRUxobjJwOTNn?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 08:03:16 GMT",
-      "snippet": "生成AIなどで医療機関領収書を偽造…病気休暇のべ67日不正取得 喜多方市職員を懲戒免職処分 福島（TUFテレビユー福島）  Yahoo!ニュース",
-      "topic": "other"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "生成AIなどで医療機関領収書を偽造…病気休暇のべ67日不正取得 喜多方市職員を懲戒免職処分 福島 - TBS NEWS DIG",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1LMnFJMkdWeWZBbXh6Qmd5WS1JVThYNXdIR0daVlU3aFAtSXBMcHhlcl9aWVV1RmpNQmlpX1VOdTRkZmhmOUlaNWF0a3kwbHpLOXdPc0o0dw?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 07:58:00 GMT",
-      "snippet": "生成AIなどで医療機関領収書を偽造…病気休暇のべ67日不正取得 喜多方市職員を懲戒免職処分 福島  TBS NEWS DIG",
-      "topic": "other"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "生成AIを使った映像制作と著作権問題について徹底議論！現代版トキワ荘起業家育成プログラム「第9回アニメーター・漫画家起業セミナー」にDLE代表 小野亮が再度登壇決定！ - DLE Dream Link Entertainment",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBEZXFZOUYwN0lyWFhTU3dscHk3VnB0WEs1eFNLbTJON1lJbHE0TU9KNFhNTE5OV0pJX3dRaGc3dkphOXF4U1RwQV9lNjNjNkNyVjV0dg?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 07:08:35 GMT",
-      "snippet": "生成AIを使った映像制作と著作権問題について徹底議論！現代版トキワ荘起業家育成プログラム「第9回アニメーター・漫画家起業セミナー」にDLE代表 小野亮が再度登壇決定！  DLE Dream Link Entertainment",
-      "topic": "other"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "「パラドゲー」で知られるParadox、ゲーム開発での生成AI利用を説明―『クルセイダーキングスIII』DLCへの批判受け品質管理の強化とSteamでの利用開示拡大へ（Game Spark） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uOHluVDZqWkpxRG9DaFUtMTc5SGVxZ21yZHV1YVl1Tng3eVp6MG5Ea1VzQ1l2N2R2SzYtMTdRWF91eXdIRG5lT3RnY25CTDN5UWhNUGgxdjdWWmpoeTh3UV90R0IyS2E2OGdrNVI2MEJxRlI2TVBaMm9qVmVSU1E?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 06:40:03 GMT",
-      "snippet": "「パラドゲー」で知られるParadox、ゲーム開発での生成AI利用を説明―『クルセイダーキングスIII』DLCへの批判受け品質管理の強化とSteamでの利用開示拡大へ（Game Spark）  Yahoo!ニュース",
-      "topic": "other"
+      "title": "AI は水と電気をどれくらい使うのか？ - OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0ZWJ1M29ETHBYM2lOcWNyaUliaVM3a2hReEluaDFoNjFHWjZBdVNWR1hWR1NQazY4eDUwMUNfRE9Iajg1S3NQYWxTYlJLVV9sZm8yTDhVenhXZFJhX0tJRzk2by1GOXJBNVk4NUZQYkg2SVhtcERyNnpDQjVGRkE?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "snippet": "AI は水と電気をどれくらい使うのか？  OpenAI",
+      "topic": "gpt"
     },
     {
       "source": "ChatGPT / OpenAI 関連",
@@ -2099,6 +1901,15 @@
       "topic": "gemini"
     },
     {
+      "source": "ChatGPT / OpenAI 関連",
+      "category": "news",
+      "title": "CCに入れるだけで作業依頼！ChatGPT「dotmail」登場 - PC Watch",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE51OWhxTWk3NUFoNERHSWFGbnZpV0V1cE5SUlpvR3lTdWVRcE9Zcl9xVS1lQjJxQklsVmxpeklOQmRCc3NPcDVhTXdEUzJnSzQxb21IUG5pUHVtaUlWX0JMNmZjZw?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 06:22:16 GMT",
+      "snippet": "CCに入れるだけで作業依頼！ChatGPT「dotmail」登場  PC Watch",
+      "topic": "gpt"
+    },
+    {
       "source": "Anthropic / Claude",
       "category": "news",
       "title": "Anthropic、新たなサイバーセキュリティ対策としてClaudeの暗号解読利用を禁止 - NEXTMONEY",
@@ -2106,15 +1917,6 @@
       "pubDate": "Wed, 09 Dec 2026 06:02:33 GMT",
       "snippet": "Anthropic、新たなサイバーセキュリティ対策としてClaudeの暗号解読利用を禁止  NEXTMONEY",
       "topic": "claude"
-    },
-    {
-      "source": "Gemini / Google AI 関連",
-      "category": "news",
-      "title": "Geminiが総合首位 グーグル・コリア「2026年検索トレンド」 - 디지털투데이",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdFAwcWgyMUZaYVRUNHk3c2hLVVJVcTA3dldTLWNROTZlMkhoLXdTbHFycnB0NVl3bFdCY0x0OVA4M2VTNlZ3MFFJVG9XR0VXSmVZWTZZVFUtcm02X29RZlhMTEhQblVJT3VnQ1hNa1NBb281TV9pdFNmWkFRb2VGQU1kQXZXbHUtS2tZTXo1QWd5NnVYTHpBajdJUjVoOTJnNDJTSndGZDRoVm0yWWI3TUlrMkZKdw?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 05:33:28 GMT",
-      "snippet": "Geminiが総合首位 グーグル・コリア「2026年検索トレンド」  디지털투데이",
-      "topic": "gemini"
     },
     {
       "source": "Gemini / Google AI 関連",
@@ -2189,15 +1991,6 @@
       "topic": "gemini"
     },
     {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "グーグル、画像生成AI「Nano Banana 3」発表 物体を選んで部分編集、背景透過に対応 - ビジネス+IT",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WLVBSazFZb1JjMXNmbk1LWE1QckllWkhaUUxEa2ZScG1OS3JnUF85YUhTOC1FNjZySUJLeE4tb0dQOWtxTnNyeG9MaXktbTNqQjk4?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 03:44:00 GMT",
-      "snippet": "グーグル、画像生成AI「Nano Banana 3」発表 物体を選んで部分編集、背景透過に対応  ビジネス+IT",
-      "topic": "other"
-    },
-    {
       "source": "Anthropic / Claude",
       "category": "news",
       "title": "Anthropic、Claudeによる暗号攻撃研究を制限 - remio",
@@ -2205,24 +1998,6 @@
       "pubDate": "Wed, 09 Dec 2026 03:32:38 GMT",
       "snippet": "Anthropic、Claudeによる暗号攻撃研究を制限  remio",
       "topic": "claude"
-    },
-    {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "Perplexity の AI 検索開発と安全性を支える Codex と Daybreak - OpenAI",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcm5LZGNmeU5oUVd0Y3ZsMDN2SEpoTy1GU3hDUmJaZzBCSmJMVWFESDMwMVpKd1JTbl81bUVZNzN2bzRjVVlITlR2cEx4MGp0LXZ3UFd2eUw5elRVOWFKcEJnMHNiR3ZCUFgyOVB3VThoRG95MFl4ejFzMTR2YVZVUnVDbE9wWE9vZkprZFU4eG8?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 03:29:33 GMT",
-      "snippet": "Perplexity の AI 検索開発と安全性を支える Codex と Daybreak  OpenAI",
-      "topic": "gpt"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "Googleの画像生成AI「Nano Banana 3」が登場したので使ってみた、編集機能が大幅強化され日本語も描画可能 - GIGAZINE",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9XY3dfRVRKYlJFaUNzVm9pM3BBUGVfeFhqelNuLTYyTmNlRzFCZnZXSExjeHlCd01SZU9iUVhzbUtYemtKMUluZ2pfV1Fxa1kxdFppcmp6NUlBZHFPWnc?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 03:10:00 GMT",
-      "snippet": "Googleの画像生成AI「Nano Banana 3」が登場したので使ってみた、編集機能が大幅強化され日本語も描画可能  GIGAZINE",
-      "topic": "other"
     },
     {
       "source": "Anthropic / Claude",
@@ -2234,13 +2009,13 @@
       "topic": "claude"
     },
     {
-      "source": "生成AI 総合",
+      "source": "Gemini / Google AI 関連",
       "category": "news",
       "title": "Google 画像生成AIの新モデル発表 - Yahoo!ニュース",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpZTZJWDM3c0hVczRSeGsxRGhuUlpwd0xzVnVreW5jdXhDZGM3LXFIQ3RDRHJHeld2S19ybkhkX2NCUWlqcHptVGd6OWMyRHp0?oc=5",
       "pubDate": "Wed, 09 Dec 2026 02:52:18 GMT",
       "snippet": "Google 画像生成AIの新モデル発表  Yahoo!ニュース",
-      "topic": "other"
+      "topic": "gemini"
     },
     {
       "source": "ChatGPT / OpenAI 関連",
@@ -2261,15 +2036,6 @@
       "topic": "copilot"
     },
     {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "Googleの画像生成AI「Nano Banana 3」。背景透過やレイヤーなどに対応 - PC Watch",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZSTRzZ25vbW9JcVROT1RHc21fS1NNMkp1ZXB2cXYxOHVRNFNJcEZNbTg3NHRHc1RDRk9kbGxLcVRrazhBU011cFlsLVo4b1lGSHE4eEhWano0RmtiZEpXaHdfSQ?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 02:18:18 GMT",
-      "snippet": "Googleの画像生成AI「Nano Banana 3」。背景透過やレイヤーなどに対応  PC Watch",
-      "topic": "other"
-    },
-    {
       "source": "Anthropic / Claude",
       "category": "news",
       "title": "Anthropic（アンソロピック）がClaudeの規約を改定、耐量子暗号を含む暗号の解読手法の開発を禁止 - Iolite（アイオライト）",
@@ -2279,49 +2045,22 @@
       "topic": "claude"
     },
     {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "化粧品OEM・ODM企業で閉域環境の整備進む～生成AI活用と機密情報管理を両立 - 週刊粧業オンライン",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JVzRfaEp5TTFaR3hYWXZ1UTJwNXRlUlIwVV9wWGpMRnpWNGQ0bjZqX1dYbmNTWk1YakJHR3FFVHhEQ0Y2U280c1ZUbVI5RG9KTFQtOC1jU3cyQQ?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 02:02:33 GMT",
-      "snippet": "化粧品OEM・ODM企業で閉域環境の整備進む～生成AI活用と機密情報管理を両立  週刊粧業オンライン",
-      "topic": "other"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "生成AIの変革を、社会全体で前に進める - Nomura Research Institute (NRI)",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12WVNVUmVUWUFHUDIydDYyYjNkRllSb2tKNlF6MXdSSjJ2X1dfTjFqVDNlN2MwUXlWd0QweTlZaXhzb2xNdDJmMzY3SXB5bVk2RWZOekd3MGM1dktvOW53RlVrMHJJNl9KX3kzSmFjbw?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 02:00:00 GMT",
-      "snippet": "生成AIの変革を、社会全体で前に進める  Nomura Research Institute (NRI)",
-      "topic": "other"
-    },
-    {
-      "source": "生成AI 総合",
+      "source": "Gemini / Google AI 関連",
       "category": "news",
       "title": "グーグル、画像生成AI「Nano Banana 3」 ピンポイント編集やレイヤー対応 - Impress Watch",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE50NXJrVlBYS3ZROV85MHBNUW9Sd1EwOXloREFsS1lrZTBvMVlmM2t5MEU1U0VxbFlHdHI5R25QaUFXS0p4RnNUUTJxTkZvYW84VURlZ3BLMGZDVjl1TFBtSUJLSTA?oc=5",
       "pubDate": "Wed, 09 Dec 2026 01:53:41 GMT",
       "snippet": "グーグル、画像生成AI「Nano Banana 3」 ピンポイント編集やレイヤー対応  Impress Watch",
-      "topic": "other"
+      "topic": "gemini"
     },
     {
-      "source": "生成AI 総合",
+      "source": "ChatGPT / OpenAI 関連",
       "category": "news",
-      "title": "Googleの画像生成AI「Nano Banana 3」、業務用Workspaceにも展開 レイヤー編集に対応 - BOXIL（ボクシル）",
-      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9kZ2JacTRQY2hHcnZ2TDItVlBiR3U5QXpnZ1lOTnBZakd0TGo2QXFDeHZVVlBHQzlQaXh5MHNpMGxuUQ?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 01:32:57 GMT",
-      "snippet": "Googleの画像生成AI「Nano Banana 3」、業務用Workspaceにも展開 レイヤー編集に対応  BOXIL（ボクシル）",
-      "topic": "other"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "問題用紙から解答用紙を自動生成、AI採点テスタスが特許取得（こどもとIT） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xNUIxa3gxUm5maFpzQXhqQWVkVDg2N1V4UnJRSEkxV0JuYlJucHBna1lNT0FORGhaSVhXSnVIZ0x3ZjlHTTVhMWd6UWdjUkRKOUlfQ2RkX2gtNUR1eXA5VzNKRUNtSnZsUHFVT1NMRU5uZmtvUnBCTGc5QkZ1U0k?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 01:30:00 GMT",
-      "snippet": "問題用紙から解答用紙を自動生成、AI採点テスタスが特許取得（こどもとIT）  Yahoo!ニュース",
-      "topic": "other"
+      "title": "ChatGPTのAIエージェントDotに専用メールアドレスを持たせることができる「Dotmail」発表 - GIGAZINE",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kM2xOVDJNMXdsTlc3SkVHbDZsOWo1b010V3B4THlzTEhfb2FrNHVwdnNKSDJjb2V5b1BPUlM3Z3cxdkVzeXIzYlhPUkNKWVJjYjBBeDhZTEtObGdzU1hBeUtUVTVrbzRWR2c?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 01:40:00 GMT",
+      "snippet": "ChatGPTのAIエージェントDotに専用メールアドレスを持たせることができる「Dotmail」発表  GIGAZINE",
+      "topic": "gpt"
     },
     {
       "source": "Gemini / Google AI 関連",
@@ -2340,15 +2079,6 @@
       "pubDate": "Wed, 09 Dec 2026 01:10:00 GMT",
       "snippet": "Google、画像の中の物ごとに編集できる新モデル「Nano Banana 3」をGeminiで公開  BRIDGE（ブリッジ）",
       "topic": "gemini"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "生成AI普及で「ITフリーランス案件」の倍率が低下 なのに“むしろ需要が高まっているIT人材”とは？ - ITmedia",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NRUVBRmdJWjBkOFZpOGxDNkJWdU9SNjhBM2lFOC1XdUY1M3hBdExwQmpxc0VsSi1EaUE5Y3ByWk56TmxTeml6Q1o3dkFkb0QySFJqYjVNVmFLRlMzOEozSFFPSXZqQXdoZEF1ZkRCQTNpUQ?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 00:45:00 GMT",
-      "snippet": "生成AI普及で「ITフリーランス案件」の倍率が低下 なのに“むしろ需要が高まっているIT人材”とは？  ITmedia",
-      "topic": "other"
     },
     {
       "source": "Anthropic / Claude",
@@ -2396,15 +2126,6 @@
       "topic": "gemini"
     },
     {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "OpenAI、Dotsに専用メールアドレスを付与 ProとBusinessから先行提供 - BigGo ファイナンス",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HVXZ1bFl2YUJZX0taQzA4eGxEbGJ5Y0lYbGlydi1tTTFuZTlqMWhyX0RQMnNyOTBnRGJhTHVCSFc0cnoyRl9JVkJEcmQwamtjRVp1bEFQTmtFbF9Oa3N3WkFoMGl2YUUxVnFXUkhGM0pRMll4?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 00:25:00 GMT",
-      "snippet": "OpenAI、Dotsに専用メールアドレスを付与 ProとBusinessから先行提供  BigGo ファイナンス",
-      "topic": "gpt"
-    },
-    {
       "source": "Hugging Face",
       "category": "official",
       "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
@@ -2414,40 +2135,13 @@
       "topic": "other"
     },
     {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "NRI、生成AIでレガシーシステムをピュアJavaへ刷新する「アーキテクチャ刷新型リライト」 - クラウド Watch",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfOGgycGNTLUZiOXN3aEFfWU5qTURVUm1MNnBGVnA1Y0FCalVobkJYUkE0NV9sNVJ3OVhMOW1VcnlfVmJwcWMyOC02TXlvOGNJeHF2b28tSVNjQlhVR1o1OVdzSmZLeUU?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 00:00:00 GMT",
-      "snippet": "NRI、生成AIでレガシーシステムをピュアJavaへ刷新する「アーキテクチャ刷新型リライト」  クラウド Watch",
-      "topic": "other"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "Google、画像生成AI「Nano Banana 3」発表 無料ユーザーも利用可能 (ITmedia NEWS) - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNT0ZvNkoyNzFMOGtraHBXZVVVZXpLbFEyTG9laGFlal9jZWI3THI2aGJLWTVfOVFFQV9pQ1h0aWpRclFTWXRUel92WjByVy14V3Y3eEFFaEtMTWFYSmdJcVhIdzRLUVJmZHc1UnlrcWRVaWlPLTg4M19sdHBHTDVyN3FxNlBnYzN5bWlTU01n?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 23:45:42 GMT",
-      "snippet": "Google、画像生成AI「Nano Banana 3」発表 無料ユーザーも利用可能 (ITmedia NEWS)  Yahoo!ニュース",
-      "topic": "other"
-    },
-    {
-      "source": "生成AI 総合",
+      "source": "Gemini / Google AI 関連",
       "category": "news",
       "title": "Google、画像生成AI「Nano Banana 3」発表 無料ユーザーも利用可能 - ITmedia",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CMV9uMXZHbjdWa29OV1AzVkJ4czNmdEltelZ4ZHZ6cXI1TXhUcU1wMXVCWTZtSmhvbV94SElMZWxlRFZmaEc2S2xtWTJObzBXQVlVa0lVTmwwdUlIQk9iOVRsN0xDdmhyV0E?oc=5",
       "pubDate": "Tue, 08 Dec 2026 23:45:00 GMT",
       "snippet": "Google、画像生成AI「Nano Banana 3」発表 無料ユーザーも利用可能  ITmedia",
-      "topic": "other"
-    },
-    {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "OpenAI、ChatGPTの「dot」に専用メールアドレス付与 受信箱を渡さずに業務委任 - BigGo ファイナンス",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBIYXZLMGNxYTJwMUUtd3Z2c25tNU82MFZmVk9EalRXa0RJUGtMOTROWWliSjZYOGlHMktpNlJIeVZkVkROdFUxOTNnUDR5OHR6cWNLUVBXYnA5QWFJOHUxYjNGdHpXUkJoZDhkMVFaTDFHY3pX?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 22:55:00 GMT",
-      "snippet": "OpenAI、ChatGPTの「dot」に専用メールアドレス付与 受信箱を渡さずに業務委任  BigGo ファイナンス",
-      "topic": "gpt"
+      "topic": "gemini"
     },
     {
       "source": "Anthropic / Claude",
@@ -2468,15 +2162,6 @@
       "topic": "claude"
     },
     {
-      "source": "Gemini / Google AI 関連",
-      "category": "news",
-      "title": "一部だけ直して残りは変えない――Google新画像AI「Nano Banana 3」が解決した1年来の不満 - shiritomo",
-      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1uVHBJVUFic3p2MW51STdOSllXQ3VieGhyblhhS2hicEo0T2pBaFY1MmVBLTZEeVg2YkdvNVVtaWZRdw?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 22:19:41 GMT",
-      "snippet": "一部だけ直して残りは変えない――Google新画像AI「Nano Banana 3」が解決した1年来の不満  shiritomo",
-      "topic": "gemini"
-    },
-    {
       "source": "MIT News (AI)",
       "category": "official",
       "title": "MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows to discuss the future of physics",
@@ -2495,15 +2180,6 @@
       "topic": "claude"
     },
     {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "「気持ち悪い」「不自然」 炎上しない生成AI画像を作るには - 毎日新聞",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PMnR1WjhmRmlGVnRwa2Fkbk00ZGpTbmdnblRBanluOTBxUDhVZVdjRkNJNUYtMzIwaW1leGcxNmdpRE1Ib0c4VjlrM05CVHNVdm5pckdRNTZncEdmdk1hVnZ1MF9FQ2Zv?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 21:00:00 GMT",
-      "snippet": "「気持ち悪い」「不自然」 炎上しない生成AI画像を作るには  毎日新聞",
-      "topic": "other"
-    },
-    {
       "source": "Anthropic / Claude",
       "category": "news",
       "title": "Anthropic、暗号を破る新手法の開発にClaude禁止 認証済みの研究者も対象 - innovaTopia",
@@ -2511,24 +2187,6 @@
       "pubDate": "Tue, 08 Dec 2026 20:50:41 GMT",
       "snippet": "Anthropic、暗号を破る新手法の開発にClaude禁止 認証済みの研究者も対象  innovaTopia",
       "topic": "claude"
-    },
-    {
-      "source": "Gemini / Google AI 関連",
-      "category": "news",
-      "title": "Google、「Nano Banana 3」を発表 ～画像をレイヤーへ分割、被写体ごとに編集できる最新鋭画像モデル - 窓の杜",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OTG9LTWZ5SmFjNUV1RGtkSWw5ck4tYlJFWWpiWTdsUmdwMjFXd2M5ODN1ZmZJS0ZwZDBxN3RnV1lXamFRcnNKTmdvdVZLSHNuZDJMOWdBb3dQelhCT043RnZrV2tuZmct?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 20:45:58 GMT",
-      "snippet": "Google、「Nano Banana 3」を発表 ～画像をレイヤーへ分割、被写体ごとに編集できる最新鋭画像モデル  窓の杜",
-      "topic": "gemini"
-    },
-    {
-      "source": "Hugging Face",
-      "category": "official",
-      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-      "link": "https://huggingface.co/blog/allenai/specter3",
-      "pubDate": "Tue, 08 Dec 2026 20:06:21 GMT",
-      "snippet": "",
-      "topic": "other"
     },
     {
       "source": "Anthropic / Claude",
@@ -2603,33 +2261,6 @@
       "topic": "claude"
     },
     {
-      "source": "Gemini / Google AI 関連",
-      "category": "news",
-      "title": "AI モード「Gemini」連携展開 - Jetstream",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcGt6aFFnNXQyUzlMdlFDOTJ0ZmhpSzZ2cENmUHVzS0NST3NiVV9zRVF2X2EzZmxjQVl6TW9SdzdESXIzS0didUkwejRDVUxrZldnOWdSX3RBTmU3Y3FaeURYbTN6Vko1Z21ScTJxSDl1SktvOWdQOXZmUTcyT1NtdWVR?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 14:36:49 GMT",
-      "snippet": "AI モード「Gemini」連携展開  Jetstream",
-      "topic": "gemini"
-    },
-    {
-      "source": "Google DeepMind",
-      "category": "official",
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-      "pubDate": "Tue, 08 Dec 2026 14:20:38 +0000",
-      "snippet": "",
-      "topic": "gemini"
-    },
-    {
-      "source": "Gemini / Google AI 関連",
-      "category": "news",
-      "title": "Google検索のAIモードにGemini 4 Neon追加、既定は変わらず――選べるのはPro/Ultraだけ - shiritomo",
-      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFA3ZWNmOWpNekdKdzczdkRCMWx3QmpTaEQzTlB5R0hYb1RaX2xSN0xaeWMtbHlmZXdrdlFZNDdYLUpmZw?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 14:19:40 GMT",
-      "snippet": "Google検索のAIモードにGemini 4 Neon追加、既定は変わらず――選べるのはPro/Ultraだけ  shiritomo",
-      "topic": "gemini"
-    },
-    {
       "source": "Anthropic / Claude",
       "category": "news",
       "title": "Anthropic、Claude向けQuickBooks記帳プラグインを提供開始 - Unite.AI",
@@ -2648,15 +2279,6 @@
       "topic": "claude"
     },
     {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "生成AIが使用されている可能性がある―『マーベル・アイアンマン』ストアに記載で海外ゲーマー困惑（Game Spark） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zVHVKVjJKU1hZN1BnX3VIU1RicWlCQVFjdHZncXFCUE9DZG03VkRTQ0lMX2c1ZVJuNzB4ZEFvZUs1R3pTN2duYjRuTENlbFNpMkhKTWg5VWljbU04U3RIanF2SnZjM1lhb0RXOG01bkNvRVdycW5ZeHpnZ2ZJc00?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 13:15:02 GMT",
-      "snippet": "生成AIが使用されている可能性がある―『マーベル・アイアンマン』ストアに記載で海外ゲーマー困惑（Game Spark）  Yahoo!ニュース",
-      "topic": "other"
-    },
-    {
       "source": "ChatGPT / OpenAI 関連",
       "category": "news",
       "title": "OpenAIのAIが「滑らかな4次元ポアンカレ予想」の反例を提示、形式証明は検査通過（ビジネス＋IT） - Yahoo!ニュース",
@@ -2666,33 +2288,6 @@
       "topic": "gpt"
     },
     {
-      "source": "Gemini / Google AI 関連",
-      "category": "news",
-      "title": "「子どもに勝手にAIを使わせるな」、保護者がGoogleを集団提訴 - Gizmodo",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5GVDE0N3lVZDR4T1VHMlNSZnA4VlpfVFNjZUswNmdaTVBRbnFod1ZmMjJUbHZEbmk3SG1GaGplUjVvaXBOalYyZ0s1aDJyTDJhaC16Y2doNjNXcGRvcndQQ0RwdG1Hck13aVE0Q0hyT0c3Y0J3TlJEci1GVU9jdw?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 10:00:00 GMT",
-      "snippet": "「子どもに勝手にAIを使わせるな」、保護者がGoogleを集団提訴  Gizmodo",
-      "topic": "gemini"
-    },
-    {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "AnthropicとOpenAI、未公開モデルの試験で暗号の弱点を発見し米政府に報告 - BRIDGE（ブリッジ）",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PUmNVa1VoaWk3UFd0NUlXeTVXTzNEQi1zY29LeDZ0UWJoTXhrWnpyTjIybC1LbUF1R0Q5b2NUb29kTGRVb3FBaHg4SzhFYTY0QTEyejdGaTRhVVpIWlk1WEpHc01Jai14WUM2Nml4TG04WEtPVGhmNW81WVJkV0U?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 09:38:41 GMT",
-      "snippet": "AnthropicとOpenAI、未公開モデルの試験で暗号の弱点を発見し米政府に報告  BRIDGE（ブリッジ）",
-      "topic": "claude"
-    },
-    {
-      "source": "Anthropic / Claude",
-      "category": "news",
-      "title": "ABC予想の証明をClaudeで得たと発表、検証はまだ - Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xLUR0NndjT0hUa2hJQkhwaGExTnctaGNxMmtjS25TS2dtcG9GYUFEYWFrZmxuR2pXY3NZN2dMd0pxNFBfVlpqNTkwWFRVY3BMU0hSbUhFMUFuOWVIVENQMzB5OFktcDJxcjRpc0loTkI0d1YyZ3c?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 09:33:35 GMT",
-      "snippet": "ABC予想の証明をClaudeで得たと発表、検証はまだ  Pasquale Pillitteri",
-      "topic": "claude"
-    },
-    {
       "source": "Anthropic / Claude",
       "category": "news",
       "title": "Claude Codeがユーザーのトークンを勝手に消費してAnthropicへのバグ報告を作成しているとの指摘 - GIGAZINE",
@@ -2700,15 +2295,6 @@
       "pubDate": "Tue, 08 Dec 2026 08:55:00 GMT",
       "snippet": "Claude Codeがユーザーのトークンを勝手に消費してAnthropicへのバグ報告を作成しているとの指摘  GIGAZINE",
       "topic": "claude"
-    },
-    {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "OpenAI、自然言語でデモ動画を作成できるCodexプラグイン「Capture」 - PC Watch",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9obHVka0FpTTlXS0phWGdFdl9KUzlBbTNTTGlFN1czZURJMDZsOXlZajI1UXVaUW1GTjc0Q1BiOFZoQ2p1M2tOX3FfYmhvenBReXZoYkF4NERYWFhSMGxKWTBObw?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 08:34:36 GMT",
-      "snippet": "OpenAI、自然言語でデモ動画を作成できるCodexプラグイン「Capture」  PC Watch",
-      "topic": "gpt"
     },
     {
       "source": "Copilot / Microsoft AI 関連",
@@ -2765,40 +2351,13 @@
       "topic": "gemini"
     },
     {
-      "source": "Gemini / Google AI 関連",
-      "category": "news",
-      "title": "Google、「Gemini 4 Hydrogen」と「Neon」の使いこなし方を公開 - 株式会社インプレス",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5CcmdEYVd6WEs4aGExVG9XUEEtMXRrQm9uVnRybi0yTDltQVhMVGxVQXF2cmZrQlFra21TcGJGUG5OblpJRFRIaEU0akxPVkVyYS1nTHVJUFRaMG9vVndRcER5Yw?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 06:26:39 GMT",
-      "snippet": "Google、「Gemini 4 Hydrogen」と「Neon」の使いこなし方を公開  株式会社インプレス",
-      "topic": "gemini"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "歌詞は人間、作曲はAI。それでもYouTubeでは「すべて生成AI」になるのか（アスキー） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51c2tESnBQcF92ZG04OW96dW5IU202ZVh1TWIwSS1VVGh5S2ZIN1NsTUF1MXBpd2NuWDB4emZWSHdhS19sbm9ER3pNWTY4MS1UVTExX19DTjBtSDZBb0lDQWhCd1daU2U2eVZYYms0OGFzZmtHc2xZZDZMSzVrc2M?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 06:00:00 GMT",
-      "snippet": "歌詞は人間、作曲はAI。それでもYouTubeでは「すべて生成AI」になるのか（アスキー）  Yahoo!ニュース",
-      "topic": "other"
-    },
-    {
       "source": "ChatGPT / OpenAI 関連",
       "category": "news",
-      "title": "ChatGPTからサイドバーが消えた？--開いたままにする方法 - CNET Japan",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JS1lIaEFqS1Y1Z0lWZ0ZaN3J4dVViWFo4b0FoMXAzb1hmRUxld0pMTUtzVVp6ZUY1STlWSzNaTU9QVnpvYzBkM2Nmdm9SWUpvY3c?oc=5",
+      "title": "ChatGPTからサイドバーが消えた？--開いたままにする方法 - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xUWc5aURPaE9zeEhRcFdBcUpPM2lSLV9Yb3c0ZjgtMk8wU3pHekttVVN3XzJZYkZZNUJPbzRUOWVaWjFmc0U4RUZPSjlPMnZkdlZzSXZOUkFYSFRrMDU0eVRBR1I3N2M5Z0FJLXFfSWRtdTNjRl9oUjA0Q092UXc?oc=5",
       "pubDate": "Tue, 08 Dec 2026 05:20:00 GMT",
-      "snippet": "ChatGPTからサイドバーが消えた？--開いたままにする方法  CNET Japan",
+      "snippet": "ChatGPTからサイドバーが消えた？--開いたままにする方法  Yahoo!ニュース",
       "topic": "gpt"
-    },
-    {
-      "source": "Gemini / Google AI 関連",
-      "category": "news",
-      "title": "JR九州、Google Workspace with Geminiを導入し業務の内製化とサービス品質を底上げへ - IoTNEWS AI+",
-      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5rSlZHclpQX2RVd1lxWDktbjFXUjZwb3RTVGJVWnFpQXJWaUw5NEdOWEpITXNweVV6QnhjWmN0ZVdibE3SAUhBVV95cUxNZTVSSUk2NVdxcWFjbDhmN2luQWtKU0xzb3JpbW9CSWxpeW5IN25LRDRSR2ZpbDV3bTg4azlfRlhJNGpZUXljX00?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 05:16:31 GMT",
-      "snippet": "JR九州、Google Workspace with Geminiを導入し業務の内製化とサービス品質を底上げへ  IoTNEWS AI+",
-      "topic": "gemini"
     },
     {
       "source": "OpenAI",
@@ -2855,13 +2414,13 @@
       "topic": "claude"
     },
     {
-      "source": "生成AI 総合",
+      "source": "ChatGPT / OpenAI 関連",
       "category": "news",
-      "title": "コードの9割以上を「Gemini」で書く――JR九州はAI活用を“一部にとどめない”ために何をした？ - ITmedia",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUQ1U5QmxOMDJWM3QxUExuZjlMYTZjQ3BEcloxeEVQSUNpLUd0N3llYmVabUNDbUhQZWMyaTlRSXNUUE9XdDVmYTZaUmc1Z2hMYVdhZjdMa3NGdWhxcm5FZ3FDemg2c3hRMjdCZllYNV9FUQ?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 00:45:00 GMT",
-      "snippet": "コードの9割以上を「Gemini」で書く――JR九州はAI活用を“一部にとどめない”ために何をした？  ITmedia",
-      "topic": "gemini"
+      "title": "「dots使えばPlusプランの元取れる」――OpenAIサム・アルトマンCEOが勧める活用法（1/2 ページ） - ITmedia",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wbXNfeEtZZmpHQ1JrTk9DWEVZOG9MTURkeGZrS2xZOG84M2gtZTQyY0dVMkNkRW5ab2lhT3o2b2IxbS0tYVFicVlWS0FjZHZ2b1AxNFNNdXBielNmbnVFQTY4Y0Q3QmMtMjlscA?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 00:13:28 GMT",
+      "snippet": "「dots使えばPlusプランの元取れる」――OpenAIサム・アルトマンCEOが勧める活用法（1/2 ページ）  ITmedia",
+      "topic": "gpt"
     },
     {
       "source": "Hugging Face",
@@ -2882,15 +2441,6 @@
       "topic": "claude"
     },
     {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "たった3年で「AI有志500人」、日揮グループのコミュニティ発起人に聞いた、驚きの成果 ｜Seizo Trend - ビジネス+IT",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1wNTJXdUpyMUF4OTRzd1JmcExDZkdtZ0JKbVdDYU5mc0tsRW1YbEJURjVKOGZrWUZFc2VGcHJDQm9XbVY5aWxielNuVXRiMlE?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 21:50:00 GMT",
-      "snippet": "たった3年で「AI有志500人」、日揮グループのコミュニティ発起人に聞いた、驚きの成果 ｜Seizo Trend  ビジネス+IT",
-      "topic": "other"
-    },
-    {
       "source": "Anthropic / Claude",
       "category": "news",
       "title": "米Anthropic、量子回路設計にClaude活用 計算リソース推定量を削減 - 日経クロステック",
@@ -2900,22 +2450,13 @@
       "topic": "claude"
     },
     {
-      "source": "Gemini / Google AI 関連",
+      "source": "Anthropic / Claude",
       "category": "news",
-      "title": "Google、GeminiコーディングモデルAPI価格を2倍に引き上げ…割引終了の余波 - BigGo ファイナンス",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9seGFuZGR4TEpiQk9QXzVKUzZXVjFsckNkZTVCNWJFb0xIcnh2VUsyWWlwNEtFR01iRV95SWlJUEE2QVRlaVpZMUVuUkZPamExSTNhY1lXRUoxbnpfZ1M0X3BEZWl6Z01xeGRENS0zUVRRS2R1?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 15:55:00 GMT",
-      "snippet": "Google、GeminiコーディングモデルAPI価格を2倍に引き上げ…割引終了の余波  BigGo ファイナンス",
-      "topic": "gemini"
-    },
-    {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現、「ChatGPTforce」発表 - Publickey",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBvT3VqQl9DN201cVU0d29TUlhxaGxYY2JDX3A0QzlsamFhQjFKcUFXTS0yU1pNQkhjaVhTMjNOcDVXOHBLNXIzdGg3ZkpBRlhKS18zcEZJQ05RSGlJOGQtS3NKS0V4Y1lsdV9peE53dWNsQThFMUZUQ24zdEY?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 14:21:00 GMT",
-      "snippet": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現、「ChatGPTforce」発表  Publickey",
-      "topic": "gpt"
+      "title": "The “Biggest Threat to Anthropic”? Claude Opus 5.5 Quietly Rewrote Terms in 42.8% of Enterprise Prompts in One Test - TIKR.com",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcFgtZTJROFNPTTFFeTRQLXBaSFViTkN4ZGkxNjJrYU9qelNNeEllN3pacXFZN3cxRlhmS3BBODhWZVNGUGNUdEtGcGN1UF81WWl4cm1zcDJwR3o1VWhORWxRZlRGWWFtV2diMGVsangwai1FcXplbUIwTHNGa0VUUm9DaG1VQUJ6QWhjNkJ2MGZLamRRUWxQWG5LMncwZDY1cjdZSFd4aHN2VlRTWmc4YlFaSndINnZpSjNia3JMSzRUMmdQVVI2TmJxTEpXbW1GMzFoTXhXYw?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 14:27:17 GMT",
+      "snippet": "The “Biggest Threat to Anthropic”? Claude Opus 5.5 Quietly Rewrote Terms in 42.8% of Enterprise Prompts in One Test  TIKR.com",
+      "topic": "claude"
     },
     {
       "source": "MIT News (AI)",
@@ -2925,69 +2466,6 @@
       "pubDate": "Mon, 07 Dec 2026 09:00:00 -0500",
       "snippet": "Nobel laureate Demis Hassabis discussed the technology’s potential to transform scientific discovery in a conversation with MIT President Sa",
       "topic": "other"
-    },
-    {
-      "source": "Anthropic / Claude",
-      "category": "news",
-      "title": "機械への信頼 — CJ Avilla、Anthropic｜AI Engineer - BigGo ファイナンス",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ESmNCUzZ4Z1U2ZmV0aGZUaWNaLXJ0Z2RwMmhSZ3g3UmUyZTdCYmJPbTJvNmlkcXdHTDNsSDl6TnNweXFSYTdEUXc0b25CRDhjZW1mSElySFF4Y002TGc?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 11:54:25 GMT",
-      "snippet": "機械への信頼 — CJ Avilla、Anthropic｜AI Engineer  BigGo ファイナンス",
-      "topic": "claude"
-    },
-    {
-      "source": "Anthropic / Claude",
-      "category": "news",
-      "title": "AnthropicのCJ Avilla氏：エージェントに必要なのは「許可」クリックではなく、署名済みの権限上限だ - BigGo ファイナンス",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vLXp3V1lZZjhCaDJUd2x1cTVrcDFjc1VSVkJWa2xhMnhLbjVWdEVhYk5jRUZOLVFybGtYSGxaYXJtX0ZGZUpVMUw0WnBGNUVzWHhNVGF6WnE2Zw?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 11:08:00 GMT",
-      "snippet": "AnthropicのCJ Avilla氏：エージェントに必要なのは「許可」クリックではなく、署名済みの権限上限だ  BigGo ファイナンス",
-      "topic": "claude"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "“生成AI不使用”掲げるショーケースの運営、一部にAI使用を実質的に認め謝罪。「もう一度チャンスをください」―イベントのアートやアニメはすべてボランティアによる制作（Game Spark） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QbWcyMV9Fc3lra2tvdmxQZmlCNmNHZnFHVXhaNlNCQUM2cHRYUkRCSGxwU0RMQ0tHYTQwMG9oSlBPOUh3aGVCYlgzSk96Y1ozQWtmWk9hbkhEd2xDVFJVcUdvNl85c2VxaXR5WTZFUHBHNF9uRmRQMnlfbVRoNXc?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 10:45:02 GMT",
-      "snippet": "“生成AI不使用”掲げるショーケースの運営、一部にAI使用を実質的に認め謝罪。「もう一度チャンスをください」―イベントのアートやアニメはすべてボランティアによる制作（Game Spark）  Yahoo!ニュース",
-      "topic": "other"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "生成AIショートドラマで約3500件の受注獲得 熊本・阿蘇の無名ブランドが勝ち抜く方法 - WWDJAPAN",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1WTzN3eWRsbkZ1YlVsZU9ZcHZybTY1LUdrU1FQNzNJOE9GZmJ5U0xnT25jc1UxMVFLNmlmM0tfMDJ0bWFzNGRkNkt5VDNYUGJ2cjVn?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT",
-      "snippet": "生成AIショートドラマで約3500件の受注獲得 熊本・阿蘇の無名ブランドが勝ち抜く方法  WWDJAPAN",
-      "topic": "other"
-    },
-    {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "週刊生成AI with AWS – re:Invent 2026 特別号 part 1 - Amazon Web Services (AWS)",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uLTFCSkR2S0VRc2hXN3BiNDc3OEtLYy1HRWVVZ3lsTUgtUXhSVVU5QXRkcFhJTkpSMHNCbmRKM1NULThrUkM3SDdZZnBOM19OaGtubHZEYzMwVjltUTZBSnhQaE43aUtKWW9v?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 05:56:37 GMT",
-      "snippet": "週刊生成AI with AWS – re:Invent 2026 特別号 part 1  Amazon Web Services (AWS)",
-      "topic": "other"
-    },
-    {
-      "source": "Anthropic / Claude",
-      "category": "news",
-      "title": "AnthropicとOpenAI、暗号の弱点を発見したと共同声明 自社のシステム移行を2027年前半へ前倒し - 株式会社インプレス",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DanhJWjlfYlFUMUJmRHFVYmFqWmg2VVlLQXdFUnVRUnFoNjBDN3NtSHFwazljUFhra1J6bTFkRjlMeV81SkdxenpxNXlTQkRPRU9OZHZSWFJYb2RlQk4xUVhWOA?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 03:13:48 GMT",
-      "snippet": "AnthropicとOpenAI、暗号の弱点を発見したと共同声明 自社のシステム移行を2027年前半へ前倒し  株式会社インプレス",
-      "topic": "claude"
-    },
-    {
-      "source": "Anthropic / Claude",
-      "category": "news",
-      "title": "Anthropicが未公開モデル3種を含む歴代AIモデルの開発進行度をOpenAIの要求に応じて公開＆「パープレキシティ」を指標として使うことの問題点も指摘 - GIGAZINE",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9nNTdhQkdWcVRQLXExY01UNU13VXJmUENxd0l2djU2NS1xOGduX0ZGelVKME1fRm9id1pUdHFYd21oYUdIT1JFdVlpdWJGUmQzdl9kWkM2dklBWGh0eTNOZHgteFpSNWZONC10QVczMVVXZEZCZ0FOTTNwX0g5QQ?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 02:55:00 GMT",
-      "snippet": "Anthropicが未公開モデル3種を含む歴代AIモデルの開発進行度をOpenAIの要求に応じて公開＆「パープレキシティ」を指標として使うことの問題点も指摘  GIGAZINE",
-      "topic": "claude"
     },
     {
       "source": "ChatGPT / OpenAI 関連",
@@ -3116,15 +2594,6 @@
       "topic": "gemini"
     },
     {
-      "source": "生成AI 総合",
-      "category": "news",
-      "title": "生成AIの推論処理を約10倍高速化 富士通、独自技術でGPUサーバー10台を1台に削減できる見通し（電波タイムズ） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fY3BfLWNwczlPUnF6QXJnb3EycDRJaVBpMjNGb01mQnRzc1lLTXozSTJqM2p4MW1yaEZueERBUWE3eXhjQmpVMTg3YjJwR1VtTF9RUjRwby1abUFnMjUxZUVLZXNSR0JXM3NzOXNqTVUzc29XeHkxR1QyaHpMTUE?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 00:32:34 GMT",
-      "snippet": "生成AIの推論処理を約10倍高速化 富士通、独自技術でGPUサーバー10台を1台に削減できる見通し（電波タイムズ）  Yahoo!ニュース",
-      "topic": "other"
-    },
-    {
       "source": "Anthropic / Claude",
       "category": "news",
       "title": "Anthropic、Claude Enterpriseに保存前のファイルチェックを追加 - Unite.AI",
@@ -3150,135 +2619,45 @@
       "pubDate": "Fri, 04 Dec 2026 15:30:06 GMT",
       "snippet": "",
       "topic": "other"
-    },
-    {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "SalesforceとOpenAI、「ChatGPTforce」を発表 No.1 AI CRMの力をChatGPTに - Salesforce",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOTk5REFEbDh1MVN2SWNOUENSamJjSlJVS3djWEVvWTB4RHBOXzJkLWViV2tDOWZpYXBLenV5VlNYc0VkWVYwWmZzZl9CczFtODNvejFDMlg0cndIMFlyMkNpWS1xT2NKdldpYWRUbWJhd1J0eUEtdUF0dEptekN4VXBqUUlaQnF0UDJRU0xDZ1o?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 05:20:16 GMT",
-      "snippet": "SalesforceとOpenAI、「ChatGPTforce」を発表 No.1 AI CRMの力をChatGPTに  Salesforce",
-      "topic": "gpt"
-    },
-    {
-      "source": "Anthropic / Claude",
-      "category": "news",
-      "title": "Anthropic社の「Claude Code」を活用したモダナイゼーションサービスを提供開始 - NEC",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BUkE4V04tazI0N3VCenQzWnQyU1hFTzZzV1BJNXg5VmN2c1ZRU3dwTTNsTElPNHVkODZIb3hxNldSZEdqZlRaVVhiQkVQaHJEZkFkeVY1UnAyeUwwdWc?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 05:03:02 GMT",
-      "snippet": "Anthropic社の「Claude Code」を活用したモダナイゼーションサービスを提供開始  NEC",
-      "topic": "claude"
-    },
-    {
-      "source": "Copilot / Microsoft AI 関連",
-      "category": "news",
-      "title": "Microsoft 365 Copilotにゼロクリックで情報窃取が可能な「ReLeak」、3つの攻撃経路を実証 Microsoftは修正済み - 合同会社ロケットボーイズ",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcDlKUjhBaGFubWNqTi01Q0VyaXdsR0Zzejk2Q0hGYzNhdWppY1lGUFp4NkVvS01vT1IzWGpTMVd3X2pqQ01hX0RqMkhjNHFXdTc1YXI1U3R5TUFqVW51UUpzUzRNRGZ2YXZEbU41d2FJMEdscnc0eFJ2OTNUMXY3UG41VTg2dmk0c2djMXEzck5ycm9QRktOcVVsODJ6MmdLNURkbDNQTFgtQTRXRnlncw?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 04:14:06 GMT",
-      "snippet": "Microsoft 365 Copilotにゼロクリックで情報窃取が可能な「ReLeak」、3つの攻撃経路を実証 Microsoftは修正済み  合同会社ロケットボーイズ",
-      "topic": "copilot"
-    },
-    {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "オープンAI、「ChatGPT」の有料ユーザー1億人超に＝報道（あたらしい経済） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95dzgyNFdhelhDcTRDOWZkTGdweTktTGRaam8tTFJMYkxsZGg4UGNBN1lRMVhjOHI2UWdKT3pMUWtkUXAxMkM4X1hqdUstQm5TVGtUb1RiNHdUZ3BUOXFKTV9XbnNPZGZFOGIwa2JKMzFrZUZlZGJKdmg5N1NQRHc?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 04:10:21 GMT",
-      "snippet": "オープンAI、「ChatGPT」の有料ユーザー1億人超に＝報道（あたらしい経済）  Yahoo!ニュース",
-      "topic": "gpt"
-    },
-    {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "OpenAIが売上高増に苦戦、社内目標を約20%下回る－WSJ報道 - TBS NEWS DIG",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oZkt0cS11WFV4SllFcTBYV1l6OGNQUHpSMmFNYndHeFhWbXphSGhNRFVWY0tkanEtSzRQSGUtc3lyZC1rQ1hIcFN1dkJSYnhpakx5WEF0Uk5BNEdYNWZ1SEtZblV2M2c?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 02:57:00 GMT",
-      "snippet": "OpenAIが売上高増に苦戦、社内目標を約20%下回る－WSJ報道  TBS NEWS DIG",
-      "topic": "gpt"
-    },
-    {
-      "source": "ChatGPT / OpenAI 関連",
-      "category": "news",
-      "title": "OpenAIが売上高増に苦戦、年換算では500億ドルとほぼ横ばい－WSJ - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBUSjNxYkx0c0VXVk1CalNQVC1jSW5YS1dLdHY5UUhfYm1UNVBmbFRmLTRsY211U3RJOVhCNk05cUJ5OFFVOWw1T1UxbmZNYk9Zeko1RGRSeF9VdDlYSHVfU2xVWFpsdUNaNHV5T25Bby1GYndfbUZZ?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 02:57:00 GMT",
-      "snippet": "OpenAIが売上高増に苦戦、年換算では500億ドルとほぼ横ばい－WSJ  Bloomberg.com",
-      "topic": "gpt"
-    },
-    {
-      "source": "Anthropic / Claude",
-      "category": "news",
-      "title": "Anthropic、Claudeに「ワンクリック導入」機能を公開 コード不要でデスクトップアプリを量産可能に - BigGo ファイナンス",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44TnVCUnZWT2dJQUNjNUIzNlhJWER4Sng1eWFhZEhIejQ5NjFwU3p4RzdVRWxjS1RWYlU2NGp4TnFSQ2tlWW03VDhmZTRVX1BkOEFYNDViT1BtYkxHVXpuU2ZPaWhmUnRkMVpDYXNvemVCNUtF?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 02:06:00 GMT",
-      "snippet": "Anthropic、Claudeに「ワンクリック導入」機能を公開 コード不要でデスクトップアプリを量産可能に  BigGo ファイナンス",
-      "topic": "claude"
-    },
-    {
-      "source": "Gemini / Google AI 関連",
-      "category": "news",
-      "title": "Google Gemini×noteで、投稿コンテスト「#AIで広がった2026」を開催します！｜note公式 - note",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Zdzh1UnJ1OWxCNUltOEpvVDlBSmsxV1lFOFNrbjFrcEY5NFozY1JNRm9DYVlTVUp4T2pKVGYyN1VoYXg1LUZtXzJ5Y25NZw?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 02:00:00 GMT",
-      "snippet": "Google Gemini×noteで、投稿コンテスト「#AIで広がった2026」を開催します！｜note公式  note",
-      "topic": "gemini"
-    },
-    {
-      "source": "OpenAI",
-      "category": "official",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "pubDate": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "snippet": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "topic": "gpt"
-    },
-    {
-      "source": "Hugging Face",
-      "category": "official",
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "link": "https://huggingface.co/blog/qwen4",
-      "pubDate": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "snippet": "",
-      "topic": "other"
-    },
-    {
-      "source": "MIT News (AI)",
-      "category": "official",
-      "title": "Could AI be used to predict pregnancy complications?",
-      "link": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
-      "pubDate": "Thu, 03 Dec 2026 17:00:00 -0500",
-      "snippet": "Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adve",
-      "topic": "other"
-    },
-    {
-      "source": "Anthropic / Claude",
-      "category": "news",
-      "title": "日沼諭史の「AI活用入門塾」 Anthropicのエージェント「Claude Duet」が登場、どんな風に使える？ - 株式会社インプレス",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBjOXp3NmItV0tTRkZJdDZiZjFXY2pvRWFmNEZSaUsyUFNXZjdBUGswQ2VMUmZvcENEVm1yN0ZFQnUwanVHc3NhdUN0R1NIY0pVRE81NVU0aVVMZl9BbWFFWGIwZlYzVjJqaGsyYm5pSWJhQQ?oc=5",
-      "pubDate": "Thu, 03 Dec 2026 22:00:00 GMT",
-      "snippet": "日沼諭史の「AI活用入門塾」 Anthropicのエージェント「Claude Duet」が登場、どんな風に使える？  株式会社インプレス",
-      "topic": "claude"
-    },
-    {
-      "source": "MIT News (AI)",
-      "category": "official",
-      "title": "Seeing the future with enterprise AI",
-      "link": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
-      "pubDate": "Thu, 03 Dec 2026 16:35:00 -0500",
-      "snippet": "For more than a decade, MIT computer scientist Kalyan Veeramachaneni has explored how AI can help enterprises predict what will happen — all",
-      "topic": "other"
-    },
-    {
-      "source": "OpenAI",
-      "category": "official",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "link": "https://openai.com/business/customer-stories/intuit",
-      "pubDate": "Thu, 03 Dec 2026 14:00:00 GMT",
-      "snippet": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "topic": "gpt"
     }
   ],
   "videos": [
+    {
+      "source": "Google DeepMind",
+      "topic": "gemini",
+      "title": "Why a messy table is harder for a robot than a backflip",
+      "link": "https://www.youtube.com/shorts/660frlJUsBM",
+      "pubDate": "2026-12-11T12:24:09.000Z",
+      "videoId": "660frlJUsBM",
+      "thumbnail": "https://i.ytimg.com/vi/660frlJUsBM/hqdefault.jpg"
+    },
+    {
+      "source": "OpenAI",
+      "topic": "gpt",
+      "title": "You & Dot",
+      "link": "https://www.youtube.com/watch?v=yMjaeaVdmm8",
+      "pubDate": "2026-12-10T19:07:27.000Z",
+      "videoId": "yMjaeaVdmm8",
+      "thumbnail": "https://i.ytimg.com/vi/yMjaeaVdmm8/hqdefault.jpg"
+    },
+    {
+      "source": "OpenAI",
+      "topic": "gpt",
+      "title": "Getting started with ChatGPT Space",
+      "link": "https://www.youtube.com/watch?v=2JThQ9PPw7s",
+      "pubDate": "2026-12-10T17:00:02.000Z",
+      "videoId": "2JThQ9PPw7s",
+      "thumbnail": "https://i.ytimg.com/vi/2JThQ9PPw7s/hqdefault.jpg"
+    },
+    {
+      "source": "GitHub",
+      "topic": "copilot",
+      "title": "Running 10 trillion AI tokens a day at 100x lower cost: Ahmad Awais",
+      "link": "https://www.youtube.com/shorts/MhUmAKLfpRg",
+      "pubDate": "2026-12-10T15:00:35.000Z",
+      "videoId": "MhUmAKLfpRg",
+      "thumbnail": "https://i.ytimg.com/vi/MhUmAKLfpRg/hqdefault.jpg"
+    },
     {
       "source": "OpenAI",
       "topic": "gpt",
@@ -3323,24 +2702,6 @@
       "pubDate": "2026-12-08T23:25:27.000Z",
       "videoId": "5dsbNngehvs",
       "thumbnail": "https://i.ytimg.com/vi/5dsbNngehvs/hqdefault.jpg"
-    },
-    {
-      "source": "OpenAI",
-      "topic": "gpt",
-      "title": "How Sierra used Codex to test 100+ pull requests",
-      "link": "https://www.youtube.com/watch?v=xs5EmF0Wg_g",
-      "pubDate": "2026-12-08T18:38:59.000Z",
-      "videoId": "xs5EmF0Wg_g",
-      "thumbnail": "https://i.ytimg.com/vi/xs5EmF0Wg_g/hqdefault.jpg"
-    },
-    {
-      "source": "OpenAI",
-      "topic": "gpt",
-      "title": "How Sierra built role-based access control in 2 days with Codex",
-      "link": "https://www.youtube.com/shorts/jMTZpXBFiaw",
-      "pubDate": "2026-12-08T18:37:36.000Z",
-      "videoId": "jMTZpXBFiaw",
-      "thumbnail": "https://i.ytimg.com/vi/jMTZpXBFiaw/hqdefault.jpg"
     },
     {
       "source": "GitHub",
@@ -3397,15 +2758,6 @@
       "thumbnail": "https://i.ytimg.com/vi/3fdXzARBH3s/hqdefault.jpg"
     },
     {
-      "source": "GitHub",
-      "topic": "copilot",
-      "title": "The full-circle moment that validated OpenClaw",
-      "link": "https://www.youtube.com/shorts/YAaX76ZXLSc",
-      "pubDate": "2026-12-04T14:00:19.000Z",
-      "videoId": "YAaX76ZXLSc",
-      "thumbnail": "https://i.ytimg.com/vi/YAaX76ZXLSc/hqdefault.jpg"
-    },
-    {
       "source": "Google DeepMind",
       "topic": "gemini",
       "title": "AI, jobs and the future of the economy",
@@ -3440,15 +2792,6 @@
       "pubDate": "2026-11-19T21:03:23.000Z",
       "videoId": "sof3vW4mHTs",
       "thumbnail": "https://i.ytimg.com/vi/sof3vW4mHTs/hqdefault.jpg"
-    },
-    {
-      "source": "Google DeepMind",
-      "topic": "gemini",
-      "title": "Is Gemini our path to AGI?",
-      "link": "https://www.youtube.com/watch?v=FORdPIWOH5k",
-      "pubDate": "2026-11-19T19:58:06.000Z",
-      "videoId": "FORdPIWOH5k",
-      "thumbnail": "https://i.ytimg.com/vi/FORdPIWOH5k/hqdefault.jpg"
     },
     {
       "source": "Anthropic",
